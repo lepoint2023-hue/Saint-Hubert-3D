@@ -182,12 +182,14 @@
  },
  {
   "id": "roialbert",
-  "nom": "Monument du Roi Albert",
+  "nom": "Monument du Roi Albert Ier",
   "type": "patrimoine",
   "x": 738,
   "y": 1648,
-  "texte": "Monument en forêt dédié à la mémoire du roi Albert Ier. Départ d'un circuit pédestre de 11 km.",
-  "zone": "Arville"
+  "texte": "Pierre commémorative et plaque gravée dans la clairière des Béôlis, en pleine forêt, rappelant les passages fréquents du roi Albert Ier dans les bois de Saint-Hubert. Un arrêt calme et discret. C'est le point phare de la promenade n° 6 « Monument du Roi Albert », balisée d'un rectangle jaune : une boucle d'environ 11 km au départ de Saint-Hubert, avec quelque 320 m de dénivelé, qui traverse sous-bois, frênaies, ruisseaux et prairies forestières, et passe par le pont Mauricy et le musée du Fer. Prévoir de bonnes chaussures.",
+  "zone": "Arville",
+  "pratique": "Clairière des Béôlis, par la rue Saint-Michel (direction Forrières) · accès libre · carte des promenades de Saint-Hubert : 8 € à la Maison du Tourisme",
+  "source": "https://www.foretdesainthubert-tourisme.be/details/LOD-01-0B06-T28P&type=11/"
  },
  {
   "id": "halifax",
