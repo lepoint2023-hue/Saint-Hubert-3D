@@ -1004,5 +1004,16 @@
   "texte": "Huit fontaines jalonnent le village. Le conseil communal décide de les installer le 25 avril 1854, après les grands incendies qui avaient frappé les villages ; en juin 1859, Joseph Holz, maréchal-ferrant à Forrières, conçoit la distribution d'eau, et les travaux s'achèvent en 1860. Chacune se compose d'une grande « bassine » en fonte de 165 cm de diamètre et 70 cm de profondeur, au centre de laquelle une borne-fontaine coule en permanence. On y lit « Zoute Btre 1886 », du nom du bourgmestre Prosper Zoute : 1886 est sans doute la date d'une restauration des bornes. Elles servent toujours : le bétail s'y abreuve, on y lave sa voiture, les cruches de lait y restent au frais l'été et les enfants y jouent. On les trouve notamment Grand'Rue, rue de Mirwart, rue Joseph Calozet et rue du Tombois.",
   "pratique": "Dans tout le village · promenade d'Awenne : boucle d'environ 10 km (270 m de dénivelé) au départ de la place des Sabotiers, par la grotte Notre-Dame de Lourdes",
   "source": "https://lemef.be/fontaine/awenne-les-bassines/"
+ },
+ {
+  "id": "maladrerie",
+  "nom": "Lavoir de la Maladrerie",
+  "type": "patrimoine",
+  "x": 1160,
+  "y": -1245,
+  "zone": "Saint-Hubert",
+  "texte": "Au Moyen Âge et sous l'Ancien Régime, la « maladrerie » était un lieu volontairement tenu à l'écart du bourg, où l'on isolait et soignait les malades contagieux, de la lèpre surtout, puis de la peste. Selon la mémoire locale, elle se trouvait au croisement des routes de Poix et d'Arville. Un lavoir y existait déjà : il permettait de laver le linge des malades loin du reste de la population. Quand les grandes épidémies ont disparu, le lieu s'est ouvert à tous et le lavoir est devenu public. Le bâtiment en pierre actuel date du XIXe siècle, mais le bassin occupe toujours son emplacement d'origine.",
+  "pratique": "Place de la Maladrerie (position approximative sur la carte)",
+  "source": "https://www.foretdesainthubert-tourisme.be/details/ALD-01-041Y-0KLB&type=11/"
  }
 ]
