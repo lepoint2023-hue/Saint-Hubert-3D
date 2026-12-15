@@ -914,13 +914,14 @@
  },
  {
   "id": "fontaineredoute",
-  "nom": "Fontaine Pierre-Joseph Redouté",
+  "nom": "Fontaine Redouté et place du Marché",
   "type": "curiosite",
   "x": 2054,
   "y": -1411,
-  "texte": "Après la mort de Redouté à Paris en 1840, le conseil communal décide en 1845 d'élever un monument public en son honneur : c'est cette fontaine, achevée en septembre 1860, sur la place du Marché. Départ du circuit Redouté (1,3 km) devant la Maison du Tourisme.",
-  "pratique": "Place du Marché",
-  "zone": "Saint-Hubert"
+  "texte": "La place du Marché est le cœur civique de Saint-Hubert : le bourg s'est développé autour de l'abbaye et de ses foires, et la ville a joui très tôt de libertés et de juridictions propres. Le 27 juillet 1845, cinq ans après la mort à Paris de Pierre-Joseph Redouté, le conseil communal décide d'élever une fontaine publique à sa mémoire. Il faut quinze ans pour réunir les fonds et amener l'eau : le monument est inauguré le 28 septembre 1860, à l'emplacement de l'ancienne maison communale, démolie en 1854. Dessiné par l'architecte bruxellois Joseph Dumont, sculpté par Victor Van Hove, il est en pierre bleue. Quatre vasques recueillent l'eau crachée par des gueules de lion ; le fût, flanqué de quatre sphinges couchées, porte une palette de peintre, des guirlandes de roses et un serpent qui se mord la queue, symbole d'éternité. Au sommet, le buste en bronze du peintre (1857) et l'inscription « Pierre-Joseph Redouté, peintre de fleurs à la Cour de France 1759-1840 ». Autour de la place : au n° 3, une plaque rappelle qu'en janvier 1945 les parachutistes français du 4e SAS y installèrent leur poste de commandement, dans l'ancienne boulangerie Buck, dont ils utilisèrent le cachet pour valider les laissez-passer. Au n° 29, une peinture murale, La Chasse à l'ours, est attribuée au jeune Redouté (1777), avant son départ pour Paris.",
+  "pratique": "Place du Marché · départ du circuit Redouté (1,3 km) devant la Maison du Tourisme, vers le musée et la roseraie",
+  "zone": "Saint-Hubert",
+  "source": "https://www.museepjredoute.be/cgblog/2/53/La-fontaine-Redout%C3%A9-%C3%A0-Saint-Hubert.html"
  },
  {
   "id": "cerfcrucifere",
