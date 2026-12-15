@@ -124,8 +124,8 @@ body.panel-open #joy,body.panel-open #run,body.panel-open #alt,body.panel-open #
     <button class="btn" id="bLieux" aria-pressed="false"><span class="mi">📍</span>Lieux<span class="ml">&nbsp;à découvrir</span></button>
     <div class="pop"><button class="btn" id="bMode" aria-expanded="false" title="Choisis ton moyen de transport : à pied, vélo, montgolfière, soucoupe"><span id="modeIco">🚲</span> <span class="lbl">Se déplacer</span><span class="ml">&nbsp;: à pied, vélo, montgolfière…</span></button>
       <div class="card menu" id="modeMenu"><div class="mh">Choisis ton moyen de transport</div><button class="btn" id="mAir" aria-pressed="true">🗺️ Vue libre</button><button class="btn" id="mBal" aria-pressed="false">🎈 Montgolfière</button><button class="btn" id="mWalk" aria-pressed="false">🚶 À pied</button><button class="btn" id="mPier" aria-pressed="false">🦵 P.P</button><button class="btn fun" id="mPY" aria-pressed="false">🦸 Super-héros</button><button class="btn" id="mBike" aria-pressed="false">🚲 Vélo</button><button class="btn" id="mCar" aria-pressed="false">🛸 Soucoupe roulante</button><button class="btn" id="mFly" aria-pressed="false">🛸 Soucoupe volante</button></div></div>
-    <button class="btn notr" id="bHunt" style="display:none" title="Chasse au trésor"><span class="mi">🗝️</span><span class="lbl" id="bHuntL">Chasses</span></button>
-    <button class="btn" id="bPrat" style="display:none" aria-pressed="false"><span class="mi">ℹ️</span><span class="dl">Pratique</span><span class="ml">Infos pratiques</span></button>
+    <button class="btn notr" id="bHunt" title="Chasse au trésor"><span class="mi">🗝️</span><span class="lbl" id="bHuntL">Chasses</span></button>
+    <button class="btn" id="bPrat" aria-pressed="false"><span class="mi">ℹ️</span><span class="dl">Pratique</span><span class="ml">Infos pratiques</span></button>
     <div class="pop"><button class="btn ico" id="bAff" aria-expanded="false" aria-label="Affichage" title="Affichage"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span class="ml">Affichage de la carte</span></button>
       <div class="card menu" id="affMenu">
         <div class="seg" role="group" aria-label="Langue" id="langSeg"><button class="btn" data-l="fr" aria-pressed="true">FR</button><button class="btn" data-l="en" aria-pressed="false">EN</button><button class="btn" data-l="nl" aria-pressed="false">NL</button><button class="btn" data-l="de" aria-pressed="false">DE</button></div>
@@ -134,7 +134,7 @@ body.panel-open #joy,body.panel-open #run,body.panel-open #alt,body.panel-open #
         <button class="btn" id="bTree" aria-pressed="true">Arbres</button><button class="btn" id="bLab" aria-pressed="true">Noms des lieux</button><button class="btn" id="bStreet" aria-pressed="true">Noms des rues</button><button class="btn" id="bHist" aria-pressed="true">Ancien tram et voie romaine</button><button class="btn" id="bWater" aria-pressed="false">Cours d'eau</button><button class="btn" id="bSon" aria-pressed="true">Voix des habitants</button>
       </div></div>
     <button class="btn ico" id="bMus" aria-pressed="false" aria-label="Musique" title="Musique d'ambiance"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M9 17.5a3 3 0 1 1-2-2.83V5l12-2v11.5a3 3 0 1 1-2-2.83V6.3L9 7.6z"/></svg><span class="ml">Musique</span></button>
-    <button class="btn gbtop" id="bGb" style="display:none" title="Livre d'or : laissez un mot"><span class="mi">📖</span><span class="lbl">Livre d'or</span></button>
+    <button class="btn gbtop" id="bGb" title="Livre d'or : laissez un mot"><span class="mi">📖</span><span class="lbl">Livre d'or</span></button>
   </div>
 </header>
 <div id="panel" class="card"></div>
@@ -352,9 +352,7 @@ function buildTexture(){
 }
 const RCOL={yellow:'#ffd000',red:'#e8251b',green:'#11b34f',blue:'#1f6fff'};const PAL=['#b04dff','#ff7a00','#00b3d6','#ff2e8a','#7acc00','#ffffff'];
 /* carte de promenades papier (Maison du Tourisme du Pays de Bastogne) : n°, nom, distance (km), balise, départ, n° CGT */
-const OFF=[['Amberloup',[['A1',"d'Herbaimont",10.74,'jaune','École de Sprimont','02'],['A2','de Menil',8.58,'rouge','École de Sprimont','03'],['A3',"d'Orti",6.55,'bleu','École de Sprimont','04'],['A4','du Moulin des Trois Ponts',3.58,'jaune','Moulin des Trois Ponts','05'],['A5','de la Fagne du Gayet',6.26,'vert','Moulin des Trois Ponts','06'],['A6','de Tonny',9.72,'jaune','Poteau de Tonny','07'],['A7','de Bois Cousin',5.92,'bleu','Tonny – Tompré','01'],['A8',"Sentier artistique d'Orti",3.3,'jaune','Rue de la Gare 5 (Syndicat d\'Initiative)','24']]],
- ['Lavacherie',[['L1','de la Bonne Dame',7.81,'jaune','Voie du Vicinal','08'],['L2','de Yèmont',3.52,'rouge','Moulin de la Gottale','09'],['L3','de la Fagne du Golet',11.14,'jaune','Parc de Bokaissart','10'],['L4','de la Forêt de Freyr',9.4,'rouge','Parc de Bokaissart','11'],['L5','du Tailles',8.81,'bleu','Parc de Bokaissart','12'],['L6','de Celi',4.44,'rouge','Lieu-dit « Pont Orban »','13'],['L7','de Basseilles',4.64,'vert','Ancien château Orban','14']]],
- ['Tillet',[['T1','du Pont de Fosset',6.62,'jaune','Pont de Fosset','15'],['T2','de Millomont',5.97,'rouge','Église de Rechrival','16'],['T3','des Valets',8.4,'jaune','Église de Rechrival','17'],['T4','des Haies de Magery',9.38,'jaune','Église de Magerotte','18'],['T5','du Laval',5.86,'bleu','Église de Houmont','19'],['T6','des Haies de Tillet',9.14,'rouge','École de Tillet','20'],['T7','du Pleurote',5.53,'jaune','Domaine de Beauplateau','21'],['T8','de Primordia',2.03,'jaune','Domaine de Beauplateau','22'],['T9','de Houmont',9.02,'vert','Église de Houmont','23'],['T10','du Fond des Vaux',4.56,'jaune','Carrefour de Laval','26'],['T11','du Château de Laval',2.71,'jaune','Carrefour de Laval','25']]]];
+const OFF=[];
 const BCOL={jaune:'#f2b01e',rouge:'#c8323c',bleu:'#24358a',vert:'#1f8a4c'};
 function routeCode(r){const m=/^([ALT]\d+)\./.exec(r[0].name||'');return m?m[1]:null;}
 function routeColor(r,i){return RCOL[r[0].colour]||PAL[i%PAL.length];}
@@ -1071,7 +1069,7 @@ function makeVehicles(){
   bike=new THREE.Group();const bs=spr('img/castor.png',2.3,true);bike.add(bs);bike.userData.s=bs;bike.userData.wink=TL.load('img/castor_clin.png');
   bike.userData.sh=blob(1.1);scene.add(bike.userData.sh);
   balloon=new THREE.Group();const ls=spr('img/balloon.png',30,true);balloon.add(ls);balloon.userData.s=ls;
-  const ban=new THREE.Sprite(new THREE.SpriteMaterial({map:signTex(['Office du Tourisme','de Sainte-Ode'],1024,300,'#1f3f8f','#ffd23f')}));ban.center.set(0.5,1);ban.scale.set(17,5,1);ban.position.y=-0.5;balloon.add(ban);balloon.userData.ban=ban;
+  const ban=new THREE.Sprite(new THREE.SpriteMaterial({map:signTex(['Maison du Tourisme','de Saint-Hubert'],1024,300,'#1f3f8f','#ffd23f')}));ban.center.set(0.5,1);ban.scale.set(17,5,1);ban.position.y=-0.5;balloon.add(ban);balloon.userData.ban=ban;
   balloon.userData.sh=blob(9);scene.add(balloon.userData.sh);
   car=new THREE.Group();const cs=spr('img/ufo_face.png',2.7,false);car.add(cs);car.userData.s=cs;car.userData.sh=blob(2.8);scene.add(car.userData.sh);
   const [bc,bx]=cvs(512,160);bx.fillStyle='#ffffff';bx.beginPath();bx.roundRect?bx.roundRect(6,6,500,120,40):bx.rect(6,6,500,120);bx.fill();bx.beginPath();bx.moveTo(220,124);bx.lineTo(256,158);bx.lineTo(290,124);bx.fill();
@@ -2039,7 +2037,7 @@ function sportAudio(dist){try{if(!musOn||!AC){if(sportAudio.g)sportAudio.g.gain.
 /* ---------- parachute : on saute des montagnes russes et Sainte Ode descend doucement ---------- */
 let chute=null;
 function chuteTex(){return pkCanvas(2048,512,(x,w,h)=>{for(let i=0;i<16;i++){x.fillStyle=i%2?'#ffbe0b':'#ff006e';x.fillRect(i*w/16,0,w/16+1,h);}
-  const msg=t('Office du Tourisme de Sainte-Ode, toujours là quand on en a besoin !');x.font='800 46px Inter,system-ui,sans-serif';x.textAlign='center';x.textBaseline='middle';
+  const msg=t('Maison du Tourisme de Saint-Hubert, toujours là quand on en a besoin !');x.font='800 46px Inter,system-ui,sans-serif';x.textAlign='center';x.textBaseline='middle';
   x.fillStyle='rgba(255,255,255,.94)';x.fillRect(0,h*0.62,w,h*0.2);x.fillStyle='#2b2d42';x.fillText(msg,w*0.25,h*0.72);x.fillText(msg,w*0.75,h*0.72);});}
 function chuteStart(p,yaw){$('#rideBar').style.display='none';document.body.classList.remove('riding');document.body.classList.add('chuting');controls.enabled=false;
   const g=new THREE.Group(),can=new THREE.Mesh(new THREE.SphereGeometry(5.5,24,10,0,Math.PI*2,0,Math.PI/2.4),new THREE.MeshLambertMaterial({map:chuteTex(),side:THREE.DoubleSide}));
@@ -2253,8 +2251,8 @@ window.SO3D={get THREE(){return THREE},get scene(){return scene},get camera(){re
   musStart:()=>{musOn=true;$('#bMus').setAttribute('aria-pressed',true);musStart();},
   get gb(){try{return GB;}catch(e){return '';}},get me(){return PRES_ME;},
   ll2xy:(lat,lon)=>{const kx=111320*Math.cos(D.origin[0]*Math.PI/180);return [(lon-D.origin[1])*kx,(lat-D.origin[0])*110574];}};
-let PRES_ME=null,presLoad=null;function presOpen(show=true){if(window.PRES){if(show)PRES.open();return;}if(!presLoad)presLoad=new Promise((ok,ko)=>{const s=document.createElement('script');s.src='presence.js?v=20261215b';s.onload=ok;s.onerror=ko;document.head.appendChild(s);}).catch(()=>{presLoad=null;});presLoad&&presLoad.then(()=>show&&window.PRES&&PRES.open());}window.presOpen=presOpen;
-let huntLoad=null;function huntOpen(show=true){if(window.HUNT){if(show)HUNT.open();return;}if(!huntLoad){$('#bHunt').classList.add('busy');huntLoad=new Promise((ok,ko)=>{const s=document.createElement('script');s.src='chasse.js?v=20261215b';s.onload=ok;s.onerror=ko;document.head.appendChild(s);}).then(()=>{$('#bHunt').classList.remove('busy');}).catch(()=>{huntLoad=null;$('#bHunt').classList.remove('busy');});}
+let PRES_ME=null,presLoad=null;function presOpen(show=true){if(window.PRES){if(show)PRES.open();return;}if(!presLoad)presLoad=new Promise((ok,ko)=>{const s=document.createElement('script');s.src='presence.js?v=20261215c';s.onload=ok;s.onerror=ko;document.head.appendChild(s);}).catch(()=>{presLoad=null;});presLoad&&presLoad.then(()=>show&&window.PRES&&PRES.open());}window.presOpen=presOpen;
+let huntLoad=null;function huntOpen(show=true){if(window.HUNT){if(show)HUNT.open();return;}if(!huntLoad){$('#bHunt').classList.add('busy');huntLoad=new Promise((ok,ko)=>{const s=document.createElement('script');s.src='chasse.js?v=20261215c';s.onload=ok;s.onerror=ko;document.head.appendChild(s);}).then(()=>{$('#bHunt').classList.remove('busy');}).catch(()=>{huntLoad=null;$('#bHunt').classList.remove('busy');});}
   huntLoad&&huntLoad.then(()=>show&&window.HUNT&&HUNT.open());}
 function showPoi(o,act){
   clearSel();let src='';try{src=new URL(o.source).hostname.replace('www.','');}catch(e){}
@@ -2337,10 +2335,10 @@ const GB='https://so3d-livre-dor.lepoint2023.workers.dev';
 function gbForm(type,lieu,ln){return `<form class="gbf" data-type="${type}" data-lieu="${esc(lieu||'')}" data-ln="${esc(ln||'')}"><input name="nom" maxlength="60" placeholder="Prénom ou pseudo"><input name="origine" maxlength="60" placeholder="Village, ville ou pays (facultatif)"><textarea name="texte" maxlength="800" rows="3" required placeholder="${type==='histoire'?'Racontez ce que vous savez de ce lieu : souvenir, légende, anecdote…':'Un mot sur votre visite de Sainte-Ode…'}"></textarea><input name="site" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><label class="ck"><input type="checkbox" name="accord" required> <span>J'accepte que mon message soit publié sur la carte après relecture par l'Office du Tourisme.</span></label><button class="btn go1" type="submit">Envoyer</button><p class="gbs"></p></form>`;}
 function gbWhen(m){const ts=parseInt(String(m.id||'').slice(0,-4),36);if(ts>1.6e12&&ts<4e12){const d=new Date(ts);try{return d.toLocaleDateString(LANG==='en'?'en-GB':LANG+'-BE',{timeZone:'Europe/Brussels',day:'numeric',month:'long',year:'numeric'})+' · '+d.toLocaleTimeString('fr-BE',{timeZone:'Europe/Brussels',hour:'2-digit',minute:'2-digit'});}catch(e){}}return m.date||'';}
 function gbItem(m){return `<div class="gbm"><p>${esc(m.texte)}</p><small>${esc(m.nom)}${m.origine?' · '+esc(m.origine):''} · ${esc(gbWhen(m))}</small></div>`;}
-async function gbList(q){const r=await fetch(GB+'/messages?'+new URLSearchParams(q));if(!r.ok)throw new Error(r.status);return r.json();}
+async function gbList(q){const r=await fetch(GB+'/messages?'+new URLSearchParams({...q,commune:'sh'}));if(!r.ok)throw new Error(r.status);return r.json();}
 function gbBind(root){root.querySelectorAll('form.gbf').forEach(f=>f.onsubmit=async e=>{e.preventDefault();const s=f.querySelector('.gbs'),b=f.querySelector('button');const fd=new FormData(f);
   if(!fd.get('accord')){s.textContent=t('Merci de cocher la case d\'accord.');return;}b.disabled=true;s.textContent=t('Envoi…');
-  try{const r=await fetch(GB+'/messages',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({type:f.dataset.type,lieu:f.dataset.lieu,lieuNom:f.dataset.ln,nom:fd.get('nom'),origine:fd.get('origine'),texte:fd.get('texte'),site:fd.get('site'),accord:true,lang:LANG})});
+  try{const r=await fetch(GB+'/messages',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({commune:'sh',type:f.dataset.type,lieu:f.dataset.lieu,lieuNom:f.dataset.ln,nom:fd.get('nom'),origine:fd.get('origine'),texte:fd.get('texte'),site:fd.get('site'),accord:true,lang:LANG})});
     if(r.status===429){s.textContent=t('Trop de messages envoyés, réessayez plus tard.');b.disabled=false;return;}if(r.status===400){const j=await r.json().catch(()=>({}));if(j.error==='court'){s.textContent=t('Votre message est vide.');b.disabled=false;return;}}if(!r.ok)throw 0;
     f.innerHTML=`<p class="gbs">✅ ${esc(t('Merci ! Votre message sera publié après relecture par l\'Office du Tourisme.'))}</p>`;}
   catch(err){s.textContent=t('L\'envoi n\'a pas fonctionné. Vérifiez votre connexion et réessayez.');b.disabled=false;}});}
@@ -2377,7 +2375,7 @@ function openPanel(which){
         if(i!=null){done.add(i);h+=row(D.routes[i],i);}
         else h+=`<div class="rt off"><span class="sw" style="background:${BCOL[e[3]]}"></span><label><b class="rc" style="background:${BCOL[e[3]]}">${e[0]}</b> Promenade ${esc(e[1])}<small>${fr(e[2].toFixed(1))} km · balise ${e[3]} · départ : ${esc(e[4])} · tracé pas encore disponible ici</small></label></div>`;}}
     h+='<h3 class="rh">Grands itinéraires et sentiers GTA</h3>'+idx.filter(i=>!done.has(i)).map(i=>row(D.routes[i],i)).join('');
-    h+='<div class="tips"><b>Bon à savoir</b><br>En période de chasse, respecte les panneaux d\'interdiction de circuler en forêt. Un balisage abîmé ou un chemin impraticable ? Signale-le au Syndicat d\'Initiative, rue de la Gare 5 à Amberloup (info@sainte-ode-tourisme.be).</div>';
+    h+='<div class="tips"><b>Bon à savoir</b><br>En période de chasse, respecte les panneaux d\'interdiction de circuler en forêt. Cartes des promenades et infos : Maison du Tourisme de la Forêt de Saint-Hubert, place du Marché 15 (061 61 30 10).</div>';
     p.innerHTML=h;
     p.querySelectorAll('input').forEach(inp=>inp.onchange=()=>{const i=+inp.id.slice(1);inp.checked?routeOn.add(i):routeOn.delete(i);drawRoutes();buildRouteRibbons();});
     p.querySelectorAll('.go').forEach(b=>b.onclick=()=>{showRoute(+b.dataset.i);if(innerWidth<700)openPanel('routes');});
@@ -2386,20 +2384,21 @@ function openPanel(which){
   }else if(which==='prat'){
     const n={};for(const s of SVC)n[s[0]]=(n[s[0]]||0)+1;
     p.innerHTML='<h2>Infos pratiques</h2><div class="acts" style="margin:0 0 8px"><button class="btn go1" id="gbOpen">📖 Livre d\'or</button></div><p class="sub" style="margin:0 0 6px">Coche ce que tu veux voir sur la carte, puis touche une icône.</p>'+Object.keys(SCAT).filter(k=>n[k]).map(k=>`<label class="sv"><input type="checkbox" data-k="${k}" ${svcOn.has(k)?'checked':''}><i style="background:${SCAT[k][2]}">${SCAT[k][0]}</i>${esc(SCAT[k][1])} <small style="color:var(--mut)">(${n[k]})</small></label>`).join('')+
-    `<div class="pr"><h3 class="rh">Urgences</h3><p><b>112</b> : ambulance, pompiers · <b>101</b> : police. Hôpitaux les plus proches : Centre Hospitalier de l'Ardenne (Libramont) et Hôpital Sainte-Thérèse (Bastogne).</p>
-    <p>Pharmacie Hubermont, rue de la Vallée de l'Ourthe 79 à Amberloup : <a href="tel:+3261688417">061 68 84 17</a>.</p>
-    <h3 class="rh">Médecins & kinés</h3><p>Médecins : cabinet du Dr Martin, Dr Klels, Dr Gosselin et Dr Haquet, rue de la Vallée de l'Ourthe 84 (061 32 00 41, sur rendez-vous, aussi en ligne via Progenda) · Dr Vincent et Dr Maziers, place de l'Église 19 à Lavacherie (061 68 83 18) · Dr Stephenne, rue du Vicinal 19 (061 68 86 29) · Dr Van Den Bremt, rue de Saint-Hubert 19 à Lavacherie (02 778 94 26). Kinés : Physio G, rue de la Vallée de l'Ourthe 86 (0497 38 05 67) · Valérie Collignon, rue des Tombelles 57 (0496 45 91 95) · Luc Bernard, rue de Hiémont 2 (061 68 83 34) · Justine Perreaux, rue des Vieilles Écoles 13 à Tonny (0495 14 53 27) · Anne-Marie Remacle, rue des Blanches Pierres 21 (0495 23 84 09). Tous sont sur la carte : coche « Santé ».</p><h3>Bornes de recharge</h3><p>Dans la commune (symbole ⚡ sur la carte) : EQUANS à la maison communale (rue des Trois Ponts 46, environ 50 kW) et à Barrière-Hinck, TotalEnergies à Lavacherie, EZ Charge (rue du Pont de Fosset, Magerotte), Smappee (rue des Trois Ponts 29, rue de la Vallée de l'Ourthe 84), D'Ieteren Energy (Orreux), Optimile (rue des Vieilles Écoles) et Emyon (rue du Jardin). Recharge rapide à proximité : EZ Charge à Tenneville (chemin de Sainte-Ode 16) et Circle K à Bastogne (route de Marche 159). Infos de décembre 2026, à vérifier sur l'application du fournisseur.</p>
-    <h3 class="rh">Chasse et sécurité</h3><p>En automne et en hiver, certaines forêts sont fermées les jours de chasse : les affiches jaunes ou rouges posées à l'entrée des chemins priment toujours sur les infos en ligne. Chiens en laisse, et prudence par temps de crue près de l'Ourthe.</p>
-    <h3 class="rh">Accueil touristique</h3><p>Syndicat d'Initiative, rue de la Gare 5 : <a href="tel:+3261328801">061 32 88 01</a> · <a href="mailto:info@sainte-ode-tourisme.be">info@sainte-ode-tourisme.be</a> · <a href="https://www.sainte-ode-tourisme.be" target="_blank" rel="noopener">sainte-ode-tourisme.be</a> (hébergements, agenda, carte des promenades).</p>
-    <p>Administration communale, rue des Trois Ponts 46 : <a href="tel:+3261210440">061 21 04 40</a>.</p>
-    <h3 class="rh">Goûter le terroir</h3><p>Bières locales : l'Odacieuse (Brasserie Demanez, Magerotte), la Vatch'Hot (Lavacherie) et la Cuvée de la Jonquille (Syndicat d'Initiative). Fermes, fromages, pains et colis de viande : voir les fiches « Produits & commerces » dans Lieux.</p>
-    <h3 class="rh">Au fil des saisons</h3><p>Marchés de terroir, brocantes, fêtes de village, brame du cerf, sorties champignons et pèlerinage à la Bonne Dame : les dates sont publiées dans l'agenda du Syndicat d'Initiative.</p>
-    <h3 class="rh">Gîtes sans adresse précise sur la carte</h3>
-    <p>La Suite de l'École (16 personnes) et Un Coin de Paradis (14 personnes, ancienne ferme sur un hectare) à Acul · Chez Bon Papa et Bonne Maman à Tonny (8 personnes, au-dessus de la rivière) · L'Ancre à Lavacherie (7 personnes, ancienne dépendance de château au confluent de l'Ourthe).</p>
-    <p style="color:var(--mut);font-size:12px">Infos transmises par l'Office du Tourisme : capacités et horaires à confirmer auprès des propriétaires.</p></div>`;
+    `<div class="pr"><h3 class="rh">Urgences</h3><p><b>112</b> : ambulance, pompiers · <b>101</b> : police · <b>1733</b> : médecin de garde · Centre antipoison : <a href="tel:+3270245245">070 245 245</a>. Hôpital le plus proche : Centre Hospitalier de l'Ardenne (Libramont).</p>
+    <p>Pharmacie Multipharma, rue Saint-Gilles 23 : <a href="tel:+3261613491">061 61 34 91</a>. Pharmacies de garde : <a href="https://www.pharmacie.be" target="_blank" rel="noopener">pharmacie.be</a> ou 0903 99 000.</p>
+    <p>Maison médicale Lhomme et Santé, rue de la Comane 17B : <a href="tel:+3261860233">061 86 02 33</a>. Transport en ambulance : 0499 43 99 61 · Croix-Rouge : 061 22 23 33.</p>
+    <h3 class="rh">Accueil touristique</h3><p>Maison du Tourisme de la Forêt de Saint-Hubert, place du Marché 15 : <a href="tel:+3261613010">061 61 30 10</a> · <a href="mailto:info@foretdesainthubert-tourisme.be">info@foretdesainthubert-tourisme.be</a> · <a href="https://saint-hubert-tourisme.be" target="_blank" rel="noopener">saint-hubert-tourisme.be</a> (hébergements, agenda, cartes des promenades).</p>
+    <h3 class="rh">Administration communale</h3><p>Hôtel de ville, place du Marché 1 : <a href="tel:+3261260966">061 26 09 66</a> · <a href="https://www.saint-hubert.be" target="_blank" rel="noopener">saint-hubert.be</a>. Lundi 8 h 30-12 h 30 et 13 h 30-18 h · mardi 8 h 30-12 h 30 · mercredi et vendredi 8 h 30-12 h 30 et 13 h 30-16 h · jeudi sur rendez-vous · 1er et 3e samedis du mois 10 h-12 h (population). Documents en ligne : e-guichet.</p>
+    <p>CPAS, rue de la Converserie 46 : <a href="tel:+3261510060">061 51 00 60</a> · Taxi social La Locomobile : 0800 25 115 (gratuit).</p>
+    <h3 class="rh">Police, poste et recyparc</h3><p>Poste de police (zone Semois et Lesse), avenue Nestor-Martin 10B. Bureau de poste, avenue Nestor-Martin 10A.</p>
+    <p>Recyparc, lieu-dit Les Fermes à Arville (route de Grupont) : 061 61 36 52 · mardi-vendredi 10 h 30-18 h, samedi 9 h-18 h, fermé dimanche, lundi et jours fériés.</p>
+    <h3 class="rh">Venir sans voiture</h3><p>Gare de Poix-Saint-Hubert (ligne Namur-Luxembourg), route de Smuid, avec correspondances bus TEC vers le centre. Horaires : <a href="https://www.belgiantrain.be" target="_blank" rel="noopener">belgiantrain.be</a> et <a href="https://www.letec.be" target="_blank" rel="noopener">letec.be</a>.</p>
+    <h3 class="rh">Chasse et sécurité</h3><p>La Grande Forêt de Saint-Hubert est un massif de chasse : en automne et en hiver, certains chemins sont fermés les jours de battue. Les affiches posées à l'entrée des chemins priment toujours sur les infos en ligne. Chiens en laisse.</p>
+    <h3 class="rh">Au fil des saisons</h3><p>Fête de la Saint-Hubert le 3 novembre (messe sonnée par les trompes de chasse, bénédiction des animaux), Royal Juillet Musical en été, brame du cerf en septembre : dates dans l'agenda de la Maison du Tourisme.</p>
+    <p style="color:var(--mut);font-size:12px">Infos de décembre 2026 (bulletin communal, sites officiels) : horaires à confirmer avant de vous déplacer.</p></div>`;
     p.querySelectorAll('[data-k]').forEach(c=>c.onchange=()=>{const k=c.dataset.k;if(c.checked){svcOn.add(k);svcPick.add(k);}else{svcOn.delete(k);svcPick.delete(k);}showSvc();});
   }else{
-    const zone=o=>o.zone||(o.y>3800?'Lavacherie':o.y>1300?'Amberloup':'Tillet');
+    const zone=o=>o.zone||'Saint-Hubert';
     const cat=o=>LCAT.find(c=>c[3].includes(o.type))||LCAT[LCAT.length-1];
     const draw=()=>{const sel=lieuxCat;let html='<h2>Lieux à découvrir</h2><div class="lchips">'+[['all','✨','Tout']].concat(LCAT).map(c=>`<button class="chip" data-c="${c[0]}" aria-pressed="${sel===c[0]}">${c[1]} <span>${c[2]}</span></button>`).join('')+'</div>';
       for(const c of LCAT){if(sel!=='all'&&sel!==c[0])continue;const it=L.map((o,i)=>[o,i]).filter(([o])=>cat(o)===c).sort((a,b)=>zone(a[0]).localeCompare(zone(b[0]))||a[0].nom.localeCompare(b[0].nom));if(!it.length)continue;
@@ -2507,7 +2506,7 @@ function locateMe(){
     if(!inside){const km=Math.round(Math.hypot(x,y-1200)/1000),acc=pos.coords.accuracy||0;
       if(acc>1500){meLast={km,acc};return;}/* position grossière : on attend une meilleure mesure (voir minuterie) */
       meStop();
-      card(`<span class="tag">📍</span><h2>Tu n'es pas à Saint-Hubert</h2><p>Ce bouton te place sur la carte quand tu te trouves sur le territoire de Sainte-Ode.</p><p class="sub">≈ ${km} km</p>`);return;}
+      card(`<span class="tag">📍</span><h2>Tu n'es pas à Saint-Hubert</h2><p>Ce bouton te place sur la carte quand tu te trouves sur le territoire de Saint-Hubert.</p><p class="sub">≈ ${km} km</p>`);return;}
     PRES_ME={x,y,t:Date.now()};b.classList.remove('busy');b.classList.add('on');const s=meSprite();s.visible=true;s.position.set(x,Y(x,y)+3,-y);
     if(meFirst){meFirst=false;if(mode!=='air')setMode('air');flyTo(x,y,380);
       let v=null,vd=1e9;for(const o of L)if(o.type==='village'){const d=Math.hypot(o.x-x,o.y-y);if(d<vd){vd=d;v=o;}}

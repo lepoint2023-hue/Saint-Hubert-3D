@@ -60,7 +60,7 @@
   "x": 233,
   "y": -910,
   "texte": "Hameau de la section d'Arville.",
-  "zone": "Lorcy"
+  "zone": "Arville"
  },
  {
   "id": "poix",
@@ -69,7 +69,7 @@
   "x": -3687,
   "y": -2046,
   "texte": "Hameau de la section de Hatrival, avec la gare de Poix-Saint-Hubert sur la ligne 162 Namur-Luxembourg.",
-  "zone": "Poix-Saint-Hubert"
+  "zone": "Hatrival"
  },
  {
   "id": "fourneauhameau",
@@ -78,7 +78,7 @@
   "x": -291,
   "y": 4992,
   "texte": "Hameau au nord de la ville, dans la vallée de la Masblette, autour du domaine provincial du Fourneau Saint-Michel.",
-  "zone": "Fourneau Saint-Michel"
+  "zone": "Awenne"
  },
  {
   "id": "basilique",
@@ -87,7 +87,8 @@
   "x": 2137,
   "y": -1289,
   "texte": "Ancienne église abbatiale de l'abbaye bénédictine, place de l'Abbaye. Elle abrite le tombeau de saint Hubert, patron des chasseurs, et reste un lieu de pèlerinage.",
-  "pratique": "Place de l'Abbaye, 6870 Saint-Hubert"
+  "pratique": "Place de l'Abbaye, 6870 Saint-Hubert · 061 61 23 88 · basilique-sainthubert.be",
+  "zone": "Saint-Hubert"
  },
  {
   "id": "palaisabbatial",
@@ -96,15 +97,19 @@
   "x": 2072,
   "y": -1270,
   "texte": "Palais de l'abbaye, reconstruit entre 1729 et 1731 par les moines bénédictins. Il servit de prison au XXe siècle puis abrita les Archives de l'État. Il ne se visite pas.",
-  "pratique": "Place de l'Abbaye, 6870 Saint-Hubert"
+  "pratique": "Place de l'Abbaye, 6870 Saint-Hubert",
+  "zone": "Saint-Hubert"
  },
  {
   "id": "hoteldeville",
   "nom": "Hôtel de ville",
-  "type": "patrimoine",
+  "type": "info",
   "x": 2065,
   "y": -1430,
-  "texte": "Hôtel de ville de Saint-Hubert, au centre de la ville."
+  "texte": "Hôtel de ville et administration communale.",
+  "zone": "Saint-Hubert",
+  "pratique": "Place du Marché 1 · 061 26 09 66 · lun. 8 h 30-12 h 30 et 13 h 30-18 h, mar. 8 h 30-12 h 30, mer. et ven. 8 h 30-12 h 30 et 13 h 30-16 h, jeu. sur rendez-vous, 1er et 3e sam. du mois 10 h-12 h (population)",
+  "source": "https://www.saint-hubert.be"
  },
  {
   "id": "stgilles",
@@ -112,16 +117,19 @@
   "type": "patrimoine",
   "x": 1828,
   "y": -1379,
-  "texte": "Église de la ville, dont l'origine remonte au XIe siècle."
+  "texte": "Église de la ville, dont l'origine remonte au XIe siècle.",
+  "zone": "Saint-Hubert"
  },
  {
   "id": "mdt",
-  "nom": "Maison du Tourisme du Pays de Saint-Hubert",
+  "nom": "Maison du Tourisme de la Forêt de Saint-Hubert",
   "type": "info",
   "x": 2003,
   "y": -1353,
-  "texte": "Accueil touristique pour Saint-Hubert, Libramont-Chevigny et Tenneville.",
-  "pratique": "Place du Marché 15, 6870 Saint-Hubert · 061 61 30 10"
+  "texte": "Accueil touristique pour six communes : Libin, Libramont-Chevigny, Saint-Hubert, Tellin, Tenneville et Wellin. Cartes de promenades, hébergements, agenda.",
+  "pratique": "Place du Marché 15 · 061 61 30 10 · info@foretdesainthubert-tourisme.be · saint-hubert-tourisme.be",
+  "zone": "Saint-Hubert",
+  "source": "https://visitwallonia.be/fr-be/3/ou-aller/villes-wallonnes/saint-hubert/se-rendre-a-saint-hubert"
  },
  {
   "id": "parcgibier",
@@ -130,7 +138,8 @@
   "x": 1539,
   "y": -347,
   "texte": "Parc animalier en forêt, à environ 2 km du centre : un parcours d'environ 3 km permet de voir cerfs, biches, chevreuils et sangliers, en partie en semi-liberté. Aire de barbecue et jeux.",
-  "pratique": "Rue Saint-Michel 130, 6870 Saint-Hubert"
+  "pratique": "Rue Saint-Michel 130, 6870 Saint-Hubert",
+  "zone": "Saint-Hubert"
  },
  {
   "id": "fourneau",
@@ -139,7 +148,8 @@
   "x": -258,
   "y": 4957,
   "texte": "Domaine provincial avec deux musées : le musée du Fer, autour de l'ancien haut fourneau, et le musée de la Vie rurale en Wallonie, en plein air. Un arboretum et un sentier didactique sont à côté.",
-  "pratique": "Fourneau Saint-Michel 4, 6870 Saint-Hubert"
+  "pratique": "Fourneau Saint-Michel 4, 6870 Saint-Hubert",
+  "zone": "Awenne"
  },
  {
   "id": "mirwartchateau",
@@ -147,7 +157,9 @@
   "type": "patrimoine",
   "x": -6233,
   "y": 1842,
-  "texte": "Château dominant le village de Mirwart, au cœur du domaine provincial."
+  "texte": "Château dominant le village de Mirwart. Il accueille aujourd'hui un hôtel.",
+  "zone": "Mirwart",
+  "pratique": "Rue du Château 29, Mirwart · 084 45 00 20 · chateaudemirwart.com"
  },
  {
   "id": "pisciculture",
@@ -155,7 +167,8 @@
   "type": "curiosite",
   "x": -6828,
   "y": 1743,
-  "texte": "Pisciculture provinciale, dans la vallée en contrebas de Mirwart."
+  "texte": "Pisciculture provinciale, dans la vallée en contrebas de Mirwart.",
+  "zone": "Mirwart"
  },
  {
   "id": "moulinmirwart",
@@ -163,7 +176,8 @@
   "type": "patrimoine",
   "x": -6496,
   "y": 1740,
-  "texte": "Ancien moulin, au bord du ruisseau à Mirwart."
+  "texte": "Ancien moulin, au bord du ruisseau à Mirwart.",
+  "zone": "Mirwart"
  },
  {
   "id": "roialbert",
@@ -171,7 +185,8 @@
   "type": "patrimoine",
   "x": 738,
   "y": 1648,
-  "texte": "Monument dédié au roi Albert Ier, en forêt au nord de la ville."
+  "texte": "Monument dédié au roi Albert Ier, en forêt au nord de la ville.",
+  "zone": "Arville"
  },
  {
   "id": "halifax",
@@ -179,7 +194,8 @@
   "type": "patrimoine",
   "x": -949,
   "y": 1877,
-  "texte": "Mémorial en forêt, au nord-ouest de la ville."
+  "texte": "Mémorial en forêt, au nord-ouest de la ville.",
+  "zone": "Arville"
  },
  {
   "id": "grotteawenne",
@@ -187,7 +203,8 @@
   "type": "patrimoine",
   "x": -2667,
   "y": 3525,
-  "texte": "Grotte dédiée à Notre-Dame de Lourdes, à Awenne."
+  "texte": "Grotte dédiée à Notre-Dame de Lourdes, à Awenne.",
+  "zone": "Awenne"
  },
  {
   "id": "rougebonnette",
@@ -195,7 +212,8 @@
   "type": "curiosite",
   "x": -3091,
   "y": 4011,
-  "texte": "Une des fontaines d'Awenne."
+  "texte": "Une des fontaines d'Awenne.",
+  "zone": "Awenne"
  },
  {
   "id": "aerodrome",
@@ -203,7 +221,8 @@
   "type": "loisir",
   "x": 4300,
   "y": 150,
-  "texte": "Aérodrome à l'est de la ville, consacré aux loisirs aériens."
+  "texte": "Aérodrome civil au bord de la N89, entre Champlon et Saint-Hubert : planeur, motoplaneur, avion de tourisme, hélicoptère, montgolfière et ULM.",
+  "zone": "Saint-Hubert"
  },
  {
   "id": "egliseawenne",
@@ -211,7 +230,8 @@
   "type": "patrimoine",
   "x": -2769,
   "y": 4012,
-  "texte": "Église du village d'Awenne."
+  "texte": "Église du village d'Awenne.",
+  "zone": "Awenne"
  },
  {
   "id": "eglisearville",
@@ -219,7 +239,8 @@
   "type": "patrimoine",
   "x": -2013,
   "y": -647,
-  "texte": "Église du village d'Arville."
+  "texte": "Église du village d'Arville.",
+  "zone": "Arville"
  },
  {
   "id": "eglisehatrival",
@@ -227,7 +248,8 @@
   "type": "patrimoine",
   "x": 192,
   "y": -3401,
-  "texte": "Église du village de Hatrival."
+  "texte": "Église du village de Hatrival.",
+  "zone": "Hatrival"
  },
  {
   "id": "eglisevesqueville",
@@ -235,7 +257,8 @@
   "type": "patrimoine",
   "x": 3565,
   "y": -3609,
-  "texte": "Église du village de Vesqueville."
+  "texte": "Église du village de Vesqueville.",
+  "zone": "Vesqueville"
  },
  {
   "id": "egliselorcy",
@@ -243,7 +266,8 @@
   "type": "patrimoine",
   "x": 170,
   "y": -849,
-  "texte": "Église du hameau de Lorcy."
+  "texte": "Église du hameau de Lorcy.",
+  "zone": "Arville"
  },
  {
   "id": "eglisemirwart",
@@ -251,6 +275,611 @@
   "type": "patrimoine",
   "x": -5781,
   "y": 2050,
-  "texte": "Église du village de Mirwart."
+  "texte": "Église du village de Mirwart.",
+  "zone": "Mirwart"
+ },
+ {
+  "id": "osm_n1641703693",
+  "nom": "Les Gamines",
+  "type": "horeca",
+  "x": -3657,
+  "y": -2034,
+  "texte": "Restaurant.",
+  "zone": "Hatrival",
+  "pratique": "Rue des Ardennes 18, Poix-Saint-Hubert"
+ },
+ {
+  "id": "osm_n1641703761",
+  "nom": "Val de Poix",
+  "type": "hebergement",
+  "x": -3655,
+  "y": -2042,
+  "texte": "Hôtel.",
+  "zone": "Hatrival",
+  "pratique": "Rue des Ardennes 18, Poix-Saint-Hubert"
+ },
+ {
+  "id": "osm_n1747826238",
+  "nom": "Esso",
+  "type": "commerce",
+  "x": 2073,
+  "y": -1188,
+  "texte": "Station-service.",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "osm_n1810415406",
+  "nom": "Auberge-Taverne Au Bon Vivant",
+  "type": "hebergement",
+  "x": 3653,
+  "y": -3609,
+  "texte": "Hôtel.",
+  "zone": "Vesqueville"
+ },
+ {
+  "id": "osm_n4249076634",
+  "nom": "L'Orchidée",
+  "type": "commerce",
+  "x": 2089,
+  "y": -1412,
+  "texte": "Fleuriste.",
+  "zone": "Saint-Hubert",
+  "pratique": "061 61 28 14"
+ },
+ {
+  "id": "osm_n5538337368",
+  "nom": "Auberge du Grandgousier",
+  "type": "hebergement",
+  "x": -5642,
+  "y": 2053,
+  "texte": "Gîte ou chalet de vacances.",
+  "zone": "Mirwart",
+  "pratique": "Rue du Staplisse 6, Mirwart · 084 36 62 93 · grandgousier.be",
+  "source": "https://www.grandgousier.be/"
+ },
+ {
+  "id": "osm_n5584222424",
+  "nom": "La Cristalline",
+  "type": "hebergement",
+  "x": -238,
+  "y": -3859,
+  "texte": "Appartement de vacances.",
+  "zone": "Hatrival"
+ },
+ {
+  "id": "osm_n6090448823",
+  "nom": "La Borquinière",
+  "type": "hebergement",
+  "x": 1239,
+  "y": -1430,
+  "texte": "Chambres d'hôtes.",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "osm_n6299626585",
+  "nom": "Gare Coworking Space",
+  "type": "commerce",
+  "x": -3666,
+  "y": -2029,
+  "texte": "Espace de coworking.",
+  "zone": "Hatrival",
+  "pratique": "Rue des Ardennes 14, Poix-Saint-Hubert · gare.space",
+  "source": "http://gare.space/"
+ },
+ {
+  "id": "osm_n6515503010",
+  "nom": "KetchUp",
+  "type": "horeca",
+  "x": 2118,
+  "y": -1098,
+  "texte": "Petite restauration, friterie ou snack.",
+  "zone": "Saint-Hubert",
+  "pratique": "Rue du Thiers 2, Saint-Hubert"
+ },
+ {
+  "id": "osm_n6883752586",
+  "nom": "Boulangerie Stoz",
+  "type": "commerce",
+  "x": 1800,
+  "y": -1348,
+  "texte": "Boulangerie.",
+  "zone": "Saint-Hubert",
+  "pratique": "Avenue Nestor Martin 2, Saint-Hubert · 061 61 30 05"
+ },
+ {
+  "id": "osm_n6883763085",
+  "nom": "Le Saint-Gilles",
+  "type": "horeca",
+  "x": 1917,
+  "y": -1335,
+  "texte": "Restaurant.",
+  "zone": "Saint-Hubert",
+  "pratique": "Rue Saint-Gilles 28, Saint-Hubert · 061 23 28 94 · lesaintgilles.be · ven.-mar. 11 h-22 h (selon OpenStreetMap, à vérifier)",
+  "source": "http://www.lesaintgilles.be"
+ },
+ {
+  "id": "osm_n7750401986",
+  "nom": "Auberge du Prévost",
+  "type": "horeca",
+  "x": -593,
+  "y": 5713,
+  "texte": "Restaurant.",
+  "zone": "Awenne"
+ },
+ {
+  "id": "osm_n10250694472",
+  "nom": "Alice et Armand",
+  "type": "hebergement",
+  "x": 1908,
+  "y": -1338,
+  "texte": "Hébergement de groupe ou auberge.",
+  "zone": "Saint-Hubert",
+  "pratique": "0476 34 07 05 · aliceetarmand.be",
+  "source": "https://www.aliceetarmand.be/"
+ },
+ {
+  "id": "osm_n11681912336",
+  "nom": "Al Pèle",
+  "type": "horeca",
+  "x": -272,
+  "y": 4968,
+  "texte": "Restaurant.",
+  "zone": "Awenne",
+  "pratique": "084 44 59 51 · wallux.com/alpele-saint-hubert · mer.-lun. 11 h-19 h (selon OpenStreetMap, à vérifier)",
+  "source": "https://wallux.com/alpele-saint-hubert"
+ },
+ {
+  "id": "osm_n11731193360",
+  "nom": "Romain des Bois",
+  "type": "horeca",
+  "x": 1995,
+  "y": -1335,
+  "texte": "Restaurant.",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "osm_n11731193361",
+  "nom": "Il Diablo",
+  "type": "horeca",
+  "x": 1998,
+  "y": -1342,
+  "texte": "Restaurant.",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "osm_n13142525339",
+  "nom": "Boucherie Gillard Benoit",
+  "type": "commerce",
+  "x": 2109,
+  "y": -1323,
+  "texte": "Boucherie.",
+  "zone": "Saint-Hubert",
+  "pratique": "facebook.com/boucheriegillardbenoit · mar.-sam. 9 h 30-12 h 30, 14 h-18 h; fériés fermé (selon OpenStreetMap, à vérifier)",
+  "source": "https://www.facebook.com/boucheriegillardbenoit"
+ },
+ {
+  "id": "osm_n13208305284",
+  "nom": "Boulangerie du terroir",
+  "type": "commerce",
+  "x": 2004,
+  "y": -1301,
+  "texte": "Boulangerie.",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "osm_n13856347901",
+  "nom": "Hôtel Le Cor de Chasse",
+  "type": "hebergement",
+  "x": 1750,
+  "y": -1355,
+  "texte": "Chambres d'hôtes.",
+  "zone": "Saint-Hubert",
+  "pratique": "Avenue Nestor Martin 3, Saint-Hubert · 061 61 16 44 · lecordechassesainthubert.be",
+  "source": "https://lecordechassesainthubert.be"
+ },
+ {
+  "id": "osm_n14079183921",
+  "nom": "La fontaine du sabotier",
+  "type": "hebergement",
+  "x": -2948,
+  "y": 3917,
+  "texte": "Hôtel.",
+  "zone": "Awenne"
+ },
+ {
+  "id": "osm_n14085630806",
+  "nom": "La cabane",
+  "type": "horeca",
+  "x": 2045,
+  "y": -1368,
+  "texte": "Café, salon de thé.",
+  "zone": "Saint-Hubert",
+  "pratique": "0472 57 31 30 · lacabanebarista.be · lun.-mer. 7 h 30-18 h 30; ven. 7 h 30-18 h 30; sam. 8 h 30-16 h 30; dim. 8 h 30-16 h 30; jeu. fermé (selon OpenStreetMap, à vérifier)",
+  "source": "https://www.lacabanebarista.be/"
+ },
+ {
+  "id": "osm_n14086027648",
+  "nom": "La fratrie",
+  "type": "horeca",
+  "x": 2087,
+  "y": -1334,
+  "texte": "Restaurant.",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "osm_n14086035180",
+  "nom": "Punjabi",
+  "type": "horeca",
+  "x": 2037,
+  "y": -1417,
+  "texte": "Restaurant.",
+  "zone": "Saint-Hubert",
+  "pratique": "0497 02 00 82 · lun.-dim. 11 h 30-15 h,17 h 30-22 h (selon OpenStreetMap, à vérifier)"
+ },
+ {
+  "id": "osm_n14086039172",
+  "nom": "Fun'n luck",
+  "type": "commerce",
+  "x": 2121,
+  "y": -1435,
+  "texte": "Épicerie, supérette.",
+  "zone": "Saint-Hubert",
+  "pratique": "dim.,fériés 15 h-20 h; ven.,sam. 9 h-13 h,15 h-21 h 30; lun.-jeu. 9 h-13 h,15 h-20 h (selon OpenStreetMap, à vérifier)"
+ },
+ {
+  "id": "osm_n14086068974",
+  "nom": "Entre pot's",
+  "type": "horeca",
+  "x": 2062,
+  "y": -1344,
+  "texte": "Restaurant.",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "osm_n14086114038",
+  "nom": "Au parvis",
+  "type": "horeca",
+  "x": 2096,
+  "y": -1331,
+  "texte": "Café, salon de thé.",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "osm_n14087082766",
+  "nom": "Cass'Dale",
+  "type": "horeca",
+  "x": 2002,
+  "y": -1294,
+  "texte": "Petite restauration, friterie ou snack.",
+  "zone": "Saint-Hubert",
+  "pratique": "mar.-dim. 11 h 30-14 h,17 h 30-21 h (selon OpenStreetMap, à vérifier)"
+ },
+ {
+  "id": "osm_n14087099790",
+  "nom": "Night and Day",
+  "type": "commerce",
+  "x": 1936,
+  "y": -1157,
+  "texte": "Épicerie, supérette.",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "osm_n14087156328",
+  "nom": "Oh! Les petites folies",
+  "type": "commerce",
+  "x": 2016,
+  "y": -1382,
+  "texte": "Vêtements.",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "osm_n14087190094",
+  "nom": "L'ancien hopital",
+  "type": "hebergement",
+  "x": 2049,
+  "y": -1209,
+  "texte": "Hôtel.",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "osm_n14087221554",
+  "nom": "Au p'tit cabanon",
+  "type": "horeca",
+  "x": 2385,
+  "y": -872,
+  "texte": "Bar.",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "osm_w130659750",
+  "nom": "Lidl",
+  "type": "commerce",
+  "x": 1309,
+  "y": -1341,
+  "texte": "Supermarché.",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "osm_w219375370",
+  "nom": "Dema",
+  "type": "commerce",
+  "x": 2061,
+  "y": -1123,
+  "texte": "Bricolage.",
+  "zone": "Saint-Hubert",
+  "pratique": "Avenue des Chasseurs Ardennais 1, Saint-Hubert"
+ },
+ {
+  "id": "osm_w219375376",
+  "nom": "Garage Ford Borcy et Fils",
+  "type": "commerce",
+  "x": 2262,
+  "y": -1907,
+  "texte": "Garage automobile.",
+  "zone": "Saint-Hubert",
+  "pratique": "Rue du Mont, Saint-Hubert"
+ },
+ {
+  "id": "osm_w219545015",
+  "nom": "ALDI",
+  "type": "commerce",
+  "x": 1647,
+  "y": -1190,
+  "texte": "Supermarché.",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "osm_w219640498",
+  "nom": "Garage Pierret",
+  "type": "commerce",
+  "x": 1896,
+  "y": -1156,
+  "texte": "Garage automobile.",
+  "zone": "Saint-Hubert",
+  "pratique": "Pré sous la Ville 8, Saint-Hubert"
+ },
+ {
+  "id": "osm_w219788028",
+  "nom": "Shell",
+  "type": "commerce",
+  "x": 1939,
+  "y": -1159,
+  "texte": "Station-service.",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "osm_w219788032",
+  "nom": "Carrefour Market",
+  "type": "commerce",
+  "x": 1866,
+  "y": -1125,
+  "texte": "Supermarché.",
+  "zone": "Saint-Hubert",
+  "pratique": "Pré sous la Ville 7, Saint-Hubert · lun.-sam. 8 h 30-19 h; dim. 9 h-12 h (selon OpenStreetMap, à vérifier)"
+ },
+ {
+  "id": "osm_w344081666",
+  "nom": "Bibliothèque publique de Saint-Hubert",
+  "type": "info",
+  "x": 1698,
+  "y": -1562,
+  "texte": "Bibliothèque publique.",
+  "zone": "Saint-Hubert",
+  "pratique": "Avenue Paul Poncelet, Saint-Hubert"
+ },
+ {
+  "id": "osm_w345545159",
+  "nom": "Total",
+  "type": "commerce",
+  "x": 2239,
+  "y": -1915,
+  "texte": "Station-service.",
+  "zone": "Saint-Hubert",
+  "pratique": "Rue du Mont, Saint-Hubert"
+ },
+ {
+  "id": "osm_w425595680",
+  "nom": "Maison de Borky",
+  "type": "horeca",
+  "x": 2032,
+  "y": -1354,
+  "texte": "Petite restauration, friterie ou snack.",
+  "zone": "Saint-Hubert",
+  "pratique": "Place de l'Abbaye 1, Saint-Hubert"
+ },
+ {
+  "id": "osm_w425615689",
+  "nom": "Codebar",
+  "type": "horeca",
+  "x": 2051,
+  "y": -1374,
+  "texte": "Bar.",
+  "zone": "Saint-Hubert",
+  "pratique": "Place du Marché 25, Saint-Hubert · codebar.be",
+  "source": "http://www.codebar.be"
+ },
+ {
+  "id": "osm_w425615690",
+  "nom": "Le Miami",
+  "type": "horeca",
+  "x": 2052,
+  "y": -1378,
+  "texte": "Café, bistrot.",
+  "zone": "Saint-Hubert",
+  "pratique": "Place du Marché 26, Saint-Hubert"
+ },
+ {
+  "id": "osm_w425615691",
+  "nom": "Restaurant Le chalet de la forêt",
+  "type": "horeca",
+  "x": 2046,
+  "y": -1371,
+  "texte": "Restaurant.",
+  "zone": "Saint-Hubert",
+  "pratique": "Place du Marché 24, Saint-Hubert"
+ },
+ {
+  "id": "osm_w773094426",
+  "nom": "Trafic",
+  "type": "commerce",
+  "x": 1388,
+  "y": -1329,
+  "texte": "Supermarché.",
+  "zone": "Saint-Hubert",
+  "pratique": "Avenue Nestor Martin 111, Saint-Hubert"
+ },
+ {
+  "id": "osm_w842201926",
+  "nom": "Ô55 Veranda Gourmande",
+  "type": "horeca",
+  "x": -5183,
+  "y": 2645,
+  "texte": "Restaurant.",
+  "zone": "Mirwart",
+  "pratique": "Rue du Bois d'Oingt 55, Mirwart · 084 36 67 38 · o55.be",
+  "source": "https://www.o55.be/"
+ },
+ {
+  "id": "osm_w934424902",
+  "nom": "Crelan",
+  "type": "commerce",
+  "x": 2141,
+  "y": -1110,
+  "texte": "Banque.",
+  "zone": "Saint-Hubert",
+  "pratique": "Place du Fays 5, Saint-Hubert · 061 61 21 85"
+ },
+ {
+  "id": "osm_w1071943722",
+  "nom": "Gîte L'Atelier",
+  "type": "hebergement",
+  "x": 2163,
+  "y": -1401,
+  "texte": "Gîte ou chalet de vacances.",
+  "zone": "Saint-Hubert",
+  "pratique": "Rue Herman 8, Saint-Hubert · 0486 87 60 45 · gite-latelier.be",
+  "source": "https://www.gite-latelier.be/"
+ },
+ {
+  "id": "osm_w1361790455",
+  "nom": "Multipharma",
+  "type": "sante",
+  "x": 1895,
+  "y": -1369,
+  "texte": "Pharmacie.",
+  "zone": "Saint-Hubert",
+  "pratique": "Rue Saint-Gilles 23 · 061 61 34 91 · pharmacies de garde : pharmacie.be ou 0903 99 000"
+ },
+ {
+  "id": "osm_w1361790468",
+  "nom": "Boucherie Champion",
+  "type": "commerce",
+  "x": 1999,
+  "y": -1361,
+  "texte": "Boucherie.",
+  "zone": "Saint-Hubert",
+  "pratique": "Place du Marché 14, Saint-Hubert"
+ },
+ {
+  "id": "osm_w1361790498",
+  "nom": "Boulangerie Patisserie Arnould",
+  "type": "commerce",
+  "x": 2030,
+  "y": -1411,
+  "texte": "Boulangerie.",
+  "zone": "Saint-Hubert",
+  "pratique": "Place du Marché 6, Saint-Hubert · mer.-lun. 7 h-18 h 30 (selon OpenStreetMap, à vérifier)"
+ },
+ {
+  "id": "osm_w1361790514",
+  "nom": "IR Gold barbershhop",
+  "type": "commerce",
+  "x": 2015,
+  "y": -1390,
+  "texte": "Coiffeur.",
+  "zone": "Saint-Hubert",
+  "pratique": "Place du Marché 9, Saint-Hubert · mar.-ven. 9 h-18 h; sam.,dim. 9 h-19 h (selon OpenStreetMap, à vérifier)"
+ },
+ {
+  "id": "osm_w456983422",
+  "nom": "Landal Nature Park Saint-Hubert",
+  "type": "hebergement",
+  "x": -3091,
+  "y": -1800,
+  "texte": "Gîte ou chalet de vacances.",
+  "zone": "Hatrival",
+  "pratique": "landal.com/parks/nature-parc-saint-hubert",
+  "source": "https://www.landal.com/parks/nature-parc-saint-hubert"
+ },
+ {
+  "id": "maisonmedicale",
+  "nom": "Maison médicale Lhomme et Santé",
+  "type": "sante",
+  "x": 2032,
+  "y": -1608,
+  "texte": "Maison médicale (position approximative sur la carte).",
+  "pratique": "Rue de la Comane 17B · 061 86 02 33 · contact@mmls.be",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "cpas",
+  "nom": "CPAS de Saint-Hubert",
+  "type": "info",
+  "x": 2385,
+  "y": -1040,
+  "texte": "Centre public d'action sociale (position approximative sur la carte).",
+  "pratique": "Rue de la Converserie 46 · 061 51 00 60",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "poste",
+  "nom": "Bureau de poste",
+  "type": "info",
+  "x": 1720,
+  "y": -1318,
+  "texte": "Bureau de poste bpost.",
+  "pratique": "Avenue Nestor-Martin 10A",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "recyparc",
+  "nom": "Recyparc de Saint-Hubert",
+  "type": "info",
+  "x": -360,
+  "y": 457,
+  "texte": "Parc à conteneurs IDELUX.",
+  "pratique": "Lieu-dit Les Fermes, route de Grupont, Arville · 061 61 36 52 · mar.-ven. 10 h 30-18 h, sam. 9 h-18 h, fermé dim., lun. et jours fériés",
+  "zone": "Arville"
+ },
+ {
+  "id": "gare",
+  "nom": "Gare de Poix-Saint-Hubert",
+  "type": "info",
+  "x": -3666,
+  "y": -2029,
+  "texte": "Gare SNCB sur la ligne Namur-Luxembourg, avec automates de vente, correspondances bus et parking.",
+  "pratique": "Route de Smuid, Poix-Saint-Hubert",
+  "source": "https://www.belgiantrain.be/fr/station-information/luxembourg/poix-saint-hubert",
+  "zone": "Hatrival"
+ },
+ {
+  "id": "police",
+  "nom": "Poste de police de Saint-Hubert",
+  "type": "info",
+  "x": 1709,
+  "y": -1312,
+  "texte": "Poste de la zone de police Semois et Lesse.",
+  "pratique": "Avenue Nestor-Martin 10B · urgence : 101",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "escapade",
+  "nom": "Gîte l'Escapade",
+  "type": "hebergement",
+  "x": 2122,
+  "y": -1105,
+  "texte": "Gîte au centre de Saint-Hubert (position approximative).",
+  "pratique": "Rue du Thiers 3 · gitesainthubert.be",
+  "zone": "Saint-Hubert"
  }
 ]
