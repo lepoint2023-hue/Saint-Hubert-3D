@@ -925,13 +925,14 @@
  },
  {
   "id": "cerfcrucifere",
-  "nom": "Fontaine du cerf crucifère",
+  "nom": "Statue du cerf crucifère",
   "type": "curiosite",
   "x": 2113,
   "y": -1151,
-  "texte": "Le cerf portant une croix entre ses bois est le symbole de la légende de saint Hubert : selon la tradition, cette vision provoqua sa conversion. Il est devenu l'emblème de la ville.",
+  "texte": "Fontaine monumentale en bronze au centre de la place du Fays, inaugurée le 29 juin 2002 lors de la rénovation de la place. Le cerf se dresse au-dessus des jets d'eau, entouré de trompes de chasse. La légende : un Vendredi saint, plutôt que de prier, le jeune Hubert, noble passionné de chasse, poursuit un cerf en forêt. L'animal se retourne, une croix lumineuse entre ses bois, et une voix l'appelle à changer de vie. Hubert renonce à la chasse effrénée et se consacre à la foi. Ce que disent les historiens : l'épisode a été ajouté tardivement à sa vie, au Moyen Âge, en reprenant une légende plus ancienne, celle de saint Eustache. Le vrai Hubert, mort en 727, fut évêque de Tongres-Maastricht après saint Lambert et joua un grand rôle dans l'évangélisation des Ardennes et l'essor de Liège. Ses reliques, transférées en 825 à l'abbaye d'Andage, ont donné son nom à la ville. Fêté le 3 novembre, il est le patron des chasseurs, des forestiers, des chiens et des chevaux, et le protecteur traditionnel contre la rage.",
   "pratique": "Place du Fays",
-  "zone": "Saint-Hubert"
+  "zone": "Saint-Hubert",
+  "source": "https://www.foretdesainthubert-tourisme.be/details/ALD-01-08H4-4G03&type=11/"
  },
  {
   "id": "hurtebise",
