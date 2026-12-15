@@ -396,7 +396,7 @@ function indexBuildings(){
     let cx=0,cy=0;for(const q of p){cx+=q[0];cy+=q[1];}cx/=p.length;cy/=p.length;
     const kind=['church','religious','chapel','public','school'].includes(ty)?'pub':['farm_auxiliary','warehouse','barn','shed','garage','garages','industrial','stable'].includes(ty)?'aux':ty==='farm'?'farm':'house';
     const R=rect(p),ar=area(p);
-    BL.push({idx,p,t,ty,h,cx,cy,kind,R,ar,special:(t.amenity==='shelter'||t.building==='roof'||t.building==='carport')?'shelter':t.name==='Église Saint-Ouen'?'church':t.name==='Église Saint-Aubain'?'staubin':t.name==='Chapelle de la Bonne Dame'?'bonnedame':t.name==='Château-ferme de Laval'?'castle:laval':t.name==='Château du Celly'?'castle:celly':t.name==='Château de Le Jardin'?'castle:jardin':t.name==='Petit Chateau De Beauplateau'?'castle:beauplateau':(Math.hypot(cx+392,cy-2919)<3&&ty==='public')?'castle:commune':(Math.hypot(cx+35,cy-2607)<4&&ar>1500)?'castle:ambra':(t.building==='church'&&t.name!=='Église Saint-Ouen')?'churchG':t.building==='chapel'&&!/Grotte/.test(t.name||'')?'chapel':(ty==='religious'&&Math.hypot(cx-75,cy-150)<60?'tower':null)});
+    BL.push({idx,p,t,ty,h,cx,cy,kind,R,ar,special:(SITE==='sh'&&SH_SPECIAL[t.name])?SH_SPECIAL[t.name]:(t.amenity==='shelter'||t.building==='roof'||t.building==='carport')?'shelter':t.name==='Église Saint-Ouen'?'church':t.name==='Église Saint-Aubain'?'staubin':t.name==='Chapelle de la Bonne Dame'?'bonnedame':t.name==='Château-ferme de Laval'?'castle:laval':t.name==='Château du Celly'?'castle:celly':t.name==='Château de Le Jardin'?'castle:jardin':t.name==='Petit Chateau De Beauplateau'?'castle:beauplateau':(Math.hypot(cx+392,cy-2919)<3&&ty==='public')?'castle:commune':(Math.hypot(cx+35,cy-2607)<4&&ar>1500)?'castle:ambra':(t.building==='church'&&t.name!=='Église Saint-Ouen')?'churchG':t.building==='chapel'&&!/Grotte/.test(t.name||'')?'chapel':(ty==='religious'&&Math.hypot(cx-75,cy-150)<60?'tower':null)});
     const xs=p.map(q=>q[0]),ys=p.map(q=>q[1]);
     for(let i=Math.floor(Math.min(...xs)/BK);i<=Math.floor(Math.max(...xs)/BK);i++)for(let j=Math.floor(Math.min(...ys)/BK);j<=Math.floor(Math.max(...ys)/BK);j++){const kk=bkey(i,j);if(!BUCK.has(kk))BUCK.set(kk,[]);BUCK.get(kk).push(p);}
     if(t.name&&t.name!=='Église Saint-Ouen'&&!(L||[]).some(o=>Math.hypot(o.x-cx,o.y-cy)<90))labels.push({name:t.name,x:cx,y:cy,dz:h+5,cls:''});
@@ -437,7 +437,10 @@ function buildBuildings(){BIDX=null;HN=null;
     const grp=new THREE.Group();grp.position.y=top;grp.userData=B;
     const shp=new THREE.Shape();p.forEach((q,k)=>k?shp.lineTo(q[0],q[1]):shp.moveTo(q[0],q[1]));
     const OV=D.b[B.idx][5]||null,style=OV&&OV.w||wallStyle(B),wv=OV&&OV.v!=null?OV.v:Math.floor(hsh(B.idx*13+5)*4),rMat=roofMat(B,kind==='aux'?M.metal:M.slate);
-    if(B.special==='church'){buildChurch(grp,B,shp,bury);}
+    if(B.special==='basilique'){buildBasilique(grp,B,bury);}
+    else if(B.special==='stgilles'){buildChurchG(grp,B,bury,{wall:'schist',s:5.6,h:13,sp:15,sides:8,apse:0,eave:6.5});}
+    else if(B.special&&B.special.startsWith('castle:')&&SITE==='sh'){buildCastleSH(grp,B,bury,B.special.slice(7));}
+    else if(B.special==='church'){buildChurch(grp,B,shp,bury);}
     else if(B.special==='staubin'){buildStAubin(grp,B,bury);}
     else if(B.special==='bonnedame'){buildBonneDame(grp,B,bury,top);}
     else if(B.special&&B.special.startsWith('castle:')){buildCastle(grp,B,bury,B.special.slice(7),OV);}
@@ -538,6 +541,12 @@ function rmat(k){if(RMAT[k])return RMAT[k];let m;
   else if(k==='glass')m=new THREE.MeshLambertMaterial({color:0x2a3540,side:THREE.DoubleSide});
   else if(k==='clock')m=new THREE.MeshLambertMaterial({color:0xf8f8f4,side:THREE.DoubleSide});
   else if(k==='iron')m=new THREE.MeshLambertMaterial({color:0x222222});
+  else if(k==='bronze')m=new THREE.MeshLambertMaterial({color:0x4d574f});
+  else if(k==='gold')m=new THREE.MeshLambertMaterial({color:0xc9a227,emissive:0x2a1e00});
+  else if(k==='brick'||k==='limestone'||k==='sandstone'){const [c,x]=cvs(256,256);
+    if(k==='brick'){x.fillStyle='#b9a99a';x.fillRect(0,0,256,256);for(let r=0;r<32;r++){const off=(r%2)*14;for(let X=-28;X<256;X+=28){const t=170+Math.random()*40|0;x.fillStyle=`rgb(${t+30},${t*0.52|0},${t*0.36|0})`;x.fillRect(X+off+1,r*8+1,26,6);}}}
+    else{const lim=k==='limestone';x.fillStyle=lim?'#9b9b96':'#8a7556';x.fillRect(0,0,256,256);for(let y=0;y<256;){const hh=lim?30:12+Math.random()*10;for(let xx=-30;xx<256;){const w=lim?60+Math.random()*30:20+Math.random()*30,g=Math.random();x.fillStyle=lim?`rgb(${178+g*22|0},${178+g*22|0},${174+g*20|0})`:`rgb(${168+g*40|0},${140+g*34|0},${98+g*26|0})`;x.fillRect(xx+1,y+1,w-2,hh-2);xx+=w;}y+=hh;}}
+    const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;m=new THREE.MeshLambertMaterial({map:t,side:THREE.DoubleSide});}
   return RMAT[k]=m;}
 function uvBox(m,s){/* répète la texture selon la taille réelle */const g=m.geometry,pa=g.attributes.position,uv=g.attributes.uv,n=g.attributes.normal;
   for(let i=0;i<pa.count;i++){const x=pa.getX(i),y=pa.getY(i),z=pa.getZ(i),ax=Math.abs(n.getX(i)),az=Math.abs(n.getZ(i));uv.setXY(i,(ax>0.5?z:x)/s,(Math.abs(n.getY(i))>0.5?z:y)/s);}uv.needsUpdate=true;return m;}
@@ -609,7 +618,7 @@ function buildMonuments(){if(monGroup){scene.remove(monGroup);monGroup.traverse(
     if(t.historic==='wayside_cross')cross(x,y,hsh(Math.round(x+y*3))>0.5);
     else if(t.historic==='wayside_shrine'){const z=G0(x,y);add(new THREE.Mesh(new THREE.BoxGeometry(0.8,2.0,0.7),st),x,y,z+0.9);add(new THREE.Mesh(new THREE.ConeGeometry(0.72,0.55,4),M.slate),x,y,z+2.15,Math.PI/4);}
     else if(t.historic==='memorial'&&Math.hypot(x+1284,y-4834)>5&&Math.hypot(x-2835,y-4116)>8){const z=G0(x,y);add(new THREE.Mesh(new THREE.BoxGeometry(1.6,0.4,1.6),bl),x,y,z+0.1);add(new THREE.Mesh(new THREE.BoxGeometry(0.8,1.4,0.8),bl),x,y,z+1.0);add(new THREE.Mesh(new THREE.CylinderGeometry(0.18,0.38,2.2,4),bl),x,y,z+2.8,Math.PI/4);}}
-  /* monument aux morts de Lavacherie : socle, plaque, obélisque */{const x=-1284,y=4834,z=G0(x,y);
+  if(SITE==='so'){/* monument aux morts de Lavacherie : socle, plaque, obélisque */{const x=-1284,y=4834,z=G0(x,y);
     add(new THREE.Mesh(new THREE.BoxGeometry(2.6,0.35,2.6),bl),x,y,z+0.1);add(new THREE.Mesh(new THREE.BoxGeometry(2.0,0.35,2.0),bl),x,y,z+0.45);
     add(new THREE.Mesh(new THREE.BoxGeometry(1.25,1.7,1.25),bl),x,y,z+1.45);add(new THREE.Mesh(new THREE.BoxGeometry(1.45,0.22,1.45),bl),x,y,z+2.4);
     add(new THREE.Mesh(new THREE.CylinderGeometry(0.24,0.5,3.2,4),bl),x,y,z+4.1,Math.PI/4);add(new THREE.Mesh(new THREE.ConeGeometry(0.3,0.5,4),bl),x,y,z+5.95,Math.PI/4);
@@ -617,6 +626,7 @@ function buildMonuments(){if(monGroup){scene.remove(monGroup);monGroup.traverse(
   /* mémorial de la 326e Compagnie médicale : muret de schiste, plaque de granit noir */{const x=2835,y=4116,z=G0(x,y);
     add(new THREE.Mesh(new THREE.BoxGeometry(4.6,0.25,2.4),bl),x,y,z+0.05);add(new THREE.Mesh(new THREE.BoxGeometry(3.4,1.6,0.6),sc),x,y,z+0.9);add(new THREE.Mesh(new THREE.BoxGeometry(3.6,0.14,0.75),M.slate),x,y,z+1.75);
     const g=new THREE.Mesh(new THREE.PlaneGeometry(2.7,1.15),rmat('granite'));g.position.set(x,z+0.95,-y+0.31);monGroup.add(g);}
+  }
   /* murs de pierre autour des cimetières */{const P1=[],P2=[],U1=[],U2=[],tmp=new THREE.Mesh();
     const push=(geo,P,U)=>{const g=geo.toNonIndexed();const pa=g.attributes.position,uv=g.attributes.uv;for(let i=0;i<pa.count;i++){P.push(pa.getX(i),pa.getY(i),pa.getZ(i));U.push(uv.getX(i),uv.getY(i));}g.dispose();};
     for(const l of D.l){if(!['cemetery','grave_yard'].includes(l[0])||l[1].length<6)continue;const a=l[1];const n=a.length/2;
@@ -633,7 +643,8 @@ function buildMonuments(){if(monGroup){scene.remove(monGroup);monGroup.traverse(
           const c=new THREE.BoxGeometry(ln,0.14,0.66);tmp.geometry=c;uvBox(tmp,2);c.rotateY(th);c.translate(cx,top+0.07,-cy);push(c,P2,U2);c.dispose();}}}
     const mk=(P,U,mat)=>{if(!P.length)return;const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(U,2));g.computeVertexNormals();const m=new THREE.Mesh(g,mat);m.castShadow=m.receiveShadow=true;monGroup.add(m);};
     mk(P1,U1,rmat('schist'));mk(P2,U2,rmat('bluestone'));}
-  /* écoles : cour en surbrillance, zone 30 peinte sur la route, panneaux « ZONE 30 – école » */{const SCH=[[-106,79],[-1380,4690],[1312,3055],[3662,255]];
+  if(SITE==='sh')buildSHMon(add,G0);
+  if(SITE==='so'){/* écoles : cour en surbrillance, zone 30 peinte sur la route, panneaux « ZONE 30 – école » */{const SCH=[[-106,79],[-1380,4690],[1312,3055],[3662,255]];
     const yel=new THREE.MeshBasicMaterial({color:0xffd23f,transparent:true,opacity:0.35,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-4});
     for(const l of D.l){if(l[0]!=='school'||l[1].length<6)continue;const a=l[1];let cx=0,cy=0;for(let i=0;i<a.length;i+=2){cx+=a[i];cy+=a[i+1];}cx/=a.length/2;cy/=a.length/2;if(!SCH.some(s=>Math.hypot(s[0]-cx,s[1]-cy)<120))continue;
       const sh=new THREE.Shape();for(let i=0;i<a.length;i+=2)i?sh.lineTo(a[i],a[i+1]):sh.moveTo(a[i],a[i+1]);const g=new THREE.ShapeGeometry(sh);const pa=g.attributes.position;for(let i=0;i<pa.count;i++){const x=pa.getX(i),y=pa.getY(i);pa.setXYZ(i,x,G0(x,y)+0.2,-y);}monGroup.add(new THREE.Mesh(g,yel));}
@@ -719,6 +730,113 @@ function buildMonuments(){if(monGroup){scene.remove(monGroup);monGroup.traverse(
     const span=len/3.6,rA=span/2;const w0=wlv-base;for(const c of [-len*0.29,0,len*0.29]){const hole=new THREE.Path();const spring=Math.max(w0+0.3,H-1.0-rA);hole.moveTo(c-rA,w0);hole.lineTo(c-rA,spring);hole.absarc(c,spring,rA,Math.PI,0,true);hole.lineTo(c+rA,w0);hole.lineTo(c-rA,w0);sh.holes.push(hole);}
     const g=new THREE.ExtrudeGeometry(sh,{depth:Wb,bevelEnabled:false});g.translate(0,0,-Wb/2);const m=new THREE.Mesh(g,st);m.position.set((ax+bx)/2,base,-(ay+by)/2);m.rotation.y=ang;m.castShadow=m.receiveShadow=true;monGroup.add(m);
     uvBox(m,2.4);for(const s of [-1,1]){const pa=new THREE.Mesh(new THREE.BoxGeometry(len+0.4,0.85,0.35),st);pa.position.set((ax+bx)/2-uy*s*(Wb/2-0.17),deck+0.42,-((ay+by)/2+ux*s*(Wb/2-0.17)));pa.rotation.y=ang;pa.castShadow=true;monGroup.add(pa);}}
+}
+}
+
+/* ---------- Saint-Hubert : édifices et monuments remarquables, modelés d'après photos ---------- */
+const SH_SPECIAL={'Basilique des Saints-Pierre-et-Paul':'basilique','Palais abbatial de Saint-Hubert':'castle:palais','Château de Mirwart':'castle:mirwart','Monastère Notre-Dame d’Hurtebise':'castle:hurtebise','Hôtel de ville de Saint-Hubert':'castle:hdv','Église Saint-Gilles':'stgilles'};
+function lathe(prof,mat,seg=20){const g=new THREE.LatheGeometry(prof.map(p=>new THREE.Vector2(p[0],p[1])),seg);const m=new THREE.Mesh(g,mat);m.castShadow=true;return m;}
+/* dôme bulbeux à lanterne (basilique, château) */
+function onionDome(grp,x,y,z,r,o={}){const SL=o.mat||M.slate,dk=rmat('dark');
+  const b=lathe([[0,0],[r*0.92,0],[r*1.05,r*0.35],[r*1.0,r*0.75],[r*0.7,r*1.15],[r*0.3,r*1.45],[r*0.12,r*1.65],[0,r*1.72]],SL);b.position.set(x,z,-y);grp.add(b);
+  let t=z+r*1.55;if(o.lantern!==false){const l=new THREE.Mesh(new THREE.CylinderGeometry(r*0.26,r*0.3,r*0.7,8),o.lmat||rmat('limestone'));l.position.set(x,t+r*0.35,-y);grp.add(l);
+    const d2=lathe([[0,0],[r*0.34,0],[r*0.32,r*0.2],[r*0.18,r*0.42],[0,r*0.55]],SL,12);d2.position.set(x,t+r*0.7,-y);grp.add(d2);t+=r*1.2;}
+  const sp=new THREE.Mesh(new THREE.CylinderGeometry(0.06,0.08,2.2,6),dk);sp.position.set(x,t+1.1,-y);grp.add(sp);
+  if(o.cross!==false){const c=new THREE.Mesh(new THREE.BoxGeometry(0.9,0.09,0.09),dk);c.position.set(x,t+1.6,-y);grp.add(c);}
+  else{const c=new THREE.Mesh(new THREE.ConeGeometry(0.25,0.6,4),rmat('gold'));c.position.set(x,t+2.4,-y);grp.add(c);}}
+function roundTower(grp,x,y,r,hh,mat,bury,dome){const c=new THREE.Mesh(new THREE.CylinderGeometry(r,r*1.04,hh+bury,20),mat);c.position.set(x,(hh-bury)/2,-y);c.castShadow=c.receiveShadow=true;grp.add(c);
+  {const g=c.geometry,pa=g.attributes.position,uv=g.attributes.uv;for(let i=0;i<pa.count;i++)uv.setXY(i,(Math.atan2(pa.getZ(i),pa.getX(i))+Math.PI)*r/3,pa.getY(i)/3);uv.needsUpdate=true;}
+  const cn=new THREE.Mesh(new THREE.CylinderGeometry(r*1.08,r*1.08,0.35,20),rmat('bluestone'));cn.position.set(x,hh,-y);grp.add(cn);
+  /* fenêtres sur le pourtour */const gl=rmat('glass');for(let f=1;f*3.4<hh-1;f++)for(let k=0;k<3;k++){const a=k*2.1+f*0.7,w=new THREE.Mesh(new THREE.PlaneGeometry(0.8,1.3),gl);w.position.set(x+Math.cos(a)*(r+0.03),f*3.4-0.6,-(y+Math.sin(a)*(r+0.03)));w.rotation.y=Math.PI/2-a;grp.add(w);}
+  if(dome==='onion')onionDome(grp,x,y,hh+0.15,r*1.02,{lmat:mat});
+  else{const d=lathe([[0,0],[r*1.1,0],[r*1.05,r*0.45],[r*0.75,r*0.9],[r*0.3,r*1.15],[0,r*1.2]],M.slate);d.position.set(x,hh+0.15,-y);grp.add(d);
+    const l=new THREE.Mesh(new THREE.CylinderGeometry(r*0.18,r*0.2,r*0.6,8),M.slate);l.position.set(x,hh+r*1.4,-y);grp.add(l);
+    const s=new THREE.Mesh(new THREE.ConeGeometry(r*0.2,r*0.9,8),M.slate);s.position.set(x,hh+r*2.1,-y);grp.add(s);
+    const f=new THREE.Mesh(new THREE.CylinderGeometry(0.05,0.05,1.4,5),rmat('iron'));f.position.set(x,hh+r*2.6+0.5,-y);grp.add(f);}}
+/* basilique Saints-Pierre-et-Paul : nef de pierre, façade baroque à deux tours coiffées de bulbes */
+function buildBasilique(grp,B,bury){const R0=B.R,R=(R0.u1-R0.u0)>=(R0.v1-R0.v0)?R0:{ux:-R0.uy,uy:R0.ux,u0:R0.v0,u1:R0.v1,v0:-R0.u1,v1:-R0.u0},K=rkit(grp,R),L=rmat('limestone'),dk=rmat('dark'),gl=rmat('glass');
+  const vm=(R.v0+R.v1)/2,Wd=R.v1-R.v0,Ln=R.u1-R.u0;const west=K.at(R.u0,vm)[0]<K.at(R.u1,vm)[0];const sg=west?1:-1,uW=west?R.u0:R.u1,uE=west?R.u1:R.u0,fw=west?'u-':'u+';
+  const eave=15;{const shp=new THREE.Shape();B.p.forEach((q,k)=>k?shp.lineTo(q[0],q[1]):shp.moveTo(q[0],q[1]));const eg=new THREE.ExtrudeGeometry(shp,{depth:eave+bury,bevelEnabled:false});eg.rotateX(-Math.PI/2);
+    const w=new THREE.Mesh(eg,L);w.position.y=-bury;w.castShadow=w.receiveShadow=true;grp.add(w);const g=w.geometry,pa=g.attributes.position,uv=g.attributes.uv;for(let i=0;i<pa.count;i++)uv.setXY(i,(pa.getX(i)-pa.getZ(i))/4,pa.getY(i)/4);uv.needsUpdate=true;}
+  const s=Math.min(8.5,Wd*0.32),fd=Math.min(6,Ln*0.1),uF=uW+sg*fd,th=31;
+  const u=(a,b)=>[Math.min(a,b),Math.max(a,b)];let [a0,a1]=u(uF,uE);
+  K.gable(a0,a1,R.v0+1,R.v1-1,eave,eave+(Wd-2)/2*0.62,0.5,M.slate,L);
+  /* hautes fenêtres de la nef */const n=Math.max(4,Math.round(Math.abs(uE-uF)/6));for(let k=0;k<n;k++){const uu=uF+(uE-uF)*(k+0.5)/n;K.arch(uu,R.v0-0.05,'v-',1.8,5,7.5,gl);K.arch(uu,R.v1+0.05,'v+',1.8,5,7.5,gl);}
+  /* frontispice entre les tours */[a0,a1]=u(uW,uF);uvBox(K.box(a0,a1,R.v0+s,R.v1-s,-bury,24,L),4);
+  const ped=K.tri([K.P(uW,R.v0+s,24),K.P(uW,R.v1-s,24),K.P(uW,vm,29),K.P(uF,R.v0+s,24),K.P(uF,vm,29),K.P(uF,R.v1-s,24)],L);
+  K.tri([K.P(uW,R.v0+s,24),K.P(uF,R.v0+s,24),K.P(uF,vm,29),K.P(uW,R.v0+s,24),K.P(uF,vm,29),K.P(uW,vm,29),K.P(uW,R.v1-s,24),K.P(uW,vm,29),K.P(uF,vm,29),K.P(uW,R.v1-s,24),K.P(uF,vm,29),K.P(uF,R.v1-s,24)],M.slate);
+  /* cartouche doré, statue, horloge, grande baie et portail */const cu=uW-sg*0.08;
+  {const [x,y]=K.at(cu,vm);const c=new THREE.Mesh(new THREE.BoxGeometry(0.25,3.2,4.2),rmat('gold'));c.position.set(x,25.8,-y);c.rotation.y=K.rot;grp.add(c);
+    const st=new THREE.Mesh(new THREE.CylinderGeometry(0.35,0.45,2.2,8),rmat('gold'));const [x2,y2]=K.at(uW+sg*fd*0.5,vm);st.position.set(x2,30.2,-y2);grp.add(st);
+    const ck=new THREE.Mesh(new THREE.CircleGeometry(1.3,28),rmat('clock'));ck.position.set(x,21.2,-y);ck.rotation.y=K.rot+{'u+':0,'u-':Math.PI}[fw]+Math.PI/2;grp.add(ck);
+    const rg=new THREE.Mesh(new THREE.RingGeometry(1.3,1.6,28),rmat('limestone'));rg.position.copy(ck.position);rg.rotation.copy(ck.rotation);grp.add(rg);}
+  K.arch(cu,vm,fw,3.4,11.5,6.8,gl);K.arch(cu,vm,fw,3.6,0,6.4,rmat('wood'));K.arch(cu-sg*0.02,vm,fw,4.6,0,7.4,dk,0.04);
+  /* corniches */for(const hh of [8,15.5,24]){const [x,y]=K.at((uW+uF)/2,vm);const c=new THREE.Mesh(new THREE.BoxGeometry(Math.abs(fd)+0.5,0.45,Wd+0.5),L);c.position.set(x,hh,-y);c.rotation.y=K.rot;grp.add(c);}
+  /* les deux tours */for(const v of [R.v0+s/2,R.v1-s/2]){[a0,a1]=u(uW,uW+sg*s);uvBox(K.box(a0,a1,v-s/2,v+s/2,-bury,th,L),4);
+    const [x,y]=K.at(uW+sg*s/2,v);const tu=uW-sg*0.08;
+    K.arch(tu,v,fw,1.5,25.5,3.6,dk);K.arch(tu,v,fw,1.2,17,3.2,gl);K.arch(tu,v,fw,1.0,9.5,2.6,gl);
+    for(const sv of [v-s/2-0.08,v+s/2+0.08]){const f=sv<v?'v-':'v+';K.arch(uW+sg*s/2,sv,f,1.5,25.5,3.6,dk);}
+    const oc=new THREE.Mesh(new THREE.CylinderGeometry(s*0.36,s*0.4,4.2,8),L);oc.position.set(x,th+2.1,-y);oc.rotation.y=K.rot+Math.PI/8;oc.castShadow=true;grp.add(oc);
+    for(let k=0;k<4;k++){const a=K.rot+k*Math.PI/2,w=new THREE.Mesh(new THREE.PlaneGeometry(1,2),dk);w.position.set(x+Math.cos(a)*(s*0.37+0.02),th+2.2,-(y+Math.sin(a)*(s*0.37+0.02)));w.rotation.y=Math.PI/2-a;grp.add(w);}
+    onionDome(grp,x,y,th+4.2,s*0.4);}
+}
+/* demeures de Saint-Hubert */
+function buildCastleSH(grp,B,bury,kind){const R=B.R;
+  if(kind==='palais'){const m=buildManor(grp,B,bury,{wall:'brick',floors:2,roofIns:4.2,roofH:5.2,winGap:2.7,tall:1});
+    /* fronton baroque coloré au-dessus de l'avant-corps */const P=B.p,a=P[m.fi],b=P[(m.fi+1)%P.length];if(!a)return;const len=Math.hypot(b[0]-a[0],b[1]-a[1]),ux=(b[0]-a[0])/len,uy=(b[1]-a[1])/len,nx=uy*m.sgn,ny=-ux*m.sgn;
+    const cx=(a[0]+b[0])/2+nx*0.1,cy=(a[1]+b[1])/2+ny*0.1,sh=new THREE.Shape();sh.moveTo(-5,0);sh.lineTo(5,0);sh.quadraticCurveTo(5,3.2,0,3.8);sh.quadraticCurveTo(-5,3.2,-5,0);
+    const f=new THREE.Mesh(new THREE.ShapeGeometry(sh,12),new THREE.MeshLambertMaterial({color:0xe8e2cf,side:THREE.DoubleSide}));f.position.set(cx,m.eave,-cy);f.rotation.y=Math.atan2(nx,-ny)+Math.PI;grp.add(f);
+    const o=new THREE.Mesh(new THREE.CircleGeometry(0.9,16),new THREE.MeshLambertMaterial({color:0x6c9a52,side:THREE.DoubleSide}));o.position.set(cx+nx*0.02,m.eave+1.8,-(cy+ny*0.02));o.rotation.copy(f.rotation);grp.add(o);}
+  else if(kind==='mirwart'){const m=buildManor(grp,B,bury,{wall:'stone',floors:3,roofIns:3.8,roofH:4.6,winGap:2.9});
+    const W=rmat('stone'),C=[[R.u0,R.v0],[R.u1,R.v0],[R.u1,R.v1],[R.u0,R.v1]];C.forEach(([u0,v0],k)=>{const r=k<2?3.1:2.5,[x,y]=m.K.at(u0+(u0===R.u0?r*0.55:-r*0.55),v0+(v0===R.v0?r*0.55:-r*0.55));roundTower(grp,x,y,r,m.eave+(k<2?4:2),W,bury,k===0?'onion':'bell');});}
+  else if(kind==='hurtebise'){const m=buildManor(grp,B,bury,{wall:'sandstone',floors:1,roofIns:4.2,roofH:5.5,winGap:2.6});
+    let [x,y]=[B.cx,B.cy];if(!inPoly(x,y,B.p)){let bd=1e9;for(const q of B.p){const d=Math.hypot(q[0]-B.cx,q[1]-B.cy);if(d<bd){bd=d;x=q[0];y=q[1];}}}
+    const s=4.2,hb=9,ht=16.5,S=rmat('sandstone'),Br=wallMat('brick',0);const t1=new THREE.Mesh(new THREE.BoxGeometry(s,hb+bury,s),S);t1.position.set(x,(hb-bury)/2,-y);t1.rotation.y=m.K.rot;t1.castShadow=true;grp.add(t1);
+    const t2=new THREE.Mesh(new THREE.BoxGeometry(s*0.96,ht-hb,s*0.96),rmat('brick'));t2.position.set(x,(hb+ht)/2,-y);t2.rotation.y=m.K.rot;t2.castShadow=true;grp.add(t2);
+    for(let k=0;k<4;k++){const a=m.K.rot+k*Math.PI/2;for(const o of [-1,0,1]){const w=new THREE.Mesh(new THREE.PlaneGeometry(0.55,2.2),rmat('dark'));w.position.set(x+Math.cos(a)*(s*0.48+0.03)-Math.sin(a)*o*1.1,hb+3.5,-(y+Math.sin(a)*(s*0.48+0.03)+Math.cos(a)*o*1.1));w.rotation.y=Math.PI/2-a;grp.add(w);}}
+    const sp=new THREE.Mesh(new THREE.ConeGeometry(s*0.78,12,8),M.slate);sp.position.set(x,ht+6,-y);sp.rotation.y=m.K.rot+Math.PI/8;sp.castShadow=true;grp.add(sp);
+    const cr=new THREE.Mesh(new THREE.CylinderGeometry(0.06,0.06,2,5),rmat('iron'));cr.position.set(x,ht+12.8,-y);grp.add(cr);}
+  else if(kind==='hdv'){const m=buildManor(grp,B,bury,{wall:'stone',floors:2,roofIns:3.4,winGap:2.6,tall:1});
+    /* portique à colonnes et fronton triangulaire, sur la façade tournée vers la place du Marché */const P=B.p;let sa=0;for(let i=0;i<P.length;i++){const q=P[i],r=P[(i+1)%P.length];sa+=q[0]*r[1]-r[0]*q[1];}const so=sa>0?1:-1;
+    let a=null,b=null,len=0,ux=0,uy=0,nx=0,ny=0,best=-1e9;const tx=2054-B.cx,ty=-1411-B.cy,tl=Math.hypot(tx,ty)||1;
+    for(let i=0;i<P.length;i++){const q=P[i],r=P[(i+1)%P.length],l=Math.hypot(r[0]-q[0],r[1]-q[1]);if(l<6)continue;const ex=(r[0]-q[0])/l,ey=(r[1]-q[1])/l,qx=ey*so,qy=-ex*so,sc=(qx*tx+qy*ty)/tl+l*0.01;if(sc>best){best=sc;a=q;b=r;len=l;ux=ex;uy=ey;nx=qx;ny=qy;}}if(!a)return;
+    const cx=(a[0]+b[0])/2,cy=(a[1]+b[1])/2,L=rmat('limestone'),hc=m.eave-0.4,wp=Math.min(9,len*0.5),ang=Math.atan2(nx,-ny);
+    for(let k=0;k<4;k++){const t=-wp/2+wp*k/3,px=cx+nx*2.2+ux*t,py=cy+ny*2.2+uy*t;const c=new THREE.Mesh(new THREE.CylinderGeometry(0.32,0.36,hc,12),L);c.position.set(px,hc/2,-py);c.castShadow=true;grp.add(c);}
+    const en=new THREE.Mesh(new THREE.BoxGeometry(wp+1.2,0.7,2.9),L);en.position.set(cx+nx*1.3,hc+0.35,-(cy+ny*1.3));en.rotation.y=ang;grp.add(en);
+    const tri=new THREE.Shape();tri.moveTo(-(wp+1.2)/2,0);tri.lineTo((wp+1.2)/2,0);tri.lineTo(0,1.9);tri.lineTo(-(wp+1.2)/2,0);const g=new THREE.ExtrudeGeometry(tri,{depth:2.9,bevelEnabled:false});g.translate(0,0,-1.45);
+    const pd=new THREE.Mesh(g,L);pd.position.set(cx+nx*1.3,hc+0.7,-(cy+ny*1.3));pd.rotation.y=ang;pd.castShadow=true;grp.add(pd);
+    const st=new THREE.Mesh(new THREE.BoxGeometry(wp+1.6,0.5,3.6),rmat('bluestone'));st.position.set(cx+nx*1.6,0.1,-(cy+ny*1.6));st.rotation.y=ang;grp.add(st);}
+}
+/* statues et fontaines (hors bâtiments) */
+function buildSHMon(add,G0){const BZ=rmat('bronze'),bl=rmat('bluestone'),wa=new THREE.MeshLambertMaterial({color:0x6f9fc0,transparent:true,opacity:0.8}),sp=new THREE.MeshLambertMaterial({color:0xeaf4fb,transparent:true,opacity:0.35,depthWrite:false});
+  /* cerf crucifère, place du Fays : bassin, gerbes d'eau, rocher, cerf dressé, trompes de chasse */{const x=2113,y=-1151,z=G0(x,y);
+    add(new THREE.Mesh(new THREE.CylinderGeometry(6.4,6.6,0.7,40),bl),x,y,z+0.1);add(new THREE.Mesh(new THREE.CylinderGeometry(5.8,5.8,0.1,40),wa),x,y,z+0.5);
+    for(let k=0;k<4;k++){const a=k*Math.PI/2+0.4,d=add(new THREE.Mesh(new THREE.SphereGeometry(1.9,18,10,0,Math.PI*2,0,Math.PI/2),sp),x+Math.cos(a)*2.4,y+Math.sin(a)*2.4,z+0.5);d.castShadow=false;
+      const h=new THREE.Mesh(new THREE.TorusGeometry(0.55,0.13,8,18,Math.PI*1.6),BZ);h.position.set(x+Math.cos(a+0.78)*5.2,z+1.2,-(y+Math.sin(a+0.78)*5.2));h.rotation.y=a;h.castShadow=true;monGroup.add(h);
+      const bell=new THREE.Mesh(new THREE.ConeGeometry(0.38,0.8,12,1,true),BZ);bell.position.set(x+Math.cos(a+0.78)*5.2,z+1.9,-(y+Math.sin(a+0.78)*5.2));monGroup.add(bell);}
+    const rk=new THREE.Mesh(new THREE.DodecahedronGeometry(1.5,0),BZ);rk.scale.set(1.2,1.9,1.1);add(rk,x,y,z+2.5,0.3);
+    /* le cerf, dressé sur ses pattes arrière, tête tournée vers l'avant (repère local : avant = +x, haut = +y) */
+    const S=new THREE.Group(),GD=rmat('gold');const part=(g,px,py,pz,rx=0,ry=0,rz=0,mat=BZ)=>{const m=new THREE.Mesh(g,mat);m.position.set(px,py,pz);m.rotation.set(rx,ry,rz);m.castShadow=true;S.add(m);return m;};
+    const sph=(r,sx,sy,sz,px,py,pz,rz=0)=>{const m=part(new THREE.SphereGeometry(r,16,12),px,py,pz,0,0,rz);m.scale.set(sx,sy,sz);return m;};
+    sph(1,0.62,1.45,0.55,-0.15,1.25,0,-0.38);/* corps */sph(1,0.55,0.6,0.5,0.05,0.25,0,0);/* croupe */sph(0.62,1,1.1,0.9,0.42,2.35,0,0);/* poitrail */
+    part(new THREE.CylinderGeometry(0.28,0.42,1.4,12),0.62,3.05,0,0,0,-0.35);/* cou */
+    const hd=sph(1,0.62,0.27,0.27,1.05,3.65,0,-0.5);/* tête allongée, museau vers l'avant */
+    for(const s of [-1,1]){part(new THREE.CylinderGeometry(0.17,0.12,1.5,8),0.35,-0.45,s*0.32,0,0,-0.15);part(new THREE.CylinderGeometry(0.1,0.08,0.8,8),0.55,-1.1,s*0.32,0,0,0.25);/* pattes arrière */
+      part(new THREE.CylinderGeometry(0.12,0.09,1.1,8),0.95,1.95,s*0.25,0,0,1.0);part(new THREE.CylinderGeometry(0.09,0.07,0.9,8),1.35,1.35,s*0.25,0,0,-0.2);/* pattes avant repliées */
+      part(new THREE.ConeGeometry(0.1,0.45,6),0.78,4.0,s*0.22,s*0.5,0,-0.3);/* oreille */
+      /* bois : merrain qui monte en s'écartant, quatre andouillers */const bx=0.82,by=3.95,bz=s*0.13;
+      const beam=part(new THREE.CylinderGeometry(0.05,0.09,2.4,6),bx-0.25,by+1.15,bz+s*0.55,s*0.45,0,0.2);
+      for(const [t,len,ax,az] of [[0.25,0.75,s*0.2,-0.9],[0.5,0.7,s*0.1,-0.8],[0.72,0.6,s*0.35,-0.6],[0.95,0.55,s*0.9,0.2]]){const px=bx-0.25*t*2+0.0,py=by+2.3*t*0.98,pz=bz+s*1.1*t;part(new THREE.CylinderGeometry(0.035,0.055,len,5),px+0.2,py+len*0.35,pz,ax,0,az);}}
+    part(new THREE.BoxGeometry(0.1,1.05,0.1),0.62,4.75,0,0,0,0,GD);part(new THREE.BoxGeometry(0.1,0.1,0.65),0.62,5.0,0,0,0,0,GD);/* croix */
+    S.scale.setScalar(1.45);S.position.set(x,z+5.4,-y);S.rotation.y=Math.PI/2+0.6;monGroup.add(S);}
+  /* fontaine Redouté, place du Marché : emmarchement, quatre vasques, fût aux sphinges, pyramide, buste de bronze */{const x=2054,y=-1411,z=G0(x,y);
+    add(new THREE.Mesh(new THREE.BoxGeometry(7.4,0.35,7.4),bl),x,y,z+0.05);add(new THREE.Mesh(new THREE.BoxGeometry(6.4,0.35,6.4),bl),x,y,z+0.4);add(new THREE.Mesh(new THREE.BoxGeometry(2.8,1.4,2.8),bl),x,y,z+1.25);
+    for(let k=0;k<4;k++){const a=k*Math.PI/2,dx=Math.cos(a)*2.3,dy=Math.sin(a)*2.3;add(new THREE.Mesh(new THREE.CylinderGeometry(0.95,0.6,0.55,20),bl),x+dx,y+dy,z+1.0);add(new THREE.Mesh(new THREE.CylinderGeometry(0.85,0.85,0.06,20),wa),x+dx,y+dy,z+1.25);
+      add(new THREE.Mesh(new THREE.BoxGeometry(0.45,0.5,1.3),bl),x+Math.cos(a+Math.PI/4)*1.9,y+Math.sin(a+Math.PI/4)*1.9,z+2.2,-a-Math.PI/4);/* sphinge */
+      add(new THREE.Mesh(new THREE.SphereGeometry(0.22,10,8),BZ),x+Math.cos(a)*1.45,y+Math.sin(a)*1.45,z+1.7);/* gueule de lion */}
+    add(new THREE.Mesh(new THREE.BoxGeometry(1.7,2.2,1.7),bl),x,y,z+3.05);add(new THREE.Mesh(new THREE.BoxGeometry(2.1,0.3,2.1),bl),x,y,z+4.25);
+    add(new THREE.Mesh(new THREE.CylinderGeometry(0.55,0.9,2.0,4),bl),x,y,z+5.4,Math.PI/4);add(new THREE.Mesh(new THREE.BoxGeometry(1.0,0.25,1.0),bl),x,y,z+6.5);
+    add(new THREE.Mesh(new THREE.BoxGeometry(0.9,0.45,0.5),BZ),x,y,z+6.85);add(new THREE.Mesh(new THREE.CylinderGeometry(0.16,0.2,0.3,8),BZ),x,y,z+7.2);add(new THREE.Mesh(new THREE.SphereGeometry(0.3,12,10),BZ),x,y,z+7.55);}
 }
 
 /* ---------- demeures : château-ferme de Laval, Celly, Le Jardin, Petit Château de Beauplateau, maison communale ---------- */
@@ -1035,7 +1153,7 @@ function applyExag(){
   for(let i=g.nx-2;i>=0;i--)ed.push([g.x0+i*g.step,g.y0+g.H]);for(let j=g.ny-2;j>=0;j--)ed.push([g.x0,g.y0+j*g.step]);
   for(let k=0;k<ed.length-1;k++){const [x1,y1]=ed[k],[x2,y2]=ed[k+1],a=Y(x1,y1),b=Y(x2,y2);v.push(x1,a,-y1,x2,b,-y2,x2,bot,-y2,x1,a,-y1,x2,bot,-y2,x1,bot,-y1);}
   skirt.geometry.dispose();skirt.geometry=new THREE.BufferGeometry();skirt.geometry.setAttribute('position',new THREE.Float32BufferAttribute(v,3));skirt.geometry.computeVertexNormals();
-  buildBuildings();if(SITE==='so')buildMonuments();if(typeof waterOn!=="undefined"&&waterOn)buildWater();buildRoads();buildRouteRibbons();placeTrees(true);placeServices();if(typeof placeCreatures==='function'&&CREA.length)placeCreatures();if(daff)placeDaffodils();buildCemeteries();if(SITE==='so'){buildPark();buildWolves();buildLake();buildSport();buildCoucou();}
+  buildBuildings();buildMonuments();if(typeof waterOn!=="undefined"&&waterOn)buildWater();buildRoads();buildRouteRibbons();placeTrees(true);placeServices();if(typeof placeCreatures==='function'&&CREA.length)placeCreatures();if(daff)placeDaffodils();buildCemeteries();if(SITE==='so'){buildPark();buildWolves();buildLake();buildSport();buildCoucou();}
 }
 
 /* ---------- caméras ---------- */
@@ -1346,7 +1464,7 @@ function polyDist(P,x,y){let ins=false,md=1e9;for(let i=0,j=P.length-1;i<P.lengt
   const dx=bx-ax,dy=by-ay,L=dx*dx+dy*dy||1,t=Math.max(0,Math.min(1,((x-ax)*dx+(y-ay)*dy)/L));md=Math.min(md,Math.hypot(ax+t*dx-x,ay+t*dy-y));}return ins?0:md;}
 const DEB={geo:new THREE.BoxGeometry(1,1,1),mats:[0x9c958a,0xb8ad9a,0x4b5058,0x7a5a3c,0x8f3a2c,0xd8d2c4].map(c=>new THREE.MeshLambertMaterial({color:c})),dust:null};
 function dustTex(){if(DEB.dust)return DEB.dust;const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d'),g=x.createRadialGradient(32,32,2,32,32,32);g.addColorStop(0,'rgba(200,188,165,0.9)');g.addColorStop(1,'rgba(200,188,165,0)');x.fillStyle=g;x.fillRect(0,0,64,64);return DEB.dust=new THREE.CanvasTexture(c);}
-function bCrush(g){const B=g.userData;if(B.special==='church'||B.special==='tower'||B.special==='staubin'||B.special==='bonnedame'||B.special==='churchG'||B.special==='chapel'||(B.special&&B.special.startsWith('castle:'))||g._crush)return;bSolo(g,true);
+function bCrush(g){const B=g.userData;if(B.special==='basilique'||B.special==='stgilles'||B.special==='church'||B.special==='tower'||B.special==='staubin'||B.special==='bonnedame'||B.special==='churchG'||B.special==='chapel'||(B.special&&B.special.startsWith('castle:'))||g._crush)return;bSolo(g,true);
   if(!g._piv){const px=B.cx,pz=-B.cy;for(const m of g.children){m.position.x-=px;m.position.z-=pz;}g.position.x+=px;g.position.z+=pz;g._piv=1;}
   const gm=[];g.traverse(m=>{if(m.isMesh&&m.material&&!Array.isArray(m.material))gm.push(m.material);});
   const hgt=Math.max(4,B.h||7),rad=Math.max(3,Math.sqrt(B.ar||60)*0.55),deb=new THREE.Group(),parts=[];scene.add(deb);
