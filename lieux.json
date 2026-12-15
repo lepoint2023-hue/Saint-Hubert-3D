@@ -1,0 +1,256 @@
+[
+ {
+  "id": "sainthubert",
+  "nom": "Saint-Hubert",
+  "type": "village",
+  "x": 2063,
+  "y": -1422,
+  "texte": "Ville et chef-lieu de la commune, née autour de l'ancienne abbaye bénédictine d'Andage, qui prit le nom de saint Hubert après le transfert de ses reliques en 825. Le centre regroupe la basilique, le palais abbatial, l'ancien hôpital et la Cour des Tilleuls.",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "arville",
+  "nom": "Arville",
+  "type": "village",
+  "x": -2026,
+  "y": -619,
+  "texte": "Section de la commune de Saint-Hubert, à l'ouest de la ville. Le hameau de Lorcy en fait partie.",
+  "zone": "Arville"
+ },
+ {
+  "id": "awenne",
+  "nom": "Awenne",
+  "type": "village",
+  "x": -2775,
+  "y": 4007,
+  "texte": "Section de la commune de Saint-Hubert, au nord, connue pour ses fontaines.",
+  "zone": "Awenne"
+ },
+ {
+  "id": "hatrival",
+  "nom": "Hatrival",
+  "type": "village",
+  "x": 223,
+  "y": -3617,
+  "texte": "Section de la commune de Saint-Hubert, au sud de la ville. Le hameau de Poix-Saint-Hubert, avec sa gare sur la ligne Namur-Luxembourg, en fait partie.",
+  "zone": "Hatrival"
+ },
+ {
+  "id": "mirwart",
+  "nom": "Mirwart",
+  "type": "village",
+  "x": -5696,
+  "y": 2100,
+  "texte": "Section de la commune de Saint-Hubert, à l'ouest, dominée par son château. Mirwart fait partie des Plus Beaux Villages de Wallonie.",
+  "zone": "Mirwart"
+ },
+ {
+  "id": "vesqueville",
+  "nom": "Vesqueville",
+  "type": "village",
+  "x": 3709,
+  "y": -3556,
+  "texte": "Section de la commune de Saint-Hubert, au sud-est de la ville.",
+  "zone": "Vesqueville"
+ },
+ {
+  "id": "lorcy",
+  "nom": "Lorcy",
+  "type": "village",
+  "x": 233,
+  "y": -910,
+  "texte": "Hameau de la section d'Arville.",
+  "zone": "Lorcy"
+ },
+ {
+  "id": "poix",
+  "nom": "Poix-Saint-Hubert",
+  "type": "village",
+  "x": -3687,
+  "y": -2046,
+  "texte": "Hameau de la section de Hatrival, avec la gare de Poix-Saint-Hubert sur la ligne 162 Namur-Luxembourg.",
+  "zone": "Poix-Saint-Hubert"
+ },
+ {
+  "id": "fourneauhameau",
+  "nom": "Fourneau Saint-Michel",
+  "type": "village",
+  "x": -291,
+  "y": 4992,
+  "texte": "Hameau au nord de la ville, dans la vallée de la Masblette, autour du domaine provincial du Fourneau Saint-Michel.",
+  "zone": "Fourneau Saint-Michel"
+ },
+ {
+  "id": "basilique",
+  "nom": "Basilique des Saints-Pierre-et-Paul",
+  "type": "patrimoine",
+  "x": 2137,
+  "y": -1289,
+  "texte": "Ancienne église abbatiale de l'abbaye bénédictine, place de l'Abbaye. Elle abrite le tombeau de saint Hubert, patron des chasseurs, et reste un lieu de pèlerinage.",
+  "pratique": "Place de l'Abbaye, 6870 Saint-Hubert"
+ },
+ {
+  "id": "palaisabbatial",
+  "nom": "Palais abbatial",
+  "type": "patrimoine",
+  "x": 2072,
+  "y": -1270,
+  "texte": "Palais de l'abbaye, reconstruit entre 1729 et 1731 par les moines bénédictins. Il servit de prison au XXe siècle puis abrita les Archives de l'État. Il ne se visite pas.",
+  "pratique": "Place de l'Abbaye, 6870 Saint-Hubert"
+ },
+ {
+  "id": "hoteldeville",
+  "nom": "Hôtel de ville",
+  "type": "patrimoine",
+  "x": 2065,
+  "y": -1430,
+  "texte": "Hôtel de ville de Saint-Hubert, au centre de la ville."
+ },
+ {
+  "id": "stgilles",
+  "nom": "Église Saint-Gilles",
+  "type": "patrimoine",
+  "x": 1828,
+  "y": -1379,
+  "texte": "Église de la ville, dont l'origine remonte au XIe siècle."
+ },
+ {
+  "id": "mdt",
+  "nom": "Maison du Tourisme du Pays de Saint-Hubert",
+  "type": "info",
+  "x": 2003,
+  "y": -1353,
+  "texte": "Accueil touristique pour Saint-Hubert, Libramont-Chevigny et Tenneville.",
+  "pratique": "Place du Marché 15, 6870 Saint-Hubert · 061 61 30 10"
+ },
+ {
+  "id": "parcgibier",
+  "nom": "Parc à gibier",
+  "type": "loisir",
+  "x": 1539,
+  "y": -347,
+  "texte": "Parc animalier en forêt, à environ 2 km du centre : un parcours d'environ 3 km permet de voir cerfs, biches, chevreuils et sangliers, en partie en semi-liberté. Aire de barbecue et jeux.",
+  "pratique": "Rue Saint-Michel 130, 6870 Saint-Hubert"
+ },
+ {
+  "id": "fourneau",
+  "nom": "Domaine du Fourneau Saint-Michel",
+  "type": "patrimoine",
+  "x": -258,
+  "y": 4957,
+  "texte": "Domaine provincial avec deux musées : le musée du Fer, autour de l'ancien haut fourneau, et le musée de la Vie rurale en Wallonie, en plein air. Un arboretum et un sentier didactique sont à côté.",
+  "pratique": "Fourneau Saint-Michel 4, 6870 Saint-Hubert"
+ },
+ {
+  "id": "mirwartchateau",
+  "nom": "Château de Mirwart",
+  "type": "patrimoine",
+  "x": -6233,
+  "y": 1842,
+  "texte": "Château dominant le village de Mirwart, au cœur du domaine provincial."
+ },
+ {
+  "id": "pisciculture",
+  "nom": "Pisciculture provinciale de Mirwart",
+  "type": "curiosite",
+  "x": -6828,
+  "y": 1743,
+  "texte": "Pisciculture provinciale, dans la vallée en contrebas de Mirwart."
+ },
+ {
+  "id": "moulinmirwart",
+  "nom": "Ancien moulin de Mirwart",
+  "type": "patrimoine",
+  "x": -6496,
+  "y": 1740,
+  "texte": "Ancien moulin, au bord du ruisseau à Mirwart."
+ },
+ {
+  "id": "roialbert",
+  "nom": "Monument du Roi Albert",
+  "type": "patrimoine",
+  "x": 738,
+  "y": 1648,
+  "texte": "Monument dédié au roi Albert Ier, en forêt au nord de la ville."
+ },
+ {
+  "id": "halifax",
+  "nom": "Mémorial Halifax",
+  "type": "patrimoine",
+  "x": -949,
+  "y": 1877,
+  "texte": "Mémorial en forêt, au nord-ouest de la ville."
+ },
+ {
+  "id": "grotteawenne",
+  "nom": "Grotte Notre-Dame de Lourdes",
+  "type": "patrimoine",
+  "x": -2667,
+  "y": 3525,
+  "texte": "Grotte dédiée à Notre-Dame de Lourdes, à Awenne."
+ },
+ {
+  "id": "rougebonnette",
+  "nom": "Fontaine de la Rouge Bonnette",
+  "type": "curiosite",
+  "x": -3091,
+  "y": 4011,
+  "texte": "Une des fontaines d'Awenne."
+ },
+ {
+  "id": "aerodrome",
+  "nom": "Aérodrome de Saint-Hubert",
+  "type": "loisir",
+  "x": 4300,
+  "y": 150,
+  "texte": "Aérodrome à l'est de la ville, consacré aux loisirs aériens."
+ },
+ {
+  "id": "egliseawenne",
+  "nom": "Église Saint-Martin (Awenne)",
+  "type": "patrimoine",
+  "x": -2769,
+  "y": 4012,
+  "texte": "Église du village d'Awenne."
+ },
+ {
+  "id": "eglisearville",
+  "nom": "Église Saint-Paul (Arville)",
+  "type": "patrimoine",
+  "x": -2013,
+  "y": -647,
+  "texte": "Église du village d'Arville."
+ },
+ {
+  "id": "eglisehatrival",
+  "nom": "Église Saint-Ursmer (Hatrival)",
+  "type": "patrimoine",
+  "x": 192,
+  "y": -3401,
+  "texte": "Église du village de Hatrival."
+ },
+ {
+  "id": "eglisevesqueville",
+  "nom": "Église Notre-Dame (Vesqueville)",
+  "type": "patrimoine",
+  "x": 3565,
+  "y": -3609,
+  "texte": "Église du village de Vesqueville."
+ },
+ {
+  "id": "egliselorcy",
+  "nom": "Église Saint-Martin (Lorcy)",
+  "type": "patrimoine",
+  "x": 170,
+  "y": -849,
+  "texte": "Église du hameau de Lorcy."
+ },
+ {
+  "id": "eglisemirwart",
+  "nom": "Église Saint-Roch (Mirwart)",
+  "type": "patrimoine",
+  "x": -5781,
+  "y": 2050,
+  "texte": "Église du village de Mirwart."
+ }
+]
