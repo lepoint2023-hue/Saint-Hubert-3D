@@ -938,9 +938,10 @@
   "type": "patrimoine",
   "x": 4421,
   "y": -1245,
-  "texte": "Communauté bénédictine installée à Hurtebise en 1938 : lieu de prière, de retraite et de silence, qui propose des séjours spirituels. Merci de respecter le calme des lieux.",
-  "pratique": "Rue du Monastère 2",
-  "zone": "Saint-Hubert"
+  "texte": "Monastère de moniales bénédictines, sur le plateau d'Hurtebise, à environ 550 m d'altitude. La communauté naît en 1932 dans l'élan de dom Eugène Vandeur, moine de Maredsous, qui voulait une vie bénédictine féminine tournée vers la liturgie. D'abord installée à Trois-Ponts, elle reprend en 1935 une ancienne ferme à Hurtebise et y bâtit son monastère à partir de 1938, sous le patronage de Notre-Dame de l'Assomption. Après des débuts difficiles, marqués par la guerre, les sœurs vivent de leur travail : élevage de volailles pendant plus de cinquante ans, fabrication d'hosties depuis 1989, boutique d'artisanat et de livres. Depuis 2017, avec l'arrivée de moniales de l'abbaye d'Oriocourt, en Lorraine, la communauté a reçu la mission de prier pour l'Europe et de faire connaître Robert Schuman. Une quinzaine de moniales y vivent aujourd'hui : elles proposent retraites et sessions, accueillent hôtes, groupes et étudiants en blocus. L'église reste ouverte pour le recueillement et les offices. Merci de respecter le calme des lieux.",
+  "pratique": "Rue du Monastère 2, Hurtebise · hurtebise.eu",
+  "zone": "Saint-Hubert",
+  "source": "https://www.hurtebise.eu/un-lieu"
  },
  {
   "id": "bonneconduite",
