@@ -891,9 +891,10 @@
   "type": "patrimoine",
   "x": 2220,
   "y": -2202,
-  "texte": "Selon la tradition, la chapelle rappelle l'épidémie de peste de 1636 et fut construite en 1682 en mémoire de la catastrophe. Saint Roch est invoqué contre les épidémies. Pèlerinage à pied le 16 août.",
-  "pratique": "Rue du Mont",
-  "zone": "Saint-Hubert"
+  "texte": "Chapelle bâtie en 1668 (la date est gravée dans le linteau de la porte) par dom Cyprien Mareschal, abbé de Saint-Hubert de 1662 à 1686. Elle remercie saint Roch d'avoir protégé la ville lors de la grande peste de 1636, qui emporta la moitié des habitants et de nombreux moines, et lui demande d'en écarter le retour. Les habitants et leur abbé s'engagèrent alors à y venir chaque année en procession, avec une messe, le 16 août, jour de la Saint-Roch : elle reste un lieu de dévotion populaire. Bâtie en pierres du pays (schiste et grès), chaulée comme les maisons ardennaises, elle est coiffée d'un petit clocheton. Curiosité : la statue dans la niche de la façade n'est pas saint Roch, mais la Vierge Marie. La statue originale du saint a été mise en sécurité ailleurs.",
+  "pratique": "Rue du Mont, à la sortie de la ville vers Vesqueville",
+  "zone": "Saint-Hubert",
+  "source": "https://fr.wikipedia.org/wiki/Chapelle_Saint-Roch_de_Saint-Hubert"
  },
  {
   "id": "museeredoute",
