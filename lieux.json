@@ -215,7 +215,7 @@
   "type": "curiosite",
   "x": -3091,
   "y": 4011,
-  "texte": "Une des fontaines d'Awenne.",
+  "texte": "Une des huit fontaines d'Awenne : grande bassine en fonte et borne-fontaine où l'eau coule en permanence.",
   "zone": "Awenne"
  },
  {
@@ -489,8 +489,10 @@
   "type": "hebergement",
   "x": -2948,
   "y": 3917,
-  "texte": "Hôtel.",
-  "zone": "Awenne"
+  "texte": "Hôtel et restaurant L'Eau Antique, installés dans un ancien relais de diligences du XVIIe siècle, au cœur d'Awenne.",
+  "zone": "Awenne",
+  "pratique": "Grand'Rue 21, Awenne · lafontainedusabotier.be",
+  "source": "https://www.lafontainedusabotier.be/"
  },
  {
   "id": "osm_n14085630806",
@@ -990,5 +992,16 @@
   "texte": "Jardin de roses aménagé dans un parc public de la ville, en hommage à Pierre-Joseph Redouté, le « Raphaël des fleurs » né à Saint-Hubert, célèbre pour ses aquarelles de roses. Près de 500 rosiers de plus de 50 variétés y fleurissent autour d'un kiosque. En 2009, pour les 250 ans de la naissance du peintre, l'association Les Amis de la Rose (Rosa Belgica) l'a renouvelée et y a planté la rose « Belle d'Ardenne ». À combiner avec le musée Redouté et la fontaine Redouté de la place du Marché.",
   "pratique": "Entre la rue de la Teinture et l'avenue des Chasseurs Ardennais · floraison de juin à septembre",
   "source": "https://www.foretdesainthubert-tourisme.be/details/ALD-01-08H4-4K0M&type=11/"
+ },
+ {
+  "id": "fontainesawenne",
+  "nom": "Les fontaines d'Awenne",
+  "type": "patrimoine",
+  "x": -2800,
+  "y": 3985,
+  "zone": "Awenne",
+  "texte": "Huit fontaines jalonnent le village. Le conseil communal décide de les installer le 25 avril 1854, après les grands incendies qui avaient frappé les villages ; en juin 1859, Joseph Holz, maréchal-ferrant à Forrières, conçoit la distribution d'eau, et les travaux s'achèvent en 1860. Chacune se compose d'une grande « bassine » en fonte de 165 cm de diamètre et 70 cm de profondeur, au centre de laquelle une borne-fontaine coule en permanence. On y lit « Zoute Btre 1886 », du nom du bourgmestre Prosper Zoute : 1886 est sans doute la date d'une restauration des bornes. Elles servent toujours : le bétail s'y abreuve, on y lave sa voiture, les cruches de lait y restent au frais l'été et les enfants y jouent. On les trouve notamment Grand'Rue, rue de Mirwart, rue Joseph Calozet et rue du Tombois.",
+  "pratique": "Dans tout le village · promenade d'Awenne : boucle d'environ 10 km (270 m de dénivelé) au départ de la place des Sabotiers, par la grotte Notre-Dame de Lourdes",
+  "source": "https://lemef.be/fontaine/awenne-les-bassines/"
  }
 ]
