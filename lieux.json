@@ -14,7 +14,7 @@
   "type": "village",
   "x": -2026,
   "y": -619,
-  "texte": "Section de la commune de Saint-Hubert, à l'ouest de la ville. Le hameau de Lorcy en fait partie.",
+  "texte": "Section de la commune de Saint-Hubert, à l'ouest de la ville : église Saint-Paul, chapelles, patrimoine rural et chemins anciens. Le hameau de Lorcy en fait partie.",
   "zone": "Arville"
  },
  {
@@ -23,7 +23,7 @@
   "type": "village",
   "x": -2775,
   "y": 4007,
-  "texte": "Section de la commune de Saint-Hubert, au nord, connue pour ses fontaines.",
+  "texte": "Section de la commune de Saint-Hubert, au nord. Le village est connu pour ses fontaines anciennes, dont certaines avec des éléments en fonte, et pour la fabrication de sabots, très développée au XIXe siècle.",
   "zone": "Awenne"
  },
  {
@@ -32,7 +32,7 @@
   "type": "village",
   "x": 223,
   "y": -3617,
-  "texte": "Section de la commune de Saint-Hubert, au sud de la ville. Le hameau de Poix-Saint-Hubert, avec sa gare sur la ligne Namur-Luxembourg, en fait partie.",
+  "texte": "Section de la commune de Saint-Hubert, au sud de la ville : église, chapelle Notre-Dame de Bonne Conduite, fermes et paysages ruraux. Le hameau de Poix-Saint-Hubert, avec sa gare, en fait partie.",
   "zone": "Hatrival"
  },
  {
@@ -41,7 +41,7 @@
   "type": "village",
   "x": -5696,
   "y": 2100,
-  "texte": "Section de la commune de Saint-Hubert, à l'ouest, dominée par son château. Mirwart fait partie des Plus Beaux Villages de Wallonie.",
+  "texte": "Section de la commune de Saint-Hubert, à l'ouest : château, ancien prieuré, moulin, étangs et pisciculture. Mirwart fait partie des Plus Beaux Villages de Wallonie.",
   "zone": "Mirwart"
  },
  {
@@ -68,7 +68,7 @@
   "type": "village",
   "x": -3687,
   "y": -2046,
-  "texte": "Hameau de la section de Hatrival, avec la gare de Poix-Saint-Hubert sur la ligne 162 Namur-Luxembourg.",
+  "texte": "Hameau de la section de Hatrival, dans la vallée de la Lomme, avec la gare de Poix-Saint-Hubert. Patrimoine ferroviaire et hydraulique. Départ des promenades du Bois du Val de Poix (12,3 km) et de Sainte-Adeline (8,3 km).",
   "zone": "Hatrival"
  },
  {
@@ -86,8 +86,8 @@
   "type": "patrimoine",
   "x": 2137,
   "y": -1289,
-  "texte": "Ancienne église abbatiale de l'abbaye bénédictine, place de l'Abbaye. Elle abrite le tombeau de saint Hubert, patron des chasseurs, et reste un lieu de pèlerinage.",
-  "pratique": "Place de l'Abbaye, 6870 Saint-Hubert · 061 61 23 88 · basilique-sainthubert.be",
+  "texte": "Monument emblématique de la ville. Le site est lié à l'abbaye d'Andage, fondée selon la tradition en 687 par Pépin de Herstal et Plectrude. En 825, les reliques de saint Hubert y sont transférées depuis Liège : Saint-Hubert devient un grand centre de pèlerinage. L'édifice mêle éléments romans, gothiques et une façade baroque. Il reçoit le titre de basilique en 1927.",
+  "pratique": "Place de l'Abbaye 6, 6870 Saint-Hubert · 061 61 23 88 · basilique-sainthubert.be",
   "zone": "Saint-Hubert"
  },
  {
@@ -96,8 +96,8 @@
   "type": "patrimoine",
   "x": 2072,
   "y": -1270,
-  "texte": "Palais de l'abbaye, reconstruit entre 1729 et 1731 par les moines bénédictins. Il servit de prison au XXe siècle puis abrita les Archives de l'État. Il ne se visite pas.",
-  "pratique": "Place de l'Abbaye, 6870 Saint-Hubert",
+  "texte": "Le palais actuel date surtout du XVIIIe siècle, notamment sous l'abbé Célestin De Jongh. Il accueillait les hôtes de marque et les services de la puissante abbaye. Après la Révolution française, les bâtiments changent de fonction. L'intérieur ne se visite pas librement.",
+  "pratique": "Place de l'Abbaye 12, 6870 Saint-Hubert",
   "zone": "Saint-Hubert"
  },
  {
@@ -113,11 +113,11 @@
  },
  {
   "id": "stgilles",
-  "nom": "Église Saint-Gilles",
+  "nom": "Église Saint-Gilles-au-Pré",
   "type": "patrimoine",
   "x": 1828,
   "y": -1379,
-  "texte": "Église de la ville, dont l'origine remonte au XIe siècle.",
+  "texte": "Ancienne église paroissiale, mentionnée dès 1064, avec des éléments romans, un ancien cimetière et du mobilier religieux. Elle aurait été endommagée par l'explosion d'un V1 en 1944, puis restaurée.",
   "zone": "Saint-Hubert"
  },
  {
@@ -138,7 +138,7 @@
   "x": 1539,
   "y": -347,
   "texte": "Parc animalier en forêt, à environ 2 km du centre : un parcours d'environ 3 km permet de voir cerfs, biches, chevreuils et sangliers, en partie en semi-liberté. Aire de barbecue et jeux.",
-  "pratique": "Rue Saint-Michel 130, 6870 Saint-Hubert",
+  "pratique": "Rue Saint-Michel 130, 6870 Saint-Hubert (125 selon certaines sources)",
   "zone": "Saint-Hubert"
  },
  {
@@ -147,7 +147,7 @@
   "type": "patrimoine",
   "x": -258,
   "y": 4957,
-  "texte": "Domaine provincial avec deux musées : le musée du Fer, autour de l'ancien haut fourneau, et le musée de la Vie rurale en Wallonie, en plein air. Un arboretum et un sentier didactique sont à côté.",
+  "texte": "Le haut fourneau est construit en 1771 à l'initiative de l'abbé Nicolas-Dominique Spirlet. Il témoigne de la métallurgie ardennaise : bois, charbon de bois et force de l'eau. Le domaine provincial réunit le musée du Fer et le musée de la Vie rurale en Wallonie, avec bâtiments et ateliers ruraux. Arboretum et sentier forestier d'environ 3 km à côté.",
   "pratique": "Fourneau Saint-Michel 4, 6870 Saint-Hubert",
   "zone": "Awenne"
  },
@@ -157,7 +157,7 @@
   "type": "patrimoine",
   "x": -6233,
   "y": 1842,
-  "texte": "Château dominant le village de Mirwart. Il accueille aujourd'hui un hôtel.",
+  "texte": "Château d'origine médiévale, cité dans les sources vers le Xe siècle, qui domine la vallée de la Lomme. Il a connu plusieurs propriétaires, conflits et transformations. Il abrite aujourd'hui un hôtel et le restaurant gastronomique L'Écrin : le château ne se visite pas librement.",
   "zone": "Mirwart",
   "pratique": "Rue du Château 29, Mirwart · 084 45 00 20 · chateaudemirwart.com"
  },
@@ -167,17 +167,18 @@
   "type": "curiosite",
   "x": -6828,
   "y": 1743,
-  "texte": "Pisciculture provinciale, dans la vallée en contrebas de Mirwart.",
+  "texte": "Pisciculture provinciale, dans la vallée en contrebas de Mirwart. Départ de la promenade du Marsoult (environ 5 km, sept panneaux didactiques autour des étangs).",
   "zone": "Mirwart"
  },
  {
   "id": "moulinmirwart",
-  "nom": "Ancien moulin de Mirwart",
+  "nom": "Ancien moulin et domaine provincial de Mirwart",
   "type": "patrimoine",
   "x": -6496,
   "y": 1740,
-  "texte": "Ancien moulin, au bord du ruisseau à Mirwart.",
-  "zone": "Mirwart"
+  "texte": "Étangs, pisciculture, bâtiments liés à l'eau et paysages forestiers. Le moulin illustre l'usage de la force hydraulique. Tout près, l'ancien prieuré Saint-Michel, donné comme fondé en 1085, dépendait de l'abbaye de Saint-Hubert. Départ de plusieurs promenades (Parc, La Glacière, Vieux Moulin).",
+  "zone": "Mirwart",
+  "pratique": "Rue du Moulin 16, Mirwart"
  },
  {
   "id": "roialbert",
@@ -185,7 +186,7 @@
   "type": "patrimoine",
   "x": 738,
   "y": 1648,
-  "texte": "Monument dédié au roi Albert Ier, en forêt au nord de la ville.",
+  "texte": "Monument en forêt dédié à la mémoire du roi Albert Ier. Départ d'un circuit pédestre de 11 km.",
   "zone": "Arville"
  },
  {
@@ -222,7 +223,8 @@
   "x": 4300,
   "y": 150,
   "texte": "Aérodrome civil au bord de la N89, entre Champlon et Saint-Hubert : planeur, motoplaneur, avion de tourisme, hélicoptère, montgolfière et ULM.",
-  "zone": "Saint-Hubert"
+  "zone": "Saint-Hubert",
+  "pratique": "Aérodrome 5/2, 6870 Saint-Hubert"
  },
  {
   "id": "egliseawenne",
@@ -230,7 +232,7 @@
   "type": "patrimoine",
   "x": -2769,
   "y": 4012,
-  "texte": "Église du village d'Awenne.",
+  "texte": "Église néogothique du village d'Awenne, datée de 1881-1882. Départ de la promenade d'Awenne (13,3 km).",
   "zone": "Awenne"
  },
  {
@@ -262,11 +264,11 @@
  },
  {
   "id": "egliselorcy",
-  "nom": "Église Saint-Martin (Lorcy)",
+  "nom": "Chapelle Saint-Martin de Lorcy",
   "type": "patrimoine",
   "x": 170,
   "y": -849,
-  "texte": "Église du hameau de Lorcy.",
+  "texte": "Site présenté comme celui d'une ancienne église-mère du domaine primitif de Saint-Hubert, peut-être antérieure à l'an 700. Des fouilles y auraient été menées en 1971. L'ancienne église aurait été abandonnée en 1754, et la chapelle actuelle construite vers 1878.",
   "zone": "Arville"
  },
  {
@@ -392,9 +394,9 @@
   "type": "horeca",
   "x": 1917,
   "y": -1335,
-  "texte": "Restaurant.",
+  "texte": "Restaurant belge, cuisine maison.",
   "zone": "Saint-Hubert",
-  "pratique": "Rue Saint-Gilles 28, Saint-Hubert · 061 23 28 94 · lesaintgilles.be · ven.-mar. 11 h-22 h (selon OpenStreetMap, à vérifier)",
+  "pratique": "Rue Saint-Gilles 28 · 061 23 28 94",
   "source": "http://www.lesaintgilles.be"
  },
  {
@@ -434,8 +436,9 @@
   "type": "horeca",
   "x": 1995,
   "y": -1335,
-  "texte": "Restaurant.",
-  "zone": "Saint-Hubert"
+  "texte": "Brasserie, cuisine belge et française, décor inspiré de la forêt ardennaise.",
+  "zone": "Saint-Hubert",
+  "pratique": "Place du Marché 17 · 061 40 01 96"
  },
  {
   "id": "osm_n11731193361",
@@ -508,13 +511,13 @@
  },
  {
   "id": "osm_n14086035180",
-  "nom": "Punjabi",
+  "nom": "Punjabi Chicken Masala",
   "type": "horeca",
   "x": 2037,
   "y": -1417,
-  "texte": "Restaurant.",
+  "texte": "Cuisine indienne et pakistanaise de tradition punjabi.",
   "zone": "Saint-Hubert",
-  "pratique": "0497 02 00 82 · lun.-dim. 11 h 30-15 h,17 h 30-22 h (selon OpenStreetMap, à vérifier)"
+  "pratique": "Place du Marché 4 · 0497 02 00 82"
  },
  {
   "id": "osm_n14086039172",
@@ -782,13 +785,13 @@
  },
  {
   "id": "osm_w1361790498",
-  "nom": "Boulangerie Patisserie Arnould",
+  "nom": "Pâtisserie Arnould",
   "type": "commerce",
   "x": 2030,
   "y": -1411,
-  "texte": "Boulangerie.",
+  "texte": "Boulangerie-pâtisserie. Spécialités : le Régal de Saint-Hubert et la Symphonie.",
   "zone": "Saint-Hubert",
-  "pratique": "Place du Marché 6, Saint-Hubert · mer.-lun. 7 h-18 h 30 (selon OpenStreetMap, à vérifier)"
+  "pratique": "Place du Marché 6 · 061 61 23 73"
  },
  {
   "id": "osm_w1361790514",
@@ -881,5 +884,95 @@
   "texte": "Gîte au centre de Saint-Hubert (position approximative).",
   "pratique": "Rue du Thiers 3 · gitesainthubert.be",
   "zone": "Saint-Hubert"
+ },
+ {
+  "id": "chapelleroch",
+  "nom": "Chapelle Saint-Roch",
+  "type": "patrimoine",
+  "x": 2220,
+  "y": -2202,
+  "texte": "Selon la tradition, la chapelle rappelle l'épidémie de peste de 1636 et fut construite en 1682 en mémoire de la catastrophe. Saint Roch est invoqué contre les épidémies. Pèlerinage à pied le 16 août.",
+  "pratique": "Rue du Mont",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "museeredoute",
+  "nom": "Musée Pierre-Joseph Redouté",
+  "type": "patrimoine",
+  "x": 2004,
+  "y": -1484,
+  "texte": "Pierre-Joseph Redouté naît à Saint-Hubert le 10 juillet 1759. Surnommé le « Raphaël des fleurs », ce peintre botaniste est célèbre pour ses roses ; il fait carrière à Paris auprès de la cour. Jours d'ouverture à vérifier.",
+  "pratique": "Rue Redouté 11",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "fontaineredoute",
+  "nom": "Fontaine Pierre-Joseph Redouté",
+  "type": "curiosite",
+  "x": 2054,
+  "y": -1411,
+  "texte": "Fontaine en hommage au peintre des roses, sur la place du Marché, cœur commerçant de la ville. Départ du circuit Redouté (1,3 km) devant la Maison du Tourisme.",
+  "pratique": "Place du Marché",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "cerfcrucifere",
+  "nom": "Fontaine du cerf crucifère",
+  "type": "curiosite",
+  "x": 2113,
+  "y": -1151,
+  "texte": "Le cerf portant une croix entre ses bois est le symbole de la légende de saint Hubert : selon la tradition, cette vision provoqua sa conversion. Il est devenu l'emblème de la ville.",
+  "pratique": "Place du Fays",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "hurtebise",
+  "nom": "Monastère Notre-Dame d'Hurtebise",
+  "type": "patrimoine",
+  "x": 4421,
+  "y": -1245,
+  "texte": "Communauté bénédictine installée à Hurtebise en 1938 : lieu de prière, de retraite et de silence, qui propose des séjours spirituels. Merci de respecter le calme des lieux.",
+  "pratique": "Rue du Monastère 2",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "bonneconduite",
+  "nom": "Chapelle Notre-Dame de Bonne Conduite",
+  "type": "patrimoine",
+  "x": 9,
+  "y": -3638,
+  "texte": "Chapelle du village de Hatrival.",
+  "pratique": "Rue de Libin 32, Hatrival",
+  "zone": "Hatrival"
+ },
+ {
+  "id": "pompiers",
+  "nom": "Pompiers – Poste 12 Saint-Hubert",
+  "type": "info",
+  "x": 958,
+  "y": -1415,
+  "texte": "Caserne des pompiers. En cas d'urgence : 112.",
+  "pratique": "Route de Poix 23 · 061 61 02 26",
+  "zone": "Arville"
+ },
+ {
+  "id": "entrepots",
+  "nom": "Les Entrepôts",
+  "type": "horeca",
+  "x": 2098,
+  "y": -1300,
+  "texte": "Brasserie, resto-bar : burgers et plats de brasserie (position approximative).",
+  "pratique": "Place de l'Abbaye 5 · 061 86 03 57",
+  "zone": "Saint-Hubert"
+ },
+ {
+  "id": "ecrin",
+  "nom": "L'Écrin – Château de Mirwart",
+  "type": "horeca",
+  "x": -6225,
+  "y": 1850,
+  "texte": "Restaurant gastronomique du château de Mirwart.",
+  "pratique": "Rue du Château 29, Mirwart · 084 45 00 20",
+  "zone": "Mirwart"
  }
 ]
