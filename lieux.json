@@ -1015,5 +1015,16 @@
   "texte": "Au Moyen Âge et sous l'Ancien Régime, la « maladrerie » était un lieu volontairement tenu à l'écart du bourg, où l'on isolait et soignait les malades contagieux, de la lèpre surtout, puis de la peste. Selon la mémoire locale, elle se trouvait au croisement des routes de Poix et d'Arville. Un lavoir y existait déjà : il permettait de laver le linge des malades loin du reste de la population. Quand les grandes épidémies ont disparu, le lieu s'est ouvert à tous et le lavoir est devenu public. Le bâtiment en pierre actuel date du XIXe siècle, mais le bassin occupe toujours son emplacement d'origine.",
   "pratique": "Place de la Maladrerie (position approximative sur la carte)",
   "source": "https://www.foretdesainthubert-tourisme.be/details/ALD-01-041Y-0KLB&type=11/"
+ },
+ {
+  "id": "portebastogne",
+  "nom": "Porte de Bastogne",
+  "type": "patrimoine",
+  "x": 2190,
+  "y": -1282,
+  "zone": "Saint-Hubert",
+  "texte": "Dernière porte encore debout de l'enceinte de l'abbaye. Dès le Xe siècle, le monastère était entouré d'environ 1 km de murs, renforcés d'une neuvaine de tours et d'au moins quatre portes. En 1659, les troupes françaises incendient la ville et endommagent l'abbaye : l'abbé Benoît Laurentz fait alors reconstruire le mur défensif oriental et ses portes. Le passage voûté était surmonté d'une pièce de guet pour la surveillance. À la fin du XVIIIe siècle, la porte sert de morgue pour le cimetière des moines tout proche ; plus tard, un tailleur et sa famille y habitent.",
+  "pratique": "Rue du Parc (position approximative sur la carte)",
+  "source": "https://www.foretdesainthubert-tourisme.be/de/details/LOD-A0-006W-0M8K&type=11/"
  }
 ]
