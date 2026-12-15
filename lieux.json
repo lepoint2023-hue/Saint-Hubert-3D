@@ -976,5 +976,16 @@
   "texte": "Restaurant gastronomique du château de Mirwart.",
   "pratique": "Rue du Château 29, Mirwart · 084 45 00 20",
   "zone": "Mirwart"
+ },
+ {
+  "id": "roseraie",
+  "nom": "Roseraie Pierre-Joseph Redouté",
+  "type": "loisir",
+  "x": 1960,
+  "y": -1215,
+  "zone": "Saint-Hubert",
+  "texte": "Jardin de roses aménagé dans un parc public de la ville, en hommage à Pierre-Joseph Redouté, le « Raphaël des fleurs » né à Saint-Hubert, célèbre pour ses aquarelles de roses. Près de 500 rosiers de plus de 50 variétés y fleurissent autour d'un kiosque. En 2009, pour les 250 ans de la naissance du peintre, l'association Les Amis de la Rose (Rosa Belgica) l'a renouvelée et y a planté la rose « Belle d'Ardenne ». À combiner avec le musée Redouté et la fontaine Redouté de la place du Marché.",
+  "pratique": "Entre la rue de la Teinture et l'avenue des Chasseurs Ardennais · floraison de juin à septembre",
+  "source": "https://www.foretdesainthubert-tourisme.be/details/ALD-01-08H4-4K0M&type=11/"
  }
 ]
