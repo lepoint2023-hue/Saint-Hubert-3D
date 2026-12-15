@@ -270,8 +270,9 @@
   "type": "patrimoine",
   "x": 170,
   "y": -849,
-  "texte": "Site présenté comme celui d'une ancienne église-mère du domaine primitif de Saint-Hubert, peut-être antérieure à l'an 700. Des fouilles y auraient été menées en 1971. L'ancienne église aurait été abandonnée en 1754, et la chapelle actuelle construite vers 1878.",
-  "zone": "Arville"
+  "texte": "La chapelle actuelle date de 1878. Elle succède à une première chapelle bâtie au centre du village en 1754, bénie le 14 décembre de cette année-là. Elle perpétue le souvenir d'une église bien plus ancienne : l'église Saint-Martin, isolée sur une hauteur à mi-chemin entre Lorcy, Chermont et Saint-Hubert, entourée de son cimetière. Probablement antérieure à l'an 700, elle aurait été l'église du domaine cédé par Pépin II et Plectrude à leur chapelain Bérégise pour fonder l'abbaye d'Andage, la future abbaye de Saint-Hubert. Église-mère de la région avant la création des paroisses d'Arville, de Saint-Gilles-au-Pré et d'Hatrival, elle devient simple chapelle en 1562, est agrandie en 1610, puis jugée trop éloignée et vétuste : l'évêque de Liège autorise sa démolition en 1754. Les habitants en réutilisent les pierres pour bâtir leurs maisons. Les fouilles du Service national des Fouilles, en juillet 1970, n'ont retrouvé que des traces de fondations et des tombes. Un panneau marque aujourd'hui l'emplacement, au lieu-dit Saint-Martin, le long de la route de Saint-Hubert à Lorcy.",
+  "zone": "Arville",
+  "source": "https://www.foretdesainthubert-tourisme.be/details/LOD-A0-00JQ-0LV3&type=11/"
  },
  {
   "id": "eglisemirwart",
