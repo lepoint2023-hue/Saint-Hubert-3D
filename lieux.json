@@ -902,9 +902,10 @@
   "type": "patrimoine",
   "x": 2004,
   "y": -1484,
-  "texte": "Pierre-Joseph Redouté naît à Saint-Hubert le 10 juillet 1759. Surnommé le « Raphaël des fleurs », ce peintre botaniste est célèbre pour ses roses ; il fait carrière à Paris auprès de la cour. Jours d'ouverture à vérifier.",
-  "pratique": "Rue Redouté 11",
-  "zone": "Saint-Hubert"
+  "texte": "Pierre-Joseph Redouté naît à Saint-Hubert le 10 juillet 1759 et meurt à Paris en 1840. Installé à Paris en 1782, il se tourne vers l'illustration botanique, étudie les plantes à Kew, près de Londres, puis devient dessinateur du Cabinet de la reine Marie-Antoinette. Il traverse la Révolution et l'Empire sans encombre : il travaille pour l'Académie des sciences, devient le peintre officiel de l'impératrice Joséphine, puis enseigne la peinture à l'impératrice Marie-Louise et, à partir de 1824, au Muséum d'histoire naturelle. Ses aquarelles de fleurs, et surtout de roses, lui valent le surnom de « Raphaël des fleurs ». Ses grands ouvrages : Les Liliacées (8 volumes) et Les Roses (3 volumes). Le musée, créé par une ASBL fondée en 1984, occupe depuis 1987 une maison située en face de sa maison natale, détruite pendant la Seconde Guerre mondiale. On y voit des œuvres et estampes originales de Redouté, des objets personnels, des gravures de son frère Henri-Joseph, les portraits des trois derniers abbés de Saint-Hubert et un portrait du peintre attribué à Louis-Léopold Boilly.",
+  "pratique": "Rue Redouté 11 · juillet et août : tous les jours de 13 h à 17 h · de septembre à juin : groupes de 10 personnes minimum, sur rendez-vous (info@museepjredoute.be) · museepjredoute.be",
+  "zone": "Saint-Hubert",
+  "source": "https://www.museepjredoute.be/"
  },
  {
   "id": "fontaineredoute",
@@ -912,7 +913,7 @@
   "type": "curiosite",
   "x": 2054,
   "y": -1411,
-  "texte": "Fontaine en hommage au peintre des roses, sur la place du Marché, cœur commerçant de la ville. Départ du circuit Redouté (1,3 km) devant la Maison du Tourisme.",
+  "texte": "Après la mort de Redouté à Paris en 1840, le conseil communal décide en 1845 d'élever un monument public en son honneur : c'est cette fontaine, achevée en septembre 1860, sur la place du Marché. Départ du circuit Redouté (1,3 km) devant la Maison du Tourisme.",
   "pratique": "Place du Marché",
   "zone": "Saint-Hubert"
  },
