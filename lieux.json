@@ -15,7 +15,8 @@
   "x": -2026,
   "y": -619,
   "texte": "Section de la commune de Saint-Hubert, à l'ouest de la ville : église Saint-Paul, chapelles, patrimoine rural et chemins anciens. Le hameau de Lorcy en fait partie.",
-  "zone": "Arville"
+  "zone": "Arville",
+  "pratique": "Rue Aze Fosse 8, Arville · aucoeurdarville.be"
  },
  {
   "id": "awenne",
@@ -24,7 +25,8 @@
   "x": -2775,
   "y": 4007,
   "texte": "Section de la commune de Saint-Hubert, au nord. Le village est connu pour ses fontaines anciennes, dont certaines avec des éléments en fonte, et pour la fabrication de sabots, très développée au XIXe siècle.",
-  "zone": "Awenne"
+  "zone": "Awenne",
+  "pratique": "Rue du Ry Bellerose 6, Awenne · auboisdawenne.be"
  },
  {
   "id": "hatrival",
@@ -33,7 +35,8 @@
   "x": 223,
   "y": -3617,
   "texte": "Section de la commune de Saint-Hubert, au sud de la ville : église, chapelle Notre-Dame de Bonne Conduite, fermes et paysages ruraux. Le hameau de Poix-Saint-Hubert, avec sa gare, en fait partie.",
-  "zone": "Hatrival"
+  "zone": "Hatrival",
+  "pratique": "Rue de Bras, Hatrival"
  },
  {
   "id": "mirwart",
@@ -42,7 +45,8 @@
   "x": -5696,
   "y": 2100,
   "texte": "Section de la commune de Saint-Hubert, à l'ouest : château, ancien prieuré, moulin, étangs et pisciculture. Mirwart fait partie des Plus Beaux Villages de Wallonie.",
-  "zone": "Mirwart"
+  "zone": "Mirwart",
+  "pratique": "Place Communale 5, Mirwart · lebeausitemirwart.be"
  },
  {
   "id": "vesqueville",
@@ -51,7 +55,8 @@
   "x": 3709,
   "y": -3556,
   "texte": "Section de la commune de Saint-Hubert, au sud-est de la ville.",
-  "zone": "Vesqueville"
+  "zone": "Vesqueville",
+  "pratique": "Rue du Centre, Vesqueville"
  },
  {
   "id": "lorcy",
@@ -69,7 +74,8 @@
   "x": -3687,
   "y": -2046,
   "texte": "Hameau de la section de Hatrival, dans la vallée de la Lomme, avec la gare de Poix-Saint-Hubert. Patrimoine ferroviaire et hydraulique. Départ des promenades du Bois du Val de Poix (12,3 km) et de Sainte-Adeline (8,3 km).",
-  "zone": "Hatrival"
+  "zone": "Hatrival",
+  "pratique": "rue des Bouleaux 2, Poix-Saint-Hubert"
  },
  {
   "id": "fourneauhameau",
@@ -78,7 +84,8 @@
   "x": -291,
   "y": 4992,
   "texte": "Hameau au nord de la ville, dans la vallée de la Masblette, autour du domaine provincial du Fourneau Saint-Michel.",
-  "zone": "Awenne"
+  "zone": "Awenne",
+  "pratique": "Fourneau Saint-Michel 4, Fourneau Saint-Michel · 084 84 49 00 · fourneausaintmichel.be"
  },
  {
   "id": "basilique",
@@ -118,7 +125,8 @@
   "x": 1828,
   "y": -1379,
   "texte": "Ancienne église paroissiale, mentionnée dès 1064, avec des éléments romans, un ancien cimetière et du mobilier religieux. Elle aurait été endommagée par l'explosion d'un V1 en 1944, puis restaurée.",
-  "zone": "Saint-Hubert"
+  "zone": "Saint-Hubert",
+  "pratique": "rue Saint-Gilles 28, Saint-Hubert · 061 23 28 94"
  },
  {
   "id": "mdt",
@@ -168,7 +176,8 @@
   "x": -6828,
   "y": 1743,
   "texte": "Pisciculture provinciale, dans la vallée en contrebas de Mirwart. Départ de la promenade du Marsoult (environ 5 km, sept panneaux didactiques autour des étangs).",
-  "zone": "Mirwart"
+  "zone": "Mirwart",
+  "pratique": "Rue du Moulin 16, Mirwart"
  },
  {
   "id": "moulinmirwart",
@@ -253,7 +262,8 @@
   "x": 192,
   "y": -3401,
   "texte": "Église du village de Hatrival.",
-  "zone": "Hatrival"
+  "zone": "Hatrival",
+  "pratique": "Rue de l'Eglise, Hatrival"
  },
  {
   "id": "eglisevesqueville",
@@ -262,7 +272,8 @@
   "x": 3565,
   "y": -3609,
   "texte": "Église du village de Vesqueville.",
-  "zone": "Vesqueville"
+  "zone": "Vesqueville",
+  "pratique": "Rue du Centre, Vesqueville"
  },
  {
   "id": "egliselorcy",
@@ -272,7 +283,8 @@
   "y": -849,
   "texte": "La chapelle actuelle date de 1878. Elle succède à une première chapelle bâtie au centre du village en 1754, bénie le 14 décembre de cette année-là. Elle perpétue le souvenir d'une église bien plus ancienne : l'église Saint-Martin, isolée sur une hauteur à mi-chemin entre Lorcy, Chermont et Saint-Hubert, entourée de son cimetière. Probablement antérieure à l'an 700, elle aurait été l'église du domaine cédé par Pépin II et Plectrude à leur chapelain Bérégise pour fonder l'abbaye d'Andage, la future abbaye de Saint-Hubert. Église-mère de la région avant la création des paroisses d'Arville, de Saint-Gilles-au-Pré et d'Hatrival, elle devient simple chapelle en 1562, est agrandie en 1610, puis jugée trop éloignée et vétuste : l'évêque de Liège autorise sa démolition en 1754. Les habitants en réutilisent les pierres pour bâtir leurs maisons. Les fouilles du Service national des Fouilles, en juillet 1970, n'ont retrouvé que des traces de fondations et des tombes. Un panneau marque aujourd'hui l'emplacement, au lieu-dit Saint-Martin, le long de la route de Saint-Hubert à Lorcy.",
   "zone": "Arville",
-  "source": "https://www.foretdesainthubert-tourisme.be/details/LOD-A0-00JQ-0LV3&type=11/"
+  "source": "https://www.foretdesainthubert-tourisme.be/details/LOD-A0-00JQ-0LV3&type=11/",
+  "pratique": "Rue de Lorcy, Lorcy"
  },
  {
   "id": "eglisemirwart",
@@ -281,7 +293,8 @@
   "x": -5781,
   "y": 2050,
   "texte": "Église du village de Mirwart.",
-  "zone": "Mirwart"
+  "zone": "Mirwart",
+  "pratique": "Place Communale, Mirwart"
  },
  {
   "id": "osm_n1641703693",
@@ -349,7 +362,8 @@
   "x": -238,
   "y": -3859,
   "texte": "Appartement de vacances.",
-  "zone": "Hatrival"
+  "zone": "Hatrival",
+  "pratique": "rue de Libin 54, Hatrival · 027 79 97 35 · tripardennes.be"
  },
  {
   "id": "osm_n6090448823",
@@ -450,7 +464,8 @@
   "x": 1998,
   "y": -1342,
   "texte": "Restaurant.",
-  "zone": "Saint-Hubert"
+  "zone": "Saint-Hubert",
+  "pratique": "place du Marché 16, Saint-Hubert · 061 51 13 48 · ildiablo.be"
  },
  {
   "id": "osm_n13142525339",
@@ -512,7 +527,8 @@
   "x": 2087,
   "y": -1334,
   "texte": "Restaurant.",
-  "zone": "Saint-Hubert"
+  "zone": "Saint-Hubert",
+  "pratique": "Place de l'Abbaye 8, Saint-Hubert · lafratrie.be"
  },
  {
   "id": "osm_n14086035180",
@@ -535,22 +551,14 @@
   "pratique": "dim.,fériés 15 h-20 h; ven.,sam. 9 h-13 h,15 h-21 h 30; lun.-jeu. 9 h-13 h,15 h-20 h (selon OpenStreetMap, à vérifier)"
  },
  {
-  "id": "osm_n14086068974",
-  "nom": "Entre pot's",
-  "type": "horeca",
-  "x": 2062,
-  "y": -1344,
-  "texte": "Restaurant.",
-  "zone": "Saint-Hubert"
- },
- {
   "id": "osm_n14086114038",
   "nom": "Au parvis",
   "type": "horeca",
   "x": 2096,
   "y": -1331,
   "texte": "Café, salon de thé.",
-  "zone": "Saint-Hubert"
+  "zone": "Saint-Hubert",
+  "pratique": "Place de l'Abbaye 9/10, Saint-Hubert"
  },
  {
   "id": "osm_n14087082766",
@@ -587,7 +595,8 @@
   "x": 2049,
   "y": -1209,
   "texte": "Hôtel.",
-  "zone": "Saint-Hubert"
+  "zone": "Saint-Hubert",
+  "pratique": "Rue de la Fontaine 23, Saint-Hubert"
  },
  {
   "id": "osm_n14087221554",
@@ -697,7 +706,7 @@
  },
  {
   "id": "osm_w425615689",
-  "nom": "Codebar",
+  "nom": "Le Code Bar",
   "type": "horeca",
   "x": 2051,
   "y": -1374,
@@ -884,9 +893,9 @@
   "id": "escapade",
   "nom": "Gîte l'Escapade",
   "type": "hebergement",
-  "x": 2122,
-  "y": -1105,
-  "texte": "Gîte au centre de Saint-Hubert (position approximative).",
+  "x": 2103,
+  "y": -1088,
+  "texte": "Gîte au centre de Saint-Hubert.",
   "pratique": "Rue du Thiers 3 · gitesainthubert.be",
   "zone": "Saint-Hubert"
  },
@@ -969,8 +978,8 @@
   "id": "entrepots",
   "nom": "Les Entrepôts",
   "type": "horeca",
-  "x": 2098,
-  "y": -1300,
+  "x": 2058,
+  "y": -1348,
   "texte": "Brasserie, resto-bar : burgers et plats de brasserie (position approximative).",
   "pratique": "Place de l'Abbaye 5 · 061 86 03 57",
   "zone": "Saint-Hubert"
@@ -1011,22 +1020,846 @@
   "id": "maladrerie",
   "nom": "Lavoir de la Maladrerie",
   "type": "patrimoine",
-  "x": 1160,
-  "y": -1245,
+  "x": 1138,
+  "y": -1252,
   "zone": "Saint-Hubert",
   "texte": "Au Moyen Âge et sous l'Ancien Régime, la « maladrerie » était un lieu volontairement tenu à l'écart du bourg, où l'on isolait et soignait les malades contagieux, de la lèpre surtout, puis de la peste. Selon la mémoire locale, elle se trouvait au croisement des routes de Poix et d'Arville. Un lavoir y existait déjà : il permettait de laver le linge des malades loin du reste de la population. Quand les grandes épidémies ont disparu, le lieu s'est ouvert à tous et le lavoir est devenu public. Le bâtiment en pierre actuel date du XIXe siècle, mais le bassin occupe toujours son emplacement d'origine.",
-  "pratique": "Place de la Maladrerie (position approximative sur la carte)",
+  "pratique": "Place de la Maladrerie",
   "source": "https://www.foretdesainthubert-tourisme.be/details/ALD-01-041Y-0KLB&type=11/"
  },
  {
   "id": "portebastogne",
   "nom": "Porte de Bastogne",
   "type": "patrimoine",
-  "x": 2190,
-  "y": -1282,
+  "x": 2284,
+  "y": -1228,
   "zone": "Saint-Hubert",
   "texte": "Dernière porte encore debout de l'enceinte de l'abbaye. Dès le Xe siècle, le monastère était entouré d'environ 1 km de murs, renforcés d'une neuvaine de tours et d'au moins quatre portes. En 1659, les troupes françaises incendient la ville et endommagent l'abbaye : l'abbé Benoît Laurentz fait alors reconstruire le mur défensif oriental et ses portes. Le passage voûté était surmonté d'une pièce de guet pour la surveillance. À la fin du XVIIIe siècle, la porte sert de morgue pour le cimetière des moines tout proche ; plus tard, un tailleur et sa famille y habitent.",
-  "pratique": "Rue du Parc (position approximative sur la carte)",
+  "pratique": "Rue du Parc",
   "source": "https://www.foretdesainthubert-tourisme.be/de/details/LOD-A0-006W-0M8K&type=11/"
+ },
+ {
+  "id": "off_3_1638",
+  "nom": "La Maison de Flore",
+  "type": "hebergement",
+  "x": -5742,
+  "y": 2088,
+  "zone": "Mirwart",
+  "texte": "Gîte.",
+  "pratique": "Place Communale 5, Mirwart · 084 36 62 27 · lebeausitemirwart.be",
+  "source": "http://www.lebeausitemirwart.be"
+ },
+ {
+  "id": "off_3_1082",
+  "nom": "Le Cottage de Flore",
+  "type": "hebergement",
+  "x": -5706,
+  "y": 2137,
+  "zone": "Mirwart",
+  "texte": "Gîte.",
+  "pratique": "Rue du Bois d'Oingt 2, Mirwart · 084 36 62 27 · lebeausitemirwart.be",
+  "source": "http://www.lebeausitemirwart.be"
+ },
+ {
+  "id": "off_3_1665",
+  "nom": "Les Bûcherons",
+  "type": "hebergement",
+  "x": -2789,
+  "y": 3977,
+  "zone": "Awenne",
+  "texte": "Gîte.",
+  "pratique": "Rue du Fourneau Saint-Michel 1, Awenne · 084 21 28 88 · gitesbihain.be",
+  "source": "http://www.gitesbihain.be"
+ },
+ {
+  "id": "off_3_1715",
+  "nom": "La Truite Joyeuse",
+  "type": "hebergement",
+  "x": -5787,
+  "y": 2007,
+  "zone": "Mirwart",
+  "texte": "Gîte.",
+  "pratique": "place communale 33, Mirwart · 061 61 16 06"
+ },
+ {
+  "id": "off_3_1532",
+  "nom": "La Fermette",
+  "type": "hebergement",
+  "x": -1664,
+  "y": -380,
+  "zone": "Arville",
+  "texte": "Gîte.",
+  "pratique": "Rue Les Pérêts 35, Arville · 061 61 13 47"
+ },
+ {
+  "id": "off_3_1079",
+  "nom": "Le Lumçon",
+  "type": "hebergement",
+  "x": -1121,
+  "y": -92,
+  "zone": "Arville",
+  "texte": "Gîte.",
+  "pratique": "rue du Poteau 16, Arville"
+ },
+ {
+  "id": "off_3_1094",
+  "nom": "Li Baraque di Wasse",
+  "type": "hebergement",
+  "x": -2165,
+  "y": 3843,
+  "zone": "Awenne",
+  "texte": "Gîte.",
+  "pratique": "Rue du Fourneau Saint-Michel 45, Awenne"
+ },
+ {
+  "id": "off_3_1149",
+  "nom": "La Pierre Noire",
+  "type": "hebergement",
+  "x": -3713,
+  "y": -2136,
+  "zone": "Hatrival",
+  "texte": "Gîte.",
+  "pratique": "rue scierie d'en haut 7, Poix-Saint-Hubert · 061 61 31 01"
+ },
+ {
+  "id": "off_3_1076",
+  "nom": "Le Moulin de la Rochette",
+  "type": "hebergement",
+  "x": -2735,
+  "y": -1039,
+  "zone": "Arville",
+  "texte": "Gîte.",
+  "pratique": "rue de la Rochette 55, Arville · lemoulindelarochette.be",
+  "source": "http://www.lemoulindelarochette.be"
+ },
+ {
+  "id": "off_3_1321",
+  "nom": "Gite de l'Arbre",
+  "type": "hebergement",
+  "x": -1524,
+  "y": -657,
+  "zone": "Arville",
+  "texte": "Gîte.",
+  "pratique": "Rue du Fonteny 2, Arville · +33497470060"
+ },
+ {
+  "id": "off_3_1630",
+  "nom": "Au Logis de Cadichon",
+  "type": "hebergement",
+  "x": -1329,
+  "y": -1990,
+  "zone": "Arville",
+  "texte": "Gîte.",
+  "pratique": "Route des Forges 1, Arville · logiscadichon.be",
+  "source": "https://logiscadichon.be/"
+ },
+ {
+  "id": "off_3_1207",
+  "nom": "Les Terriers Saint-Hubert",
+  "type": "hebergement",
+  "x": -553,
+  "y": -3549,
+  "zone": "Hatrival",
+  "texte": "Gîte.",
+  "pratique": "rue de Namoisy 34, Hatrival · 061 51 16 01 · sites.google.com/site/locationhatrival/home",
+  "source": "http://sites.google.com/site/locationhatrival/home"
+ },
+ {
+  "id": "off_3_1404",
+  "nom": "Le Moulin d'en Bas: Le Studio",
+  "type": "hebergement",
+  "x": 45,
+  "y": -1799,
+  "zone": "Arville",
+  "texte": "Gîte.",
+  "pratique": "Route de Poix 102, Lorcy · moulindenbas.be",
+  "source": "https://www.moulindenbas.be"
+ },
+ {
+  "id": "off_3_1642",
+  "nom": "Le Repos de l'Artisan",
+  "type": "hebergement",
+  "x": 323,
+  "y": -3625,
+  "zone": "Hatrival",
+  "texte": "Gîte.",
+  "pratique": "Rue de Bras 5, Hatrival"
+ },
+ {
+  "id": "off_3_1471",
+  "nom": "Le Colombier",
+  "type": "hebergement",
+  "x": 719,
+  "y": -1428,
+  "zone": "Arville",
+  "texte": "Gîte.",
+  "pratique": "Route de Poix 50, Lorcy"
+ },
+ {
+  "id": "off_3_983",
+  "nom": "La Sittelle",
+  "type": "hebergement",
+  "x": 2080,
+  "y": -2100,
+  "zone": "Saint-Hubert",
+  "texte": "Gîte.",
+  "pratique": "Rue des Rogations 94, Saint-Hubert · 061 61 24 08 · la-sittelle.webnode.fr",
+  "source": "https://la-sittelle.webnode.fr"
+ },
+ {
+  "id": "off_3_1150",
+  "nom": "Au Rond Chenêt",
+  "type": "hebergement",
+  "x": 2905,
+  "y": -3031,
+  "zone": "Vesqueville",
+  "texte": "Gîte.",
+  "pratique": "Rue de Mayavaux 49, Vesqueville"
+ },
+ {
+  "id": "off_3_1895",
+  "nom": "Le Ry du Tronqui",
+  "type": "hebergement",
+  "x": 3153,
+  "y": -3600,
+  "zone": "Vesqueville",
+  "texte": "Gîte.",
+  "pratique": "Rue du Tronqui 28, Vesqueville"
+ },
+ {
+  "id": "off_3_1072",
+  "nom": "Les Queues du Pairy",
+  "type": "hebergement",
+  "x": 3784,
+  "y": -3891,
+  "zone": "Vesqueville",
+  "texte": "Gîte.",
+  "pratique": "rue Fayet 19, Vesqueville · 061 61 39 64"
+ },
+ {
+  "id": "off_3_1140",
+  "nom": "L'Escale Gourmande",
+  "type": "hebergement",
+  "x": 522,
+  "y": -4094,
+  "zone": "Hatrival",
+  "texte": "Gîte.",
+  "pratique": "rue de Bras 33, Hatrival · lescalegourmande.odoo.com",
+  "source": "https://lescalegourmande.odoo.com/"
+ },
+ {
+  "id": "off_13_2372",
+  "nom": "LE BIEN ALLER DES PERETS N°1 - SAHARA",
+  "type": "hebergement",
+  "x": -1746,
+  "y": -468,
+  "zone": "Arville",
+  "texte": "Chambres d'hôtes.",
+  "pratique": "Rue Les Pérêts 14, Arville · 061 61 51 84 · bien-allerdesperets.com",
+  "source": "http://www.bien-allerdesperets.com"
+ },
+ {
+  "id": "off_4_3087",
+  "nom": "Place des Bons Amis",
+  "type": "hebergement",
+  "x": -5401,
+  "y": 2290,
+  "zone": "Mirwart",
+  "texte": "Meublé de tourisme.",
+  "pratique": "Rue du Staplisse 23, Mirwart · placedesbonsamis.be",
+  "source": "https://www.placedesbonsamis.be"
+ },
+ {
+  "id": "off_4_3109",
+  "nom": "Ma Maison de Famille",
+  "type": "hebergement",
+  "x": -2626,
+  "y": 3915,
+  "zone": "Awenne",
+  "texte": "Meublé de tourisme.",
+  "pratique": "Rue du Fourneau Saint-Michel 28, Awenne · gitemamaisondefamille.be",
+  "source": "http://www.gitemamaisondefamille.be"
+ },
+ {
+  "id": "off_4_3763",
+  "nom": "Le Chalet d'Awenne",
+  "type": "hebergement",
+  "x": -1909,
+  "y": 3733,
+  "zone": "Awenne",
+  "texte": "Meublé de tourisme.",
+  "pratique": "Rue du Fourneau Saint-Michel 76, Awenne · 084 36 66 29 · lechaletdawenne.be",
+  "source": "http://www.lechaletdawenne.be"
+ },
+ {
+  "id": "off_4_3253",
+  "nom": "La Course du Soleil",
+  "type": "hebergement",
+  "x": 809,
+  "y": -1170,
+  "zone": "Arville",
+  "texte": "Meublé de tourisme.",
+  "pratique": "Rue Haye Pierson 17, Lorcy · 061 61 16 74 · lacoursedusoleil.be",
+  "source": "https://lacoursedusoleil.be"
+ },
+ {
+  "id": "off_4_3880",
+  "nom": "Le Relais d'Hubert",
+  "type": "hebergement",
+  "x": 1119,
+  "y": -1693,
+  "zone": "Saint-Hubert",
+  "texte": "Meublé de tourisme.",
+  "pratique": "Avenue Paul Poncelet 110, Saint-Hubert"
+ },
+ {
+  "id": "off_4_3759",
+  "nom": "Europ'Aventure",
+  "type": "hebergement",
+  "x": 2184,
+  "y": -1092,
+  "zone": "Saint-Hubert",
+  "texte": "Meublé de tourisme.",
+  "pratique": "Place du Fays 11, Saint-Hubert"
+ },
+ {
+  "id": "off_4_3731",
+  "nom": "Pause Nature",
+  "type": "hebergement",
+  "x": 2362,
+  "y": -1903,
+  "zone": "Saint-Hubert",
+  "texte": "Meublé de tourisme.",
+  "pratique": "Rue Croix Féau 1, Saint-Hubert"
+ },
+ {
+  "id": "off_5_4073",
+  "nom": "Europacamp",
+  "type": "hebergement",
+  "x": 3879,
+  "y": -719,
+  "zone": "Saint-Hubert",
+  "texte": "Camping avec restaurant (Le Chalet).",
+  "pratique": "Europacamp 3, Saint-Hubert · camping-europacamp.be",
+  "source": "http://www.camping-europacamp.be"
+ },
+ {
+  "id": "off_5_4075",
+  "nom": "Nature Parc Saint Hubert",
+  "type": "hebergement",
+  "x": -2954,
+  "y": -1857,
+  "zone": "Hatrival",
+  "texte": "Camping.",
+  "pratique": "Rue des Ardennes 2A, Poix-Saint-Hubert · 061 55 12 03 · landal.be/fr/domaine/nature-parc-saint-hubert",
+  "source": "https://www.landal.be/fr/domaine/nature-parc-saint-hubert"
+ },
+ {
+  "id": "off_8_15527",
+  "nom": "Bistrot de la Lomme",
+  "type": "horeca",
+  "x": -6018,
+  "y": 1922,
+  "zone": "Mirwart",
+  "texte": "Restaurant.",
+  "pratique": "Rue du Château 29, Mirwart · 084 45 00 20 · fr.chateaudemirwart.com",
+  "source": "https://fr.chateaudemirwart.com"
+ },
+ {
+  "id": "off_8_12893",
+  "nom": "Au Brichpot'es",
+  "type": "horeca",
+  "x": -5795,
+  "y": 2003,
+  "zone": "Mirwart",
+  "texte": "Restaurant.",
+  "pratique": "Place communale 35, Mirwart · 084 21 36 85 · brichpotes.be",
+  "source": "https://www.brichpotes.be/"
+ },
+ {
+  "id": "off_8_13211",
+  "nom": "La Roulotte Borquine",
+  "type": "horeca",
+  "x": -1445,
+  "y": -187,
+  "zone": "Arville",
+  "texte": "Restaurant.",
+  "pratique": "Rue du Paradis 7A, Arville · laroulotteborquine.be",
+  "source": "https://laroulotteborquine.be"
+ },
+ {
+  "id": "off_8_14108",
+  "nom": "Le Chalet (Europacamp)",
+  "type": "horeca",
+  "x": 3879,
+  "y": -719,
+  "zone": "Saint-Hubert",
+  "texte": "Restaurant du camping Europacamp.",
+  "pratique": "rue Europacamp 3, Saint-Hubert · camping-europacamp.be",
+  "source": "http://www.camping-europacamp.be"
+ },
+ {
+  "id": "off_8_13314",
+  "nom": "L'Express by Léo",
+  "type": "horeca",
+  "x": 1601,
+  "y": -1228,
+  "zone": "Saint-Hubert",
+  "texte": "Restaurant.",
+  "pratique": "Avenue des Chasseurs Ardennais 17, Saint-Hubert · lexpress-leo.com/?fbclid=IwAR3UGggmIt2_6WT3lWNQ1vi8d55aRV7dMpyB4KPWgTp6AfcH4UOl4Pm7nIw",
+  "source": "https://www.lexpress-leo.com/?fbclid=IwAR3UGggmIt2_6WT3lWNQ1vi8d55aRV7dMpyB4KPWgTp6AfcH4UOl4Pm7nIw"
+ },
+ {
+  "id": "off_8_13980",
+  "nom": "Point Break",
+  "type": "horeca",
+  "x": 1846,
+  "y": -1355,
+  "zone": "Saint-Hubert",
+  "texte": "Restaurant.",
+  "pratique": "rue Saint-Gilles 52, Saint-Hubert"
+ },
+ {
+  "id": "off_8_15275",
+  "nom": "Time Square",
+  "type": "horeca",
+  "x": 1846,
+  "y": -1355,
+  "zone": "Saint-Hubert",
+  "texte": "Restaurant.",
+  "pratique": "Rue Saint Gilles 52, Saint-Hubert"
+ },
+ {
+  "id": "off_8_13098",
+  "nom": "Pita Land",
+  "type": "horeca",
+  "x": 1999,
+  "y": -1265,
+  "zone": "Saint-Hubert",
+  "texte": "Restaurant.",
+  "pratique": "rue de la Fontaine 13, Saint-Hubert · 061 22 37 77"
+ },
+ {
+  "id": "off_8_13107",
+  "nom": "Wenzhou City",
+  "type": "horeca",
+  "x": 2113,
+  "y": -1433,
+  "zone": "Saint-Hubert",
+  "texte": "Restaurant.",
+  "pratique": "rue du Mont 13, Saint-Hubert · 061 61 41 68"
+ },
+ {
+  "id": "off_8_13055",
+  "nom": "Friterie chez Mel",
+  "type": "horeca",
+  "x": 2260,
+  "y": -1750,
+  "zone": "Saint-Hubert",
+  "texte": "Restaurant.",
+  "pratique": "Rue du Mont 121, Saint-Hubert"
+ },
+ {
+  "id": "off_10_10561",
+  "nom": "Haras du Sartay",
+  "type": "loisir",
+  "x": -5829,
+  "y": 2023,
+  "zone": "Mirwart",
+  "texte": "Loisirs.",
+  "pratique": "Le Sartay 5, Mirwart · sartay.info",
+  "source": "http://www.sartay.info"
+ },
+ {
+  "id": "off_10_7378",
+  "nom": "La plaine de jeux de la rue Coëmont",
+  "type": "loisir",
+  "x": -1552,
+  "y": -349,
+  "zone": "Arville",
+  "texte": "Loisirs.",
+  "pratique": "Rue Coëmont, Arville"
+ },
+ {
+  "id": "off_10_6488",
+  "nom": "La chapelle du Fourneau St-Michel",
+  "type": "patrimoine",
+  "x": -651,
+  "y": 5771,
+  "zone": "Awenne",
+  "texte": "Patrimoine."
+ },
+ {
+  "id": "off_10_6118",
+  "nom": "La plaine de jeux de la rue du Panorama",
+  "type": "loisir",
+  "x": 2594,
+  "y": -615,
+  "zone": "Saint-Hubert",
+  "texte": "Loisirs.",
+  "pratique": "rue du Panorama, Saint-Hubert"
+ },
+ {
+  "id": "off_10_8271",
+  "nom": "L'étang du prieur",
+  "type": "patrimoine",
+  "x": 1569,
+  "y": -44,
+  "zone": "Saint-Hubert",
+  "texte": "Patrimoine."
+ },
+ {
+  "id": "off_10_8602",
+  "nom": "Vol d'initiation en planeur ou motoplaneur",
+  "type": "loisir",
+  "x": 4088,
+  "y": 839,
+  "zone": "Saint-Hubert",
+  "texte": "Centre national de vol à voile, à l'aérodrome : baptêmes de l'air en planeur ou en motoplaneur.",
+  "pratique": "Centre National de Vol à Voile, Saint-Hubert · 061 61 12 68 · cnvv.be",
+  "source": "http://www.cnvv.be"
+ },
+ {
+  "id": "off_10_10134",
+  "nom": "Plaque dédiée à la « Golden Acorn »",
+  "type": "patrimoine",
+  "x": 2052,
+  "y": -1432,
+  "zone": "Saint-Hubert",
+  "texte": "Lieu de mémoire.",
+  "pratique": "Façade de l'Hôtel de ville - Place du Marché, Saint-Hubert"
+ },
+ {
+  "id": "off_10_8609",
+  "nom": "Poste de commandement des parachutistes français",
+  "type": "patrimoine",
+  "x": 2043,
+  "y": -1417,
+  "zone": "Saint-Hubert",
+  "texte": "Lieu de mémoire.",
+  "pratique": "Place du Marché 3, Saint-Hubert"
+ },
+ {
+  "id": "off_10_8611",
+  "nom": "Plaque commémorant la libération de Saint-Hubert",
+  "type": "patrimoine",
+  "x": 2030,
+  "y": -1357,
+  "zone": "Saint-Hubert",
+  "texte": "Lieu de mémoire.",
+  "pratique": "Place de l'Abbaye 1, Saint-Hubert"
+ },
+ {
+  "id": "off_10_8130",
+  "nom": "Ferme du Long Pré",
+  "type": "loisir",
+  "x": 1107,
+  "y": -2655,
+  "zone": "Hatrival",
+  "texte": "Loisirs.",
+  "pratique": "Moulin d'en Haut 1, Hatrival · aulongpre.be",
+  "source": "https://www.aulongpre.be/"
+ },
+ {
+  "id": "off_10_6109",
+  "nom": "La plaine de jeux du Clos des Sorbiers",
+  "type": "loisir",
+  "x": 1205,
+  "y": -1537,
+  "zone": "Saint-Hubert",
+  "texte": "Loisirs.",
+  "pratique": "Clos des Sorbiers, Saint-Hubert"
+ },
+ {
+  "id": "off_10_8274",
+  "nom": "Ferme de Chermont (privé)",
+  "type": "patrimoine",
+  "x": 1377,
+  "y": -692,
+  "zone": "Saint-Hubert",
+  "texte": "Patrimoine.",
+  "pratique": "Rue Saint-Michel, Saint-Hubert"
+ },
+ {
+  "id": "off_10_9990",
+  "nom": "E-Scape Bike",
+  "type": "loisir",
+  "x": 1601,
+  "y": -1228,
+  "zone": "Saint-Hubert",
+  "texte": "Loisirs.",
+  "pratique": "Avenue des Chasseurs Ardennais 17, Saint-Hubert · escapebike.be",
+  "source": "https://www.escapebike.be"
+ },
+ {
+  "id": "off_10_8574",
+  "nom": "Emplacement de la chute d’une bombe volante",
+  "type": "patrimoine",
+  "x": 1740,
+  "y": -1349,
+  "zone": "Saint-Hubert",
+  "texte": "Lieu de mémoire.",
+  "pratique": "Avenue Nestor Martin 7, Saint-Hubert"
+ },
+ {
+  "id": "off_10_6107",
+  "nom": "La plaine de jeux de la rue des Prés",
+  "type": "loisir",
+  "x": 1754,
+  "y": -1471,
+  "zone": "Saint-Hubert",
+  "texte": "Loisirs."
+ },
+ {
+  "id": "off_10_8578",
+  "nom": "Plaque en mémoire des Spahis",
+  "type": "patrimoine",
+  "x": 1776,
+  "y": -1338,
+  "zone": "Saint-Hubert",
+  "texte": "Lieu de mémoire.",
+  "pratique": "Avenue Nestor Martin 10, Saint-Hubert"
+ },
+ {
+  "id": "off_10_10125",
+  "nom": "Monument dédié aux Chasseurs Ardennais",
+  "type": "patrimoine",
+  "x": 1982,
+  "y": -1178,
+  "zone": "Saint-Hubert",
+  "texte": "Lieu de mémoire.",
+  "pratique": "Avenue des Chasseurs Ardennais, Saint-Hubert"
+ },
+ {
+  "id": "off_10_10123",
+  "nom": "Plaque en mémoire du séjour de l’écrivain Ernest Hemingway à Saint-Hubert",
+  "type": "patrimoine",
+  "x": 2006,
+  "y": -1323,
+  "zone": "Saint-Hubert",
+  "texte": "Lieu de mémoire.",
+  "pratique": "Place du Marché 18, Saint-Hubert"
+ },
+ {
+  "id": "off_10_8583",
+  "nom": "Monument à la mémoire du Général-médecin Comte Albert Guérisse",
+  "type": "patrimoine",
+  "x": 2026,
+  "y": -1240,
+  "zone": "Saint-Hubert",
+  "texte": "Lieu de mémoire.",
+  "pratique": "Rue de la Fontaine, Saint-Hubert"
+ },
+ {
+  "id": "fontaineabbaye",
+  "nom": "Fontaine de la place de l'Abbaye",
+  "type": "patrimoine",
+  "x": 2030,
+  "y": -1331,
+  "zone": "Saint-Hubert",
+  "texte": "Fontaine dite « fontaine Saint-Hubert » : un bassin en pierre bleue aux bords chantournés, une rocaille d'où l'eau ruisselle et deux vasques superposées en fonte, au pied du palais abbatial et face à la basilique.",
+  "pratique": "Place de l'Abbaye"
+ },
+ {
+  "id": "off_10_8601",
+  "nom": "Mémorial \"Le Marocain\"",
+  "type": "patrimoine",
+  "x": -3601,
+  "y": -3337,
+  "zone": "Hatrival",
+  "texte": "Lieu de mémoire.",
+  "pratique": "Maison Blanche, Poix-Saint-Hubert"
+ },
+ {
+  "id": "off_10_8256",
+  "nom": "Grotte Notre-Dame de Lourdes à Poix",
+  "type": "patrimoine",
+  "x": -4489,
+  "y": -1604,
+  "zone": "Hatrival",
+  "texte": "Patrimoine.",
+  "pratique": "Sainte-Adeline, Poix-Saint-Hubert"
+ },
+ {
+  "id": "off_10_7232",
+  "nom": "Ferme Ô Cheval",
+  "type": "loisir",
+  "x": -2674,
+  "y": -392,
+  "zone": "Arville",
+  "texte": "Loisirs.",
+  "pratique": "Rue de la Fraîte 26, Arville"
+ },
+ {
+  "id": "off_10_7353",
+  "nom": "La Chapelle Notre-Dame de Bon Secours et son Pélérinage",
+  "type": "patrimoine",
+  "x": -3664,
+  "y": -151,
+  "zone": "Arville",
+  "texte": "Patrimoine.",
+  "pratique": "Rue de la Fraîte, Arville"
+ },
+ {
+  "id": "off_10_7062",
+  "nom": "La Glacière",
+  "type": "patrimoine",
+  "x": -5653,
+  "y": 1496,
+  "zone": "Mirwart",
+  "texte": "Patrimoine."
+ },
+ {
+  "id": "off_10_8997",
+  "nom": "Société de pêche « La Limace » à Saint-Hubert",
+  "type": "loisir",
+  "x": -2112,
+  "y": -676,
+  "zone": "Arville",
+  "texte": "Loisirs.",
+  "pratique": "061 61 22 45"
+ },
+ {
+  "id": "off_10_7368",
+  "nom": "La plaine de jeux Dzo la vaille",
+  "type": "loisir",
+  "x": -2002,
+  "y": -889,
+  "zone": "Arville",
+  "texte": "Loisirs.",
+  "pratique": "rue Dzo la vaille, Arville"
+ },
+ {
+  "id": "off_10_10501",
+  "nom": "Ecurie des Iles",
+  "type": "loisir",
+  "x": 222,
+  "y": -3549,
+  "zone": "Hatrival",
+  "texte": "Loisirs.",
+  "pratique": "rue de Namoisy 40, Hatrival · ecuriedesiles.be",
+  "source": "http://www.ecuriedesiles.be"
+ },
+ {
+  "id": "off_10_7909",
+  "nom": "Expo-Musée \"87th Infantry Division de décembre 44 à janvier 45\"",
+  "type": "patrimoine",
+  "x": 2192,
+  "y": -1567,
+  "zone": "Saint-Hubert",
+  "texte": "Lieu de mémoire.",
+  "pratique": "Rue du Mont 81, Saint-Hubert"
+ },
+ {
+  "id": "off_10_8590",
+  "nom": "Monument à la mémoire des victimes du camp spécial de la Gestapo des usines Krupp",
+  "type": "patrimoine",
+  "x": 2456,
+  "y": -1137,
+  "zone": "Saint-Hubert",
+  "texte": "Lieu de mémoire.",
+  "pratique": "Rue du Parc, Saint-Hubert"
+ },
+ {
+  "id": "off_10_9060",
+  "nom": "La Croix des Allemands et son pèlerinage",
+  "type": "patrimoine",
+  "x": 2465,
+  "y": -1335,
+  "zone": "Saint-Hubert",
+  "texte": "Lieu de mémoire.",
+  "pratique": "Rue de Lendersdorf, Saint-Hubert"
+ },
+ {
+  "id": "off_10_8193",
+  "nom": "Skatepark de la rue du Parc",
+  "type": "loisir",
+  "x": 2562,
+  "y": -1009,
+  "zone": "Saint-Hubert",
+  "texte": "Loisirs.",
+  "pratique": "Rue du Parc, Saint-Hubert"
+ },
+ {
+  "id": "off_10_9047",
+  "nom": "La piscine couverte de Saint-Hubert",
+  "type": "loisir",
+  "x": 2601,
+  "y": -966,
+  "zone": "Saint-Hubert",
+  "texte": "Loisirs.",
+  "pratique": "rue du Parc 21, Saint-Hubert · 061 51 01 67 · centresportifsth.be/Infrastructure/Piscine.php",
+  "source": "http://www.centresportifsth.be/Infrastructure/Piscine.php"
+ },
+ {
+  "id": "off_10_8587",
+  "nom": "Croix en mémoire de Pierre Leplang",
+  "type": "patrimoine",
+  "x": 3074,
+  "y": -1044,
+  "zone": "Saint-Hubert",
+  "texte": "Lieu de mémoire.",
+  "pratique": "Rue de Lavaux, Saint-Hubert"
+ },
+ {
+  "id": "off_10_7462",
+  "nom": "Le rucher didactique du Marsoult",
+  "type": "loisir",
+  "x": -7009,
+  "y": 1527,
+  "zone": "Mirwart",
+  "texte": "Loisirs.",
+  "pratique": "084 36 62 99 · province.luxembourg.be",
+  "source": "https://www.province.luxembourg.be"
+ },
+ {
+  "id": "off_10_8571",
+  "nom": "Borne marquant l’arrêt de l’offensive Von Rundstedt (N89)",
+  "type": "patrimoine",
+  "x": 2625,
+  "y": -4347,
+  "zone": "Vesqueville",
+  "texte": "Lieu de mémoire.",
+  "pratique": "N89, Vesqueville"
+ },
+ {
+  "id": "off_10_8603",
+  "nom": "Borne marquant l’arrêt de l’offensive Von Rundstedt",
+  "type": "patrimoine",
+  "x": 4365,
+  "y": -4975,
+  "zone": "Vesqueville",
+  "texte": "Lieu de mémoire.",
+  "pratique": "Rue de Freux, Vesqueville"
+ },
+ {
+  "id": "off_10_6840",
+  "nom": "Trotty Aventure",
+  "type": "loisir",
+  "x": 321,
+  "y": -4072,
+  "zone": "Hatrival",
+  "texte": "Loisirs.",
+  "pratique": "Chemin des Huttes 10, Hatrival · trottyaventure.be",
+  "source": "https://www.trottyaventure.be/"
+ },
+ {
+  "id": "off_11_16370",
+  "nom": "Arville: aire de barbecue",
+  "type": "loisir",
+  "x": -2584,
+  "y": 80,
+  "zone": "Arville",
+  "texte": "Loisirs.",
+  "pratique": "Rue de la Supinette, Arville"
+ },
+ {
+  "id": "off_11_16456",
+  "nom": "Parfond'Ry : aire de pique-nique et de barbecue",
+  "type": "loisir",
+  "x": -3536,
+  "y": 1593,
+  "zone": "Mirwart",
+  "texte": "Loisirs."
  }
 ]
