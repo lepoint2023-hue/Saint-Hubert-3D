@@ -192,8 +192,9 @@ const keys={},joy={x:0,y:0};let lastPoi=null,helpT=0,nearO=null;
 const BK=40,BUCK=new Map();const bkey=(i,j)=>i+','+j;
 
 let CAN=null;
-const FORP=fetch('forest.png?v=20261215d').then(r=>{if(!r.ok)throw 0;return r.blob();}).then(b=>createImageBitmap(b,{colorSpaceConversion:'none',premultiplyAlpha:'none'})).then(im=>{const c=document.createElement('canvas');c.width=im.width;c.height=im.height;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(im,0,0);const d=x.getImageData(0,0,im.width,im.height).data;const n=d[0]|(d[1]<<8)|(d[2]<<16);const out=new Uint8Array(n);let k=0;for(let i=0;k<n+3&&i<d.length;i++){if((i&3)===3)continue;if(k>=3)out[k-3]=d[i];k++;}return out.buffer;}).catch(()=>null);
-Promise.all([FORP,fetch('data.json?v=20261216a').then(r=>r.json()),fetch('lieux.json?v=20261216a').then(r=>r.json()),fetch('services.json?v=20261215e').then(r=>r.ok?r.json():[]).catch(()=>[]),fetch('canopy.png?v=20261215d').then(r=>r.ok?r.blob():null).then(b=>b?createImageBitmap(b):null).catch(()=>null)])
+const CARRIER=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.blob();}).then(b=>createImageBitmap(b,{colorSpaceConversion:'none',premultiplyAlpha:'none'})).then(im=>{const c=document.createElement('canvas');c.width=im.width;c.height=im.height;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(im,0,0);const d=x.getImageData(0,0,im.width,im.height).data;const n=d[0]|(d[1]<<8)|(d[2]<<16);const out=new Uint8Array(n);let k=0;for(let i=0;k<n+3&&i<d.length;i++){if((i&3)===3)continue;if(k>=3)out[k-3]=d[i];k++;}return out.buffer;}).catch(()=>null)
+const FORP=Promise.all([CARRIER('forest.png?v=20261218a'),CARRIER('ligneux.png?v=20261218a')]).then(([f,l])=>{LIGBIN=l;return f;});
+Promise.all([FORP,fetch('data.json?v=20261216a').then(r=>r.json()),fetch('lieux.json?v=20261216a').then(r=>r.json()),fetch('services.json?v=20261215e').then(r=>r.ok?r.json():[]).catch(()=>[]),fetch('canopy.png?v=20261218a').then(r=>r.ok?r.blob():null).then(b=>b?createImageBitmap(b):null).catch(()=>null)])
  .then(([fb,d,l,s,c])=>{FORBIN=fb;D=d;L=l;SVC=s;CAN=c;init();})
  .catch(e=>{$('#load').textContent='Impossible de charger les données ('+e.message+').';});
 
@@ -992,7 +993,7 @@ function updateRoutePins(){for(const p of rpins)p.el.remove();rpins=[];
     b.onclick=()=>{if(mode==='air')flyTo(pt[0],pt[1],700);};document.body.appendChild(b);rpins.push({el:b,x:pt[0],y:pt[1]});});}
 
 /* ---------- arbres : forêts repérées sur la photo aérienne HD, 11 essences, niveau de détail selon la distance ---------- */
-let FORBIN=null,TREES=null,TSP=[],TSPF=[],TLOD={x:1e9,y:1e9,k:-1},TREE_SAMPLE=null;
+let FORBIN=null,LIGBIN=null,TREES=null,TSP=[],TSPF=[],TLOD={x:1e9,y:1e9,k:-1},TREE_SAMPLE=null;
 const TH32=(a,b)=>{let h=(Math.imul(a,374761393)+Math.imul(b,668265263))|0;h=Math.imul(h^(h>>>13),1274126177);return ((h^(h>>>16))>>>0)/4294967296;};
 /* essences : asp = rayon/hauteur ; h = hauteur min, var */
 const TSPEC=[
@@ -1039,10 +1040,10 @@ function makeTrees(){
   const keep=(x,y)=>SITE!=='so'?(offR(x,y)&&Math.hypot(x-PARK.x,y-PARK.y)>PARK.R+90&&!WOLF_AT.some(w=>Math.abs(x-w.x)<20&&Math.abs(y-w.y)<20&&Math.hypot(x-w.x,y-w.y)<16)&&!clear.some(o=>Math.abs(x-o.x)<330&&Math.abs(y-o.y)<330&&inView(o,x,y))):!(x>-1060&&x<-760&&y>3800&&y<4130&&(()=>{const vx=x-CS.R0[0],vy=y-CS.R0[1],s=vx*CS.r[0]+vy*CS.r[1],d=vx*CS.n[0]+vy*CS.n[1];return (s>0&&s<254&&d>8&&d<126)||(s>15&&s<80&&d>126&&d<190);})())&&!(Math.hypot(x+327,y-1962)<19)&&!(Math.hypot(x+1660,y-6579)<9)&&!(Math.abs(x-LAKE.x)<75&&Math.abs(y-LAKE.y)<75&&Math.hypot((x-LAKE.x)/1.2,y-LAKE.y)<62)&&!WOLF_AT.some(w=>Math.abs(x-w.x)<20&&Math.abs(y-w.y)<20&&Math.hypot(x-w.x,y-w.y)<16)&&offR(x,y)&&Math.hypot(x-PARK.x,y-PARK.y)>PARK.R+90&&!clear.some(o=>Math.abs(x-o.x)<330&&Math.abs(y-o.y)<330&&inView(o,x,y));
   let A=FORBIN?decodeForest(FORBIN):{n:0,X:new Float32Array(0),Y:new Float32Array(0),S:new Uint8Array(0),H:new Uint8Array(0),RK:new Uint8Array(0),RO:new Uint8Array(0)};
   /* anciens arbres hors de la zone couverte par la photo HD */
-  const old=[];if(D.trees)for(let k=0;k<D.trees.length;k+=4){const x=D.trees[k],y=D.trees[k+1];if(blocked(x,y)||sport.some(p=>inPoly(x,y,p)))continue;old.push([x,y,D.trees[k+3]==1?(k%7<4?0:1):(k%5<2?5:6)]);}
+  const old=[];if(LIGBIN){const dv=new DataView(LIGBIN),m=dv.getInt32(0,true);for(let q=0,o=4;q<m;q++,o+=6){const x=dv.getInt16(o,true),y=dv.getInt16(o+2,true);if(blocked(x,y)||sport.some(p=>inPoly(x,y,p)))continue;old.push([x,y,dv.getUint8(o+4),dv.getUint8(o+5)]);}}LIGBIN=null;
   const N=A.n+old.length,X=new Float32Array(N),Yv=new Float32Array(N),S=new Uint8Array(N),HH=new Uint8Array(N),RK=new Uint8Array(N),RO=new Uint8Array(N);let n=0;
   for(let i=0;i<A.n;i++){const x=A.X[i],y=A.Y[i];if(!keep(x,y))continue;X[n]=x;Yv[n]=y;S[n]=A.S[i];HH[n]=A.H[i];RK[n]=A.RK[i];RO[n]=A.RO[i];n++;}
-  old.forEach((o,k)=>{if(!keep(o[0],o[1]))return;X[n]=o[0];Yv[n]=o[1];S[n]=o[2];const T=TSPEC[o[2]];HH[n]=Math.round(T.h+TH32(k,3)*T.v);RK[n]=(TH32(k,9)*255)|0;RO[n]=(TH32(k,5)*255)|0;n++;});
+  old.forEach((o,k)=>{if(!keep(o[0],o[1]))return;X[n]=o[0]+TH32(k,21)-.5;Yv[n]=o[1]+TH32(k,23)-.5;S[n]=o[2];HH[n]=o[3];RK[n]=(TH32(k,9)*255)|0;RO[n]=(TH32(k,5)*255)|0;n++;});
   TREES={n,X,Y:Yv,S,H:HH,RK,RO};A=null;FORBIN=null;
   TREE_SAMPLE=[];for(let i=0;i<n;i+=97)if(S[i]<5)TREE_SAMPLE.push([X[i],Yv[i],HH[i],1]);
   const geos=treeGeos();treeC=new THREE.Group();treeB=new THREE.Group();treeB.userData.list=[];treeC.userData.list=[];scene.add(treeC,treeB);
@@ -1050,8 +1051,8 @@ function makeTrees(){
   const fg=TSPEC.map((T,k)=>{const col=new THREE.Color([ '#2d4c30','#335a3b','#466b4a','#8da84f','#3e5c36','#557f35','#4a6b2a','#93b54c','#5f8a3a','#9ab55a','#2e7d32'][k]);
     let g;if(k<4){g=new THREE.ConeGeometry(1,0.9,6,1,true);g.translate(0,0.55,0);}else{g=new THREE.IcosahedronGeometry(1,0);g.scale(1,k===8?0.46:0.55,1);g.translate(0,k===4?0.8:0.6,0);}
     g=g.toNonIndexed();g.computeVertexNormals();const c=[];for(let i=0;i<g.attributes.position.count;i++)c.push(col.r,col.g,col.b);g.setAttribute('color',new THREE.Float32BufferAttribute(c,3));return g;});
-  TSPF=fg.map((g,k)=>{const m=new THREE.InstancedMesh(g,mat,1);m.count=0;m.userData={g,k,asp:TSPEC[k].asp,list:[],cap:1,far:1};m.receiveShadow=true;m.frustumCulled=false;treeC.add(m);return m;});
-  TSP=geos.map((g,k)=>{const m=new THREE.InstancedMesh(g,mat,1);m.count=0;m.userData={g,k,asp:TSPEC[k].asp,list:[],cap:1};m.castShadow=true;m.receiveShadow=true;m.frustumCulled=false;treeC.add(m);return m;});
+  TSPF=fg.map((g,k)=>{const m=new THREE.InstancedMesh(g,mat,1);m.count=0;m.userData={g,k,asp:TSPEC[k].asp,list:[],cap:1,far:1};m.setColorAt(0,new THREE.Color(1,1,1));m.receiveShadow=true;m.frustumCulled=false;treeC.add(m);return m;});
+  TSP=geos.map((g,k)=>{const m=new THREE.InstancedMesh(g,mat,1);m.count=0;m.userData={g,k,asp:TSPEC[k].asp,list:[],cap:1};m.setColorAt(0,new THREE.Color(1,1,1));m.castShadow=true;m.receiveShadow=true;m.frustumCulled=false;treeC.add(m);return m;});
 }
 function treeDensR(){return HDMOB?650:950;}
 function placeTrees(force){if(!TREES)return;const tg=controls?controls.target:{x:0,z:0};const cp=camera?camera.position:{x:0,y:0,z:0};
@@ -1061,7 +1062,7 @@ function placeTrees(force){if(!TREES)return;const tg=controls?controls.target:{x
   for(let i=0;i<T.n;i++){const dx=T.X[i]-cx,dy=T.Y[i]-cy,d2=dx*dx+dy*dy+h2;let den=1;if(d2>R02){den=R02/d2;if(den<fl)den=fl;if(T.RK[i]>=den*255)continue;}
     const tdx=T.X[i]-tx,tdy=T.Y[i]-ty,e=[T.X[i],T.Y[i],T.H[i],T.S[i],Math.min(2.4,Math.pow(den,-0.42)),T.RO[i]*0.0246,i];(d2<NR2||tdx*tdx+tdy*tdy<NR2*0.25?near:far)[T.S[i]].push(e);}
   const m4=new THREE.Matrix4(),q=new THREE.Quaternion(),s=new THREE.Vector3(),p=new THREE.Vector3(),col=new THREE.Color(),up=new THREE.Vector3(0,1,0);const all=[];
-  const fill=(arr,lists,shadow)=>arr.forEach((m,k)=>{let L=lists[k];if(L.length>m.userData.cap){const cap=Math.ceil(L.length*1.4),nm=new THREE.InstancedMesh(m.userData.g,m.material,cap);nm.userData=Object.assign({},m.userData,{cap});nm.castShadow=shadow;nm.receiveShadow=true;nm.frustumCulled=false;nm.visible=m.visible;treeC.remove(m);m.dispose&&m.dispose();treeC.add(nm);arr[k]=m=nm;}
+  const fill=(arr,lists,shadow)=>arr.forEach((m,k)=>{let L=lists[k];if(L.length>m.userData.cap){const cap=Math.ceil(L.length*1.4),nm=new THREE.InstancedMesh(m.userData.g,m.material,cap);nm.userData=Object.assign({},m.userData,{cap});nm.setColorAt(0,new THREE.Color(1,1,1));nm.castShadow=shadow;nm.receiveShadow=true;nm.frustumCulled=false;nm.visible=m.visible;treeC.remove(m);m.dispose&&m.dispose();treeC.add(nm);arr[k]=m=nm;}
     const a=TSPEC[k].asp;L.forEach((t,i)=>{p.set(t[0],Y(t[0],t[1])-0.3,-t[1]);q.setFromAxisAngle(up,t[5]);const hh=t[2]*t[4];s.set(hh*a,hh,hh*a);m4.compose(p,q,s);m.setMatrixAt(i,m4);
       const u=TH32(t[6],77),v=0.84+u*0.3;col.setRGB(v*(0.96+TH32(t[6],78)*0.08),v,v*(0.94+TH32(t[6],79)*0.08));m.setColorAt(i,col);all.push(t);});
     m.count=L.length;m.userData.list=L;m.instanceMatrix.needsUpdate=true;if(m.instanceColor)m.instanceColor.needsUpdate=true;});
