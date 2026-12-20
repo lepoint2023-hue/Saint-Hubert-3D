@@ -2587,7 +2587,7 @@ function setupUI(){
   $('#mWalk').onclick=()=>{if(mode!=='walk'){const c=L.find(o=>o.id==='tillet');const t=controls.target;const far=mode==='air'&&Math.hypot(t.x,-t.z)>9000;setMode('walk',far&&c?[...snapRoad(c.x,c.y)]:null);}};
   const walkAs=s=>{const was=mode==='walk';setSkin(s);if(was){setMode('walk',[veh.x,veh.y,veh.yaw]);}else $('#mWalk').onclick0();};
   $('#mWalk').onclick0=$('#mWalk').onclick;$('#mWalk').onclick=()=>{if(SKIN!=='ode'||mode!=='walk')walkAs('ode');};
-  $('#mPier').onclick=()=>walkAs('pierard');$('#mPY').onclick=()=>walkAs('py');
+  $('#mPier').onclick=()=>walkAs('pierard');if(SITE!=='so')$('#mPier').style.display='none';$('#mPY').onclick=()=>walkAs('py');
   if(!FUN)$('#mPY').style.display='none';
   $('#mBike').onclick=()=>{if(mode!=='bike'){const c=L.find(o=>o.id==='tillet');const t=controls.target;const far=mode==='air'&&Math.hypot(t.x,-t.z)>2000&&!parkNear();setMode('bike',far&&c?[...snapRoad(c.x,c.y)]:null);}};
   for(const [id,v] of [['#aUp',1],['#aDn',-1]]){const b=$(id);b.addEventListener('pointerdown',()=>altBtn=v);for(const ev of ['pointerup','pointerleave','pointercancel'])b.addEventListener(ev,()=>altBtn=0);}
