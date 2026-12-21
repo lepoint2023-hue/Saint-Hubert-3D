@@ -1034,10 +1034,12 @@ function decodeForest(buf){const dv=new DataView(buf);const W=dv.getInt32(0,true
   return {n,X,Y:Yv,S,H:HH,RK,RO};}
 function makeTrees(){
   const clear=L.filter(o=>o.type==='vue');
+  const MCL=L.filter(o=>/patrimoine|mémoire/i.test(o.type||'')).map(o=>[o.x,o.y]);
   const inView=(o,x,y)=>{const dx=x-o.x,dy=y-o.y,d=Math.hypot(dx,dy);if(d<60)return true;if(!o.regard||d>320)return false;const rx=o.regard[0]-o.x,ry=o.regard[1]-o.y;return (dx*rx+dy*ry)/(d*Math.hypot(rx,ry))>Math.cos(0.45);};
   const sport=D.l.filter(l=>['pitch','sports_centre','playground','cemetery','grave_yard'].includes(l[0])&&l[1].length>=6).map(l=>{const p=[];for(let k=0;k<l[1].length;k+=2)p.push([l[1][k],l[1][k+1]]);return p;});if(SITE==='so')sport.push(FN.poly);
   const offR=treeOffRoad();
-  const keep=(x,y)=>SITE!=='so'?(offR(x,y)&&Math.hypot(x-PARK.x,y-PARK.y)>PARK.R+90&&!WOLF_AT.some(w=>Math.abs(x-w.x)<20&&Math.abs(y-w.y)<20&&Math.hypot(x-w.x,y-w.y)<16)&&!clear.some(o=>Math.abs(x-o.x)<330&&Math.abs(y-o.y)<330&&inView(o,x,y))):!(x>-1060&&x<-760&&y>3800&&y<4130&&(()=>{const vx=x-CS.R0[0],vy=y-CS.R0[1],s=vx*CS.r[0]+vy*CS.r[1],d=vx*CS.n[0]+vy*CS.n[1];return (s>0&&s<254&&d>8&&d<126)||(s>15&&s<80&&d>126&&d<190);})())&&!(Math.hypot(x+327,y-1962)<19)&&!(Math.hypot(x+1660,y-6579)<9)&&!(Math.abs(x-LAKE.x)<75&&Math.abs(y-LAKE.y)<75&&Math.hypot((x-LAKE.x)/1.2,y-LAKE.y)<62)&&!WOLF_AT.some(w=>Math.abs(x-w.x)<20&&Math.abs(y-w.y)<20&&Math.hypot(x-w.x,y-w.y)<16)&&offR(x,y)&&Math.hypot(x-PARK.x,y-PARK.y)>PARK.R+90&&!clear.some(o=>Math.abs(x-o.x)<330&&Math.abs(y-o.y)<330&&inView(o,x,y));
+  const keep0=(x,y)=>SITE!=='so'?(offR(x,y)&&Math.hypot(x-PARK.x,y-PARK.y)>PARK.R+90&&!WOLF_AT.some(w=>Math.abs(x-w.x)<20&&Math.abs(y-w.y)<20&&Math.hypot(x-w.x,y-w.y)<16)&&!clear.some(o=>Math.abs(x-o.x)<330&&Math.abs(y-o.y)<330&&inView(o,x,y))):!(x>-1060&&x<-760&&y>3800&&y<4130&&(()=>{const vx=x-CS.R0[0],vy=y-CS.R0[1],s=vx*CS.r[0]+vy*CS.r[1],d=vx*CS.n[0]+vy*CS.n[1];return (s>0&&s<254&&d>8&&d<126)||(s>15&&s<80&&d>126&&d<190);})())&&!(Math.hypot(x+327,y-1962)<19)&&!(Math.hypot(x+1660,y-6579)<9)&&!(Math.abs(x-LAKE.x)<75&&Math.abs(y-LAKE.y)<75&&Math.hypot((x-LAKE.x)/1.2,y-LAKE.y)<62)&&!WOLF_AT.some(w=>Math.abs(x-w.x)<20&&Math.abs(y-w.y)<20&&Math.hypot(x-w.x,y-w.y)<16)&&offR(x,y)&&Math.hypot(x-PARK.x,y-PARK.y)>PARK.R+90&&!clear.some(o=>Math.abs(x-o.x)<330&&Math.abs(y-o.y)<330&&inView(o,x,y));
+  const keep=(x,y)=>keep0(x,y)&&!MCL.some(p=>Math.abs(x-p[0])<7&&Math.abs(y-p[1])<7);
   let A=FORBIN?decodeForest(FORBIN):{n:0,X:new Float32Array(0),Y:new Float32Array(0),S:new Uint8Array(0),H:new Uint8Array(0),RK:new Uint8Array(0),RO:new Uint8Array(0)};
   /* anciens arbres hors de la zone couverte par la photo HD */
   const old=[];if(LIGBIN){const dv=new DataView(LIGBIN),m=dv.getInt32(0,true);for(let q=0,o=4;q<m;q++,o+=6){const x=dv.getInt16(o,true),y=dv.getInt16(o+2,true);if(blocked(x,y)||sport.some(p=>inPoly(x,y,p)))continue;old.push([x,y,dv.getUint8(o+4),dv.getUint8(o+5)]);}}LIGBIN=null;
@@ -2245,21 +2247,26 @@ let VOXIDX={};fetch('voix/index.json?v=20261221a').then(r=>r.ok?r.json():{}).the
 function voxStop(){if(voxA){const a=voxA;voxA=null;a.onended=a.onerror=null;a.pause();}}
 function voxPlay(txt,end,rate){const S=VOXSET&&VOXIDX[LANG];if(!S||!txt)return false;const k=VOXH(LANG==='fr'?frSpeak(txt):txt);if(!S.has(k))return false;voxStop();try{speechSynthesis.cancel();}catch(e){}const a=new Audio('voix/'+(LANG==='fr'?'':LANG+'/')+k+'.mp3');voxA=a;if(rate)a.playbackRate=rate;const fin=()=>{if(voxA===a)voxA=null;a.onended=a.onerror=null;end&&end();};a.onended=fin;a.onerror=fin;a.play().catch(fin);return true;}
 function tourSay(txt,end){if(tour&&tour.voice&&voxPlay(txt,end))return;if(!tour||!tour.voice||!('speechSynthesis' in window)){end&&end();return;}if(LANG==='fr')txt=frSpeak(txt);const u=new SpeechSynthesisUtterance(txt);u.lang={fr:'fr-BE',en:'en-GB',nl:'nl-BE',de:'de-DE'}[LANG];const vl=LANG==='fr'?/fr[-_]BE|fr[-_]FR/i:new RegExp('^'+LANG,'i'),vs=speechSynthesis.getVoices();u.voice=vs.find(v=>vl.test(v.lang)&&/Google|Natural|Online|Neural/i.test(v.name))||vs.find(v=>vl.test(v.lang))||null;if(end){u.onend=end;u.onerror=end;}speechSynthesis.speak(u);}
-function tourStep(){const o=tour.stops[tour.i];tour.ph='go';tour.t=0;tour.spoken=false;tour.path=null;tour.stuck=0;$('#info').style.display='none';if(tour.i>0){tour.introBusy=false;tour.waitIntro=false;(voxStop(),speechSynthesis&&speechSynthesis.cancel());}
+function tourStep(){const o=tour.stops[tour.i];focHide();tour.ph='go';tour.t=0;tour.spoken=false;tour.path=null;tour.stuck=0;$('#info').style.display='none';if(tour.i>0){tour.introBusy=false;tour.waitIntro=false;(voxStop(),speechSynthesis&&speechSynthesis.cancel());}
   $('#tourS').textContent=`${tour.i+1}/${tour.stops.length}`;
   if(tour.v==='air'){controls.autoRotate=false;const t0=controls.target.clone(),c0=camera.position.clone(),t1=new THREE.Vector3(o.x,Y(o.x,o.y),-o.y),dir=c0.clone().sub(t0);const l0=dir.length();dir.normalize();if(dir.y<0.5){dir.y=0.5;dir.normalize();}
     tour.air={t0,t1,dir,l0,s:0,dur:t0.distanceTo(t1)<60?1.2:Math.max(4,Math.min(10,t0.distanceTo(t1)/700))};}}
-function tourArrive(){if(tour.introBusy){tour.ph='wait';tour.waitIntro=true;return;}const o=tour.stops[tour.i];tour.ph='stop';tour.t=0;if(o.v){card(`${photoHTML(o.id)}<span class="tag">${esc(o.tag)}</span><h2>${esc(o.nom)}</h2><p>${esc(o.texte)}</p>`);gbAttach(o.id,o.nom);}else showPoi(o,false);if(tour.v==='air'&&!tour.c.sober){controls.autoRotate=true;controls.autoRotateSpeed=0.6;}
+const FOCUS_ID={memorial326:'small',gayet:'small',g_gayet:'small',monument:'small',fontaine:'small',pontfosset:'mid',t_pont:'mid',v_fnapg:'mid'};
+const FOC={small:{air:55,st:[40,60],h:[22,38],g:10,ring:6},mid:{air:170,st:[80,110],h:[45,65],g:18,ring:14},wide:{air:420,st:[130,170],h:[70,95],g:28,ring:0}};
+function tourFoc(o){if(o._foc)return FOC[o._foc];let k=FOCUS_ID[o.id];if(!k){const ty=o.type||o.tag||'';if(/patrimoine|mémoire|monument/i.test(ty)){let bd=1e9;for(const b of D.b){const a=b[0];if(Math.abs(a[0]-o.x)>80||Math.abs(a[1]-o.y)>80)continue;let cx=0,cy=0,n=a.length/2;for(let q=0;q<a.length;q+=2){cx+=a[q];cy+=a[q+1];}const d=Math.hypot(cx/n-o.x,cy/n-o.y);if(d<bd)bd=d;}k=bd>12?'small':'mid';}else k='wide';}o._foc=k;return FOC[k];}
+let focRing=null;function focShow(o){const F=tourFoc(o);if(!F.ring){if(focRing)focRing.visible=false;return;}if(!focRing){focRing=new THREE.Mesh(new THREE.RingGeometry(0.82,1,48),new THREE.MeshBasicMaterial({color:0xffd166,transparent:true,opacity:.75,depthTest:false,side:THREE.DoubleSide}));focRing.rotation.x=-Math.PI/2;focRing.renderOrder=25;scene.add(focRing);}focRing.scale.set(F.ring,F.ring,1);focRing.position.set(o.x,Y(o.x,o.y)+0.4,-o.y);focRing.visible=true;}
+function focHide(){if(focRing)focRing.visible=false;}
+function tourArrive(){if(tour.introBusy){tour.ph='wait';tour.waitIntro=true;return;}const o=tour.stops[tour.i];tour.ph='stop';tour.t=0;focShow(o);if(o.v){card(`${photoHTML(o.id)}<span class="tag">${esc(o.tag)}</span><h2>${esc(o.nom)}</h2><p>${esc(o.texte)}</p>`);gbAttach(o.id,o.nom);}else showPoi(o,false);if(tour.v==='air'&&!tour.c.sober){controls.autoRotate=true;controls.autoRotateSpeed=0.6;}
   const txt=t(o.nom)+'. '+t(o.texte||'');tour.need=Math.max(10,txt.length/14);
   tour.spoken=!(tour.voice&&'speechSynthesis' in window);const T=tour,I=tour.i;tourSay(txt,()=>{if(tour===T&&T.i===I)T.spoken=true;});}
 function tourNext(){if(!tour)return;if(tour.i+1>=tour.stops.length){tourStop(true);return;}tour.i++;tourStep();}
-function tourStop(done){if(!tour)return;tour=null;controls.autoRotate=false;(voxStop(),speechSynthesis&&speechSynthesis.cancel());document.body.classList.remove('touring');$('#tourBar').style.display='none';
+function tourStop(done){if(!tour)return;tour=null;focHide();controls.autoRotate=false;(voxStop(),speechSynthesis&&speechSynthesis.cancel());document.body.classList.remove('touring');$('#tourBar').style.display='none';
   if(done){card(`<span class="tag">✨</span><h2>Fin du circuit</h2><p>Merci d'avoir suivi la découverte ! Tu peux reprendre la main ou choisir un autre circuit.</p><div class="acts"><button class="btn" id="gbEnd">📖 Laisser un mot dans le livre d'or</button></div>`);$('#gbEnd').onclick=gbOpen;}}
 /* pilote automatique pour la montgolfière et la soucoupe */
 function tourGround(dt){const o=tour.stops[tour.i],rev=mode==='car'?-1:1;tour.t+=dt;
   if(tour.ph==='go'){if(!tour.path){const r=shortest(veh.x,veh.y,o.x,o.y,mode==='car');tour.path=r?r.pts.map(p=>[p[0],p[1]]):[[o.x,o.y]];tour.path.push([o.x,o.y]);tour.pi=0;tour.lp=[veh.x,veh.y];tour.stuck=0;}
     const P=tour.path;while(tour.pi<P.length-1&&Math.hypot(P[tour.pi][0]-veh.x,P[tour.pi][1]-veh.y)<14)tour.pi++;
-    const d=Math.hypot(o.x-veh.x,o.y-veh.y);if(d<28){tourArrive();return {f:0,turn:0,up:0,vmax:1};}
+    const d=Math.hypot(o.x-veh.x,o.y-veh.y);if(d<tourFoc(o).g){tourArrive();return {f:0,turn:0,up:0,vmax:1};}
     if(Math.hypot(veh.x-tour.lp[0],veh.y-tour.lp[1])<1){tour.stuck+=dt;if(tour.stuck>5){const p=P[Math.min(P.length-1,tour.pi+1)];veh.x=p[0];veh.y=p[1];tour.stuck=0;}}else{tour.lp=[veh.x,veh.y];tour.stuck=0;}
     const tg=P[tour.pi],dx=tg[0]-veh.x,dy=tg[1]-veh.y,yw=rev<0?Math.atan2(dx,-dy):Math.atan2(-dx,dy);let df=yw-veh.yaw;df=Math.atan2(Math.sin(df),Math.cos(df));
     return {f:Math.abs(df)>1?0.25:1,turn:Math.max(-1,Math.min(1,df*2.5)),up:0,vmax:({walk:12,bike:20,car:70}[mode]||12)*(keys.ShiftLeft||keys.ShiftRight||runToggle?3:1)};}
@@ -2267,15 +2274,15 @@ function tourGround(dt){const o=tour.stops[tour.i],rev=mode==='car'?-1:1;tour.t+
   if(tour.t>tour.need&&tour.spoken||tour.t>tour.need*1.8+6)tourNext();return {f:0,turn:Math.max(-1,Math.min(1,df*2)),up:0,vmax:1};}
 function tourPilot(dt){if(!tour||tour.v==='air'||tour.pause)return null;if(GROUND.includes(mode))return tourGround(dt);const o=tour.stops[tour.i],rev=-1;
   let dx=o.x-veh.x,dy=o.y-veh.y;const d=Math.hypot(dx,dy);dx/=d||1;dy/=d||1;
-  const stand=tour.v==='balloon'?170:130;tour.t+=dt;
+  const F=tourFoc(o),bi=tour.v==='balloon'?1:0,stand=F.st[bi];tour.t+=dt;
   if(tour.ph==='go'){const rem=d-stand;if(rem<25||tour.t>150){tourArrive();}
     const yw=rev<0?Math.atan2(dx,-dy):Math.atan2(-dx,dy);let df=yw-veh.yaw;df=Math.atan2(Math.sin(df),Math.cos(df));
-    const want=Y(veh.x,veh.y)+(tour.v==='balloon'?130:90)+Math.min(120,rem*0.06);return {f:Math.max(0.12,Math.min(1,rem/300))*(Math.abs(df)>1.2?0.3:1),turn:Math.max(-1,Math.min(1,df*2)),up:Math.max(-1,Math.min(1,(want-veh.h)/30)),vmax:(tour.v==='balloon'?60:140)*(keys.ShiftLeft||keys.ShiftRight||runToggle?3:1)};}
+    const want=Y(veh.x,veh.y)+F.h[bi]+(tour.v==='balloon'?35:20)+Math.min(120,rem*0.06);return {f:Math.max(0.12,Math.min(1,rem/300))*(Math.abs(df)>1.2?0.3:1),turn:Math.max(-1,Math.min(1,df*2)),up:Math.max(-1,Math.min(1,(want-veh.h)/30)),vmax:(tour.v==='balloon'?60:140)*(keys.ShiftLeft||keys.ShiftRight||runToggle?3:1)};}
   const yw=Math.atan2(dx,-dy);let df=yw-veh.yaw;df=Math.atan2(Math.sin(df),Math.cos(df));
   if(tour.t>tour.need&&tour.spoken||tour.t>tour.need*1.8+6)tourNext();
-  const want=Y(o.x,o.y)+(tour.v==='balloon'?95:70);return {f:d<stand-40?-0.2:0,turn:Math.max(-1,Math.min(1,df*2)),up:Math.max(-1,Math.min(1,(want-veh.h)/30)),vmax:20};}
+  const want=Y(o.x,o.y)+F.h[bi];return {f:d<stand-40?-0.2:0,turn:Math.max(-1,Math.min(1,df*2)),up:Math.max(-1,Math.min(1,(want-veh.h)/30)),vmax:20};}
 function tourAirTick(dt){if(!tour||tour.v!=='air'||tour.pause)return;if(tour.ph==='go'){const a=tour.air;if(!a)return;a.s=Math.min(1,a.s+dt/a.dur*(keys.ShiftLeft||keys.ShiftRight?2.5:1));const e=a.s<.5?2*a.s*a.s:1-((-2*a.s+2)**2)/2;
-    controls.target.lerpVectors(a.t0,a.t1,e);const L=a.l0+(420-a.l0)*e+Math.sin(Math.PI*e)*1800;camera.position.copy(controls.target).addScaledVector(a.dir,L);camera.lookAt(controls.target);if(a.s>=1){tour.air=null;tourArrive();}return;}
+    controls.target.lerpVectors(a.t0,a.t1,e);const L=a.l0+(tourFoc(tour.stops[tour.i]).air-a.l0)*e+Math.sin(Math.PI*e)*Math.min(1800,a.t0.distanceTo(a.t1)*0.5);camera.position.copy(controls.target).addScaledVector(a.dir,L);camera.lookAt(controls.target);if(a.s>=1){tour.air=null;tourArrive();}return;}
   if(tour.ph!=='stop')return;tour.t+=dt;if(tour.t>tour.need&&tour.spoken||tour.t>tour.need*1.8+6)tourNext();}
 
 /* ---------- cimetières : rangées de tombes et de croix autour des églises ---------- */
