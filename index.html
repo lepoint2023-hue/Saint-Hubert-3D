@@ -208,7 +208,7 @@ const BK=40,BUCK=new Map();const bkey=(i,j)=>i+','+j;
 let CAN=null;
 const CARRIER=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.blob();}).then(b=>createImageBitmap(b,{colorSpaceConversion:'none',premultiplyAlpha:'none'})).then(im=>{const c=document.createElement('canvas');c.width=im.width;c.height=im.height;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(im,0,0);const d=x.getImageData(0,0,im.width,im.height).data;const n=d[0]|(d[1]<<8)|(d[2]<<16);const out=new Uint8Array(n);let k=0;for(let i=0;k<n+3&&i<d.length;i++){if((i&3)===3)continue;if(k>=3)out[k-3]=d[i];k++;}return out.buffer;}).catch(()=>null)
 const FORP=Promise.all([CARRIER('forest.png?v=20261218a'),CARRIER('ligneux.png?v=20261218a')]).then(([f,l])=>{LIGBIN=l;return f;});
-Promise.all([FORP,fetch('data.json?v=20261216a').then(r=>r.json()),fetch('lieux.json?v=20261216a').then(r=>r.json()),fetch('services.json?v=20261215e').then(r=>r.ok?r.json():[]).catch(()=>[]),fetch('canopy.png?v=20261218a').then(r=>r.ok?r.blob():null).then(b=>b?createImageBitmap(b):null).catch(()=>null)])
+Promise.all([FORP,fetch('data.json?v=20261216a').then(r=>r.json()),fetch('lieux.json?v=20261224a').then(r=>r.json()),fetch('services.json?v=20261215e').then(r=>r.ok?r.json():[]).catch(()=>[]),fetch('canopy.png?v=20261218a').then(r=>r.ok?r.blob():null).then(b=>b?createImageBitmap(b):null).catch(()=>null)])
  .then(([fb,d,l,s,c])=>{FORBIN=fb;D=d;L=l;SVC=s;CAN=c;init();})
  .catch(e=>{$('#load').textContent='Impossible de charger les données ('+e.message+').';});
 
@@ -1184,7 +1184,7 @@ function buildLabels(){
   labels.forEach(l=>{if(l.name==='Menil'&&l.cls==='place')l.name='Ménil';});if(SITE==='so'&&!labels.some(l=>l.name==='Rechimont'))labels.push({name:'Rechimont',x:3600,y:720,dz:45,cls:'place'});
   const seen=new Set();labels=labels.filter(l=>!seen.has(l.name)&&seen.add(l.name));
   const VL=new Set();labels.forEach(l=>{l.el=document.createElement('div');l.el.className='lab '+l.cls;l.el.textContent=l.name;
-    const o=L.find(o=>o.nom===l.name);if(o){VL.add(o);l.el.classList.add('go');l.el.onclick=()=>showPoi(o,false);}document.body.appendChild(l.el);});
+    const o=L.find(o=>o.nom===l.name||o.alias===l.name);if(o){VL.add(o);l.el.classList.add('go');l.el.onclick=()=>showPoi(o,false);}document.body.appendChild(l.el);});
   const minor=['cimetiere','croix','repos','hebergement','loisir','curiosite','horeca','commerce','sante','info','ferme'];
   L.sort((a,b)=>minor.includes(a.type)-minor.includes(b.type));
   L.forEach(o=>{if(VL.has(o))return;const mn=minor.includes(o.type)&&!o.vip;const b=document.createElement('button');b.className='pin'+(mn?' minor':'');b.innerHTML='<span></span><i></i>';b.firstChild.textContent=o.nom;
